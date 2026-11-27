@@ -6,7 +6,7 @@
 |---|---|---|
 | manuscript_JAMIA.docx | Main Document | 正文（含标题页、摘要五段式 249 词、正文 3,987 词、4 张三线表、图注、58 条参考文献） |
 | cover_letter_JAMIA.docx | Cover Letter | 投稿信；系统若只收文本，可从 cover_letter_JAMIA.md 复制粘贴 |
-| supplementary_material_S1-S7.docx | Supplementary Material (File 1) | S1 混淆矩阵 / S2 旗舰档 / S3 演示病例 / S4 运行耗时 / S5 仲裁提示词 / S6 专家盲评 / S7 患者教育逐字稿 |
+| supplementary_material_S1-S7.docx | Supplementary Material (File 1) | 英文翻译版（S1 混淆矩阵 / S2 旗舰档 / S3 病例报告 / S4 运行耗时 / S5 仲裁提示词 / S6 专家盲评 / S7 患者教育）；中文逐字稿原件存于仓库（outputs/demo_cases/ 与 demo_cases/patient_edu/） |
 | figure1_architecture.tiff | Figures | 600 dpi |
 | figure2_performance.tiff | Figures | 600 dpi（2026-11-27 修复 B 面板标注重叠后的最新版） |
 | figure3_expert_agreement.tiff | Figures | 600 dpi |
