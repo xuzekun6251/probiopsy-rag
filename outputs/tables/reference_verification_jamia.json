@@ -1,0 +1,4910 @@
+{
+ "1": {
+  "n": 1,
+  "line": "Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA A Cancer J Clinicians. 2024;74(3):229-263. https://doi.org/10.3322/caac.21834",
+  "doi": "10.3322/caac.21834",
+  "arxiv": null,
+  "years_in_line": [
+   "2022",
+   "2024"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2022', '2024'] api=[2024]"
+  ],
+  "api": {
+   "title": "Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries",
+   "container": "CA: A Cancer Journal for Clinicians",
+   "short_container": "CA A Cancer J Clinicians",
+   "type": "journal-article",
+   "volume": "74",
+   "issue": "3",
+   "pages": "229-263",
+   "article_number": null,
+   "years": [
+    2024
+   ],
+   "authors": [
+    {
+     "family": "Bray",
+     "given": "Freddie"
+    },
+    {
+     "family": "Laversanne",
+     "given": "Mathieu"
+    },
+    {
+     "family": "Sung",
+     "given": "Hyuna"
+    },
+    {
+     "family": "Ferlay",
+     "given": "Jacques"
+    },
+    {
+     "family": "Siegel",
+     "given": "Rebecca L."
+    },
+    {
+     "family": "Soerjomataram",
+     "given": "Isabelle"
+    },
+    {
+     "family": "Jemal",
+     "given": "Ahmedin"
+    }
+   ],
+   "url": "https://doi.org/10.3322/caac.21834"
+  },
+  "pmid": "38572751",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "2": {
+  "n": 2,
+  "line": "Cao W, Chen HD, Yu YW, Li N, Chen WQ. Changing profiles of cancer burden worldwide and in China: a secondary analysis of the global cancer statistics 2020. Chinese Medical Journal. 2021;134(7):783-791. https://doi.org/10.1097/cm9.0000000000001474",
+  "doi": "10.1097/cm9.0000000000001474",
+  "arxiv": null,
+  "years_in_line": [
+   "2020",
+   "2021"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020', '2021'] api=[2021]"
+  ],
+  "api": {
+   "title": "Changing profiles of cancer burden worldwide and in China: a secondary analysis of the global cancer statistics 2020",
+   "container": "Chinese Medical Journal",
+   "short_container": "",
+   "type": "journal-article",
+   "volume": "134",
+   "issue": "7",
+   "pages": "783-791",
+   "article_number": null,
+   "years": [
+    2021
+   ],
+   "authors": [
+    {
+     "family": "Cao",
+     "given": "Wei"
+    },
+    {
+     "family": "Chen",
+     "given": "Hong-Da"
+    },
+    {
+     "family": "Yu",
+     "given": "Yi-Wen"
+    },
+    {
+     "family": "Li",
+     "given": "Ni"
+    },
+    {
+     "family": "Chen",
+     "given": "Wan-Qing"
+    }
+   ],
+   "url": "https://doi.org/10.1097/cm9.0000000000001474"
+  },
+  "pmid": "33734139",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "3": {
+  "n": 3,
+  "line": "Schröder FH, Hugosson J, Roobol MJ, et al. Prostate-Cancer Mortality at 11 Years of Follow-up. N Engl J Med. 2012;366(11):981-990. https://doi.org/10.1056/nejmoa1113135",
+  "doi": "10.1056/nejmoa1113135",
+  "arxiv": null,
+  "years_in_line": [
+   "2012"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2012'] api=[2012]"
+  ],
+  "api": {
+   "title": "Prostate-Cancer Mortality at 11 Years of Follow-up",
+   "container": "New England Journal of Medicine",
+   "short_container": "N Engl J Med",
+   "type": "journal-article",
+   "volume": "366",
+   "issue": "11",
+   "pages": "981-990",
+   "article_number": null,
+   "years": [
+    2012
+   ],
+   "authors": [
+    {
+     "family": "Schröder",
+     "given": "Fritz H."
+    },
+    {
+     "family": "Hugosson",
+     "given": "Jonas"
+    },
+    {
+     "family": "Roobol",
+     "given": "Monique J."
+    },
+    {
+     "family": "Tammela",
+     "given": "Teuvo L.J."
+    },
+    {
+     "family": "Ciatto",
+     "given": "Stefano"
+    },
+    {
+     "family": "Nelen",
+     "given": "Vera"
+    },
+    {
+     "family": "Kwiatkowski",
+     "given": "Maciej"
+    },
+    {
+     "family": "Lujan",
+     "given": "Marcos"
+    },
+    {
+     "family": "Lilja",
+     "given": "Hans"
+    },
+    {
+     "family": "Zappa",
+     "given": "Marco"
+    },
+    {
+     "family": "Denis",
+     "given": "Louis J."
+    },
+    {
+     "family": "Recker",
+     "given": "Franz"
+    },
+    {
+     "family": "Páez",
+     "given": "Alvaro"
+    },
+    {
+     "family": "Määttänen",
+     "given": "Liisa"
+    },
+    {
+     "family": "Bangma",
+     "given": "Chris H."
+    },
+    {
+     "family": "Aus",
+     "given": "Gunnar"
+    },
+    {
+     "family": "Carlsson",
+     "given": "Sigrid"
+    },
+    {
+     "family": "Villers",
+     "given": "Arnauld"
+    },
+    {
+     "family": "Rebillard",
+     "given": "Xavier"
+    },
+    {
+     "family": "van der Kwast",
+     "given": "Theodorus"
+    },
+    {
+     "family": "Kujala",
+     "given": "Paula M."
+    },
+    {
+     "family": "Blijenberg",
+     "given": "Bert G."
+    },
+    {
+     "family": "Stenman",
+     "given": "Ulf-Hakan"
+    },
+    {
+     "family": "Huber",
+     "given": "Andreas"
+    },
+    {
+     "family": "Taari",
+     "given": "Kimmo"
+    },
+    {
+     "family": "Hakama",
+     "given": "Matti"
+    },
+    {
+     "family": "Moss",
+     "given": "Sue M."
+    },
+    {
+     "family": "de Koning",
+     "given": "Harry J."
+    },
+    {
+     "family": "Auvinen",
+     "given": "Anssi"
+    }
+   ],
+   "url": "https://doi.org/10.1056/nejmoa1113135"
+  },
+  "pmid": "22417251",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "4": {
+  "n": 4,
+  "line": "Tracy CR, Flynn KJ, Sjoberg DD, Gellhaus PT, Metz CM, Ehdaie B. Optimizing MRI-targeted prostate biopsy: the diagnostic benefit of additional targeted biopsy cores. Urologic Oncology: Seminars and Original Investigations. 2021;39(3):193.e1-193.e6. https://doi.org/10.1016/j.urolonc.2020.09.019",
+  "doi": "10.1016/j.urolonc.2020.09.019",
+  "arxiv": null,
+  "years_in_line": [
+   "2021"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2021'] api=[2020, 2021]"
+  ],
+  "api": {
+   "title": "Optimizing MRI-targeted prostate biopsy: the diagnostic benefit of additional targeted biopsy cores",
+   "container": "Urologic Oncology: Seminars and Original Investigations",
+   "short_container": "Urologic Oncology: Seminars and Original Investigations",
+   "type": "journal-article",
+   "volume": "39",
+   "issue": "3",
+   "pages": "193.e1-193.e6",
+   "article_number": null,
+   "years": [
+    2020,
+    2021
+   ],
+   "authors": [
+    {
+     "family": "Tracy",
+     "given": "Chad R."
+    },
+    {
+     "family": "Flynn",
+     "given": "Kevin J."
+    },
+    {
+     "family": "Sjoberg",
+     "given": "Daniel D."
+    },
+    {
+     "family": "Gellhaus",
+     "given": "Paul T."
+    },
+    {
+     "family": "Metz",
+     "given": "Catherine M."
+    },
+    {
+     "family": "Ehdaie",
+     "given": "Behfar"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.urolonc.2020.09.019"
+  },
+  "pmid": "33127298",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "5": {
+  "n": 5,
+  "line": "Deng R, Shang J, Wu J, et al. A head-to-head comparison of sextant-systematic biopsy vs. extended-systematic biopsy for prostate cancer diagnosis in the era of MRI-targeted biopsy: SEXTANT-PRO non-inferiority randomized clinical trial. eClinicalMedicine. 2025;90:103630. https://doi.org/10.1016/j.eclinm.2025.103630",
+  "doi": "10.1016/j.eclinm.2025.103630",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "A head-to-head comparison of sextant-systematic biopsy vs. extended-systematic biopsy for prostate cancer diagnosis in the era of MRI-targeted biopsy: SEXTANT-PRO non-inferiority randomized clinical trial",
+   "container": "eClinicalMedicine",
+   "short_container": "eClinicalMedicine",
+   "type": "journal-article",
+   "volume": "90",
+   "issue": null,
+   "pages": "103630",
+   "article_number": "103630",
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Deng",
+     "given": "Ruiyi"
+    },
+    {
+     "family": "Shang",
+     "given": "Jiaheng"
+    },
+    {
+     "family": "Wu",
+     "given": "Jingyun"
+    },
+    {
+     "family": "Tian",
+     "given": "Shaojuan"
+    },
+    {
+     "family": "Li",
+     "given": "Derun"
+    },
+    {
+     "family": "Shen",
+     "given": "Qi"
+    },
+    {
+     "family": "Hu",
+     "given": "Shuai"
+    },
+    {
+     "family": "Shang",
+     "given": "Meixia"
+    },
+    {
+     "family": "Qiu",
+     "given": "Jianhui"
+    },
+    {
+     "family": "Zhou",
+     "given": "Jingcheng"
+    },
+    {
+     "family": "Cai",
+     "given": "Lin"
+    },
+    {
+     "family": "Gong",
+     "given": "Kan"
+    },
+    {
+     "family": "Liu",
+     "given": "Yi"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.eclinm.2025.103630"
+  },
+  "pmid": "41324010",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 0.92
+ },
+ "6": {
+  "n": 6,
+  "line": "Bryant RJ, Marian IR, Williams R, et al. Local anaesthetic transperineal biopsy versus transrectal prostate biopsy in prostate cancer detection (TRANSLATE): a multicentre, randomised, controlled trial. The Lancet Oncology. 2025;26(5):583-595. https://doi.org/10.1016/s1470-2045(25)00100-7",
+  "doi": "10.1016/s1470-2045(25)00100-7",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "Local anaesthetic transperineal biopsy versus transrectal prostate biopsy in prostate cancer detection (TRANSLATE): a multicentre, randomised, controlled trial",
+   "container": "The Lancet Oncology",
+   "short_container": "The Lancet Oncology",
+   "type": "journal-article",
+   "volume": "26",
+   "issue": "5",
+   "pages": "583-595",
+   "article_number": null,
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Bryant",
+     "given": "Richard J"
+    },
+    {
+     "family": "Marian",
+     "given": "Ioana R"
+    },
+    {
+     "family": "Williams",
+     "given": "Roxanne"
+    },
+    {
+     "family": "Lopez",
+     "given": "J Francisco"
+    },
+    {
+     "family": "Mercader",
+     "given": "Claudia"
+    },
+    {
+     "family": "Raslan",
+     "given": "Mutie"
+    },
+    {
+     "family": "Berridge",
+     "given": "Christopher"
+    },
+    {
+     "family": "Whitburn",
+     "given": "Jessica"
+    },
+    {
+     "family": "Campbell",
+     "given": "Teresa"
+    },
+    {
+     "family": "Tuck",
+     "given": "Steve"
+    },
+    {
+     "family": "Barber",
+     "given": "Vicki S"
+    },
+    {
+     "family": "Scaife",
+     "given": "Jessica"
+    },
+    {
+     "family": "Hewitt",
+     "given": "Aimi"
+    },
+    {
+     "family": "Taylor",
+     "given": "Amy"
+    },
+    {
+     "family": "Ooms",
+     "given": "Alexander"
+    },
+    {
+     "family": "Landeiro",
+     "given": "Filipa"
+    },
+    {
+     "family": "Little",
+     "given": "Matthew"
+    },
+    {
+     "family": "Wolstenholme",
+     "given": "Jane"
+    },
+    {
+     "family": "Ghosh",
+     "given": "Sukanya"
+    },
+    {
+     "family": "Reynard",
+     "given": "John M"
+    },
+    {
+     "family": "Hamdy",
+     "given": "Freddie C"
+    },
+    {
+     "family": "Liew",
+     "given": "Matthew P C"
+    },
+    {
+     "family": "Leslie",
+     "given": "Tom A"
+    },
+    {
+     "family": "Catto",
+     "given": "James W F"
+    },
+    {
+     "family": "Rosario",
+     "given": "Derek J"
+    },
+    {
+     "family": "Omer",
+     "given": "Altan"
+    },
+    {
+     "family": "Good",
+     "given": "Daniel W"
+    },
+    {
+     "family": "Gray",
+     "given": "Robert HR"
+    },
+    {
+     "family": "Kommu",
+     "given": "Sashi"
+    },
+    {
+     "family": "Chung",
+     "given": "Daniel"
+    },
+    {
+     "family": "Wells",
+     "given": "Hannah"
+    },
+    {
+     "family": "Narahari",
+     "given": "Krishna"
+    },
+    {
+     "family": "Macpherson",
+     "given": "Ruth E"
+    },
+    {
+     "family": "Verrill",
+     "given": "Clare"
+    },
+    {
+     "family": "Eddy",
+     "given": "Ben"
+    },
+    {
+     "family": "Yamamoto",
+     "given": "Hide"
+    },
+    {
+     "family": "Lamb",
+     "given": "Alastair D"
+    },
+    {
+     "family": "Bryant",
+     "given": "Richard J"
+    },
+    {
+     "family": "Lamb",
+     "given": "Alastair D"
+    },
+    {
+     "family": "Williams",
+     "given": "Roxanne"
+    },
+    {
+     "family": "Marian",
+     "given": "Ioana R"
+    },
+    {
+     "family": "Campbell",
+     "given": "Teresa"
+    },
+    {
+     "family": "Lopez",
+     "given": "J Francisco"
+    },
+    {
+     "family": "Mercader",
+     "given": "Claudia"
+    },
+    {
+     "family": "Raslan",
+     "given": "Mutie"
+    },
+    {
+     "family": "Macpherson",
+     "given": "Ruth E"
+    },
+    {
+     "family": "Verrill",
+     "given": "Clare"
+    },
+    {
+     "family": "Barber",
+     "given": "Vicki S"
+    },
+    {
+     "family": "Scaife",
+     "given": "Jessica"
+    },
+    {
+     "family": "Hewitt",
+     "given": "Aimi"
+    },
+    {
+     "family": "Taylor",
+     "given": "Amy"
+    },
+    {
+     "family": "Ooms",
+     "given": "Alexander"
+    },
+    {
+     "family": "Landeiro",
+     "given": "Filipa"
+    },
+    {
+     "family": "Wolstenholme",
+     "given": "Jane"
+    },
+    {
+     "family": "Hamdy",
+     "given": "Freddie C"
+    },
+    {
+     "family": "Reynard",
+     "given": "John M"
+    },
+    {
+     "family": "Tuck",
+     "given": "Steve"
+    },
+    {
+     "family": "Mantovani",
+     "given": "Silvia"
+    },
+    {
+     "family": "Colling",
+     "given": "Richard"
+    },
+    {
+     "family": "Browning",
+     "given": "Lisa"
+    },
+    {
+     "family": "Dawkins",
+     "given": "Odette"
+    },
+    {
+     "family": "Freda",
+     "given": "Jacob"
+    },
+    {
+     "family": "Medeghri",
+     "given": "Nadjat"
+    },
+    {
+     "family": "Davies",
+     "given": "Lucy"
+    },
+    {
+     "family": "Parkes",
+     "given": "Matthew"
+    },
+    {
+     "family": "Whiteside",
+     "given": "James"
+    },
+    {
+     "family": "Rafique",
+     "given": "Kelly"
+    },
+    {
+     "family": "Bassett",
+     "given": "Toni"
+    },
+    {
+     "family": "Tan",
+     "given": "Patrick"
+    },
+    {
+     "family": "Sullivan",
+     "given": "Mark"
+    },
+    {
+     "family": "Crew",
+     "given": "Jeremy"
+    },
+    {
+     "family": "Gietzmann",
+     "given": "William"
+    },
+    {
+     "family": "Howles",
+     "given": "Sarah"
+    },
+    {
+     "family": "Turney",
+     "given": "Ben"
+    },
+    {
+     "family": "Keskin",
+     "given": "Sarp"
+    },
+    {
+     "family": "Jour",
+     "given": "Ibrahim"
+    },
+    {
+     "family": "Brewster",
+     "given": "Simon"
+    },
+    {
+     "family": "Yassin",
+     "given": "Musaab"
+    },
+    {
+     "family": "Hobbs",
+     "given": "Catherine"
+    },
+    {
+     "family": "Leiblich",
+     "given": "Aaron"
+    },
+    {
+     "family": "Bell",
+     "given": "Richard"
+    },
+    {
+     "family": "Campbell",
+     "given": "Angus"
+    },
+    {
+     "family": "Narahari",
+     "given": "Krishna"
+    },
+    {
+     "family": "Wells",
+     "given": "Hannah"
+    },
+    {
+     "family": "Chung",
+     "given": "Daniel"
+    },
+    {
+     "family": "Geere",
+     "given": "Clare"
+    },
+    {
+     "family": "Clements",
+     "given": "Colette"
+    },
+    {
+     "family": "Pearse",
+     "given": "Kevin"
+    },
+    {
+     "family": "Saunders",
+     "given": "Maggie"
+    },
+    {
+     "family": "Morris",
+     "given": "Ceri"
+    },
+    {
+     "family": "Thomas",
+     "given": "Hywel"
+    },
+    {
+     "family": "Kommu",
+     "given": "Sashi"
+    },
+    {
+     "family": "Eddy",
+     "given": "Ben"
+    },
+    {
+     "family": "Hansen",
+     "given": "Jenny"
+    },
+    {
+     "family": "Simoes",
+     "given": "Adrian"
+    },
+    {
+     "family": "Phelan",
+     "given": "Curtis"
+    },
+    {
+     "family": "Koslowski",
+     "given": "Matthias"
+    },
+    {
+     "family": "Morrison",
+     "given": "Ian"
+    },
+    {
+     "family": "Yamamoto",
+     "given": "Hide"
+    },
+    {
+     "family": "Ghosh",
+     "given": "Sukanya"
+    },
+    {
+     "family": "Henderson",
+     "given": "Alastair"
+    },
+    {
+     "family": "Sunnucks",
+     "given": "Julia"
+    },
+    {
+     "family": "Richards",
+     "given": "Alison"
+    },
+    {
+     "family": "Los",
+     "given": "Iveta"
+    },
+    {
+     "family": "Russell",
+     "given": "Graham"
+    },
+    {
+     "family": "Bhat",
+     "given": "Ab A"
+    },
+    {
+     "family": "Datta",
+     "given": "Biswaranjan"
+    },
+    {
+     "family": "Besarani",
+     "given": "Dler"
+    },
+    {
+     "family": "Goel",
+     "given": "Amit"
+    },
+    {
+     "family": "Pablo",
+     "given": "Jenny"
+    },
+    {
+     "family": "Xavier",
+     "given": "Soni"
+    },
+    {
+     "family": "O'Grady",
+     "given": "Ellen"
+    },
+    {
+     "family": "Jones",
+     "given": "Bethany"
+    },
+    {
+     "family": "Omer",
+     "given": "Altan"
+    },
+    {
+     "family": "Berridge",
+     "given": "Christopher"
+    },
+    {
+     "family": "Hewitt",
+     "given": "Davina"
+    },
+    {
+     "family": "McKee",
+     "given": "Sian"
+    },
+    {
+     "family": "Wurie",
+     "given": "Subiatu"
+    },
+    {
+     "family": "Sinha",
+     "given": "Bidisha"
+    },
+    {
+     "family": "Hedley",
+     "given": "Nicholas"
+    },
+    {
+     "family": "Leslie",
+     "given": "Tom A"
+    },
+    {
+     "family": "Babu",
+     "given": "Reema A"
+    },
+    {
+     "family": "Chama-Hall",
+     "given": "Claire"
+    },
+    {
+     "family": "Moss",
+     "given": "Hayley"
+    },
+    {
+     "family": "Smith",
+     "given": "Jeannette"
+    },
+    {
+     "family": "Molyneux",
+     "given": "Angus"
+    },
+    {
+     "family": "Enver",
+     "given": "Khalid"
+    },
+    {
+     "family": "Ibiok",
+     "given": "Imoh"
+    },
+    {
+     "family": "Prasad",
+     "given": "Sharadchandra"
+    },
+    {
+     "family": "Gray",
+     "given": "Robert HR"
+    },
+    {
+     "family": "Whitburn",
+     "given": "Jessica"
+    },
+    {
+     "family": "Castillo",
+     "given": "Marjorie"
+    },
+    {
+     "family": "Dayal",
+     "given": "Sonia"
+    },
+    {
+     "family": "Alizadeh",
+     "given": "Yalda"
+    },
+    {
+     "family": "Bay",
+     "given": "Simon"
+    },
+    {
+     "family": "Catto",
+     "given": "James WF"
+    },
+    {
+     "family": "Rosario",
+     "given": "Derek J"
+    },
+    {
+     "family": "Cooney",
+     "given": "Amy"
+    },
+    {
+     "family": "Slater",
+     "given": "Michael"
+    },
+    {
+     "family": "Sharkey",
+     "given": "Irene"
+    },
+    {
+     "family": "Morgan",
+     "given": "Susan"
+    },
+    {
+     "family": "Kennish",
+     "given": "Steven"
+    },
+    {
+     "family": "Good",
+     "given": "Daniel W"
+    },
+    {
+     "family": "Power",
+     "given": "Katie"
+    },
+    {
+     "family": "O'Donnell",
+     "given": "Rebecca"
+    },
+    {
+     "family": "Myerscough",
+     "given": "Sarah"
+    },
+    {
+     "family": "O'Donnell",
+     "given": "Marie"
+    },
+    {
+     "family": "Keanie",
+     "given": "Julian"
+    },
+    {
+     "family": "Liew",
+     "given": "Matthew PC"
+    },
+    {
+     "family": "Borzomatoa",
+     "given": "Joanna"
+    },
+    {
+     "family": "Unsworth",
+     "given": "Lee"
+    }
+   ],
+   "url": "https://doi.org/10.1016/s1470-2045(25)00100-7"
+  },
+  "pmid": "40139210",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "7": {
+  "n": 7,
+  "line": "Yang YJ, Yang EJ, Nguyen TT, Choi SY. Transperineal Versus Transrectal Prostate Biopsy: A Systematic Review and Meta-analysis of Randomized Controlled Trials Across Settings With and Without Magnetic Resonance Imaging Targeting. European Urology Open Science. 2026;83:205-218. https://doi.org/10.1016/j.euros.2025.12.008",
+  "doi": "10.1016/j.euros.2025.12.008",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026'] api=[2025, 2026]"
+  ],
+  "api": {
+   "title": "Transperineal Versus Transrectal Prostate Biopsy: A Systematic Review and Meta-analysis of Randomized Controlled Trials Across Settings With and Without Magnetic Resonance Imaging Targeting",
+   "container": "European Urology Open Science",
+   "short_container": "European Urology Open Science",
+   "type": "journal-article",
+   "volume": "83",
+   "issue": null,
+   "pages": "205-218",
+   "article_number": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Yang",
+     "given": "Yun-Jung"
+    },
+    {
+     "family": "Yang",
+     "given": "Eun-Jung"
+    },
+    {
+     "family": "Nguyen",
+     "given": "Tuan Thanh"
+    },
+    {
+     "family": "Choi",
+     "given": "Se Young"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.euros.2025.12.008"
+  },
+  "pmid": "41551330",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "8": {
+  "n": 8,
+  "line": "Liss MA, Kim W, Moskowitz D, Szabo RJ. Comparative Effectiveness of Targeted vs Empirical Antibiotic Prophylaxis to Prevent Sepsis from Transrectal Prostate Biopsy: A Retrospective Analysis. Journal of Urology. 2015;194(2):397-402. https://doi.org/10.1016/j.juro.2015.03.110",
+  "doi": "10.1016/j.juro.2015.03.110",
+  "arxiv": null,
+  "years_in_line": [
+   "2015"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2015'] api=[2015]"
+  ],
+  "api": {
+   "title": "Comparative Effectiveness of Targeted vs Empirical Antibiotic Prophylaxis to Prevent Sepsis from Transrectal Prostate Biopsy: A Retrospective Analysis",
+   "container": "Journal of Urology",
+   "short_container": "Journal of Urology",
+   "type": "journal-article",
+   "volume": "194",
+   "issue": "2",
+   "pages": "397-402",
+   "article_number": null,
+   "years": [
+    2015
+   ],
+   "authors": [
+    {
+     "family": "Liss",
+     "given": "Michael A."
+    },
+    {
+     "family": "Kim",
+     "given": "William"
+    },
+    {
+     "family": "Moskowitz",
+     "given": "Dena"
+    },
+    {
+     "family": "Szabo",
+     "given": "Richard J."
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.juro.2015.03.110"
+  },
+  "pmid": "25846415",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "9": {
+  "n": 9,
+  "line": "Ahdoot M, Wilbur AR, Reese SE, et al. MRI-Targeted, Systematic, and Combined Biopsy for Prostate Cancer Diagnosis. N Engl J Med. 2020;382(10):917-928. https://doi.org/10.1056/nejmoa1910038",
+  "doi": "10.1056/nejmoa1910038",
+  "arxiv": null,
+  "years_in_line": [
+   "2020"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020'] api=[2020]"
+  ],
+  "api": {
+   "title": "MRI-Targeted, Systematic, and Combined Biopsy for Prostate Cancer Diagnosis",
+   "container": "New England Journal of Medicine",
+   "short_container": "N Engl J Med",
+   "type": "journal-article",
+   "volume": "382",
+   "issue": "10",
+   "pages": "917-928",
+   "article_number": null,
+   "years": [
+    2020
+   ],
+   "authors": [
+    {
+     "family": "Ahdoot",
+     "given": "Michael"
+    },
+    {
+     "family": "Wilbur",
+     "given": "Andrew R."
+    },
+    {
+     "family": "Reese",
+     "given": "Sarah E."
+    },
+    {
+     "family": "Lebastchi",
+     "given": "Amir H."
+    },
+    {
+     "family": "Mehralivand",
+     "given": "Sherif"
+    },
+    {
+     "family": "Gomella",
+     "given": "Patrick T."
+    },
+    {
+     "family": "Bloom",
+     "given": "Jonathan"
+    },
+    {
+     "family": "Gurram",
+     "given": "Sandeep"
+    },
+    {
+     "family": "Siddiqui",
+     "given": "Minhaj"
+    },
+    {
+     "family": "Pinsky",
+     "given": "Paul"
+    },
+    {
+     "family": "Parnes",
+     "given": "Howard"
+    },
+    {
+     "family": "Linehan",
+     "given": "W. Marston"
+    },
+    {
+     "family": "Merino",
+     "given": "Maria"
+    },
+    {
+     "family": "Choyke",
+     "given": "Peter L."
+    },
+    {
+     "family": "Shih",
+     "given": "Joanna H."
+    },
+    {
+     "family": "Turkbey",
+     "given": "Baris"
+    },
+    {
+     "family": "Wood",
+     "given": "Bradford J."
+    },
+    {
+     "family": "Pinto",
+     "given": "Peter A."
+    }
+   ],
+   "url": "https://doi.org/10.1056/nejmoa1910038"
+  },
+  "pmid": "32130814",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "10": {
+  "n": 10,
+  "line": "Klotz L, Chin J, Black PC, et al. Comparison of Multiparametric Magnetic Resonance Imaging–Targeted Biopsy With Systematic Transrectal Ultrasonography Biopsy for Biopsy-Naive Men at Risk for Prostate Cancer: A Phase 3 Randomized Clinical Trial. JAMA Oncol. 2021;7(4):534. https://doi.org/10.1001/jamaoncol.2020.7589",
+  "doi": "10.1001/jamaoncol.2020.7589",
+  "arxiv": null,
+  "years_in_line": [
+   "2021"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2021'] api=[2021]"
+  ],
+  "api": {
+   "title": "Comparison of Multiparametric Magnetic Resonance Imaging–Targeted Biopsy With Systematic Transrectal Ultrasonography Biopsy for Biopsy-Naive Men at Risk for Prostate Cancer",
+   "container": "JAMA Oncology",
+   "short_container": "JAMA Oncol",
+   "type": "journal-article",
+   "volume": "7",
+   "issue": "4",
+   "pages": "534",
+   "article_number": null,
+   "years": [
+    2021
+   ],
+   "authors": [
+    {
+     "family": "Klotz",
+     "given": "Laurence"
+    },
+    {
+     "family": "Chin",
+     "given": "Joseph"
+    },
+    {
+     "family": "Black",
+     "given": "Peter C."
+    },
+    {
+     "family": "Finelli",
+     "given": "Antonio"
+    },
+    {
+     "family": "Anidjar",
+     "given": "Maurice"
+    },
+    {
+     "family": "Bladou",
+     "given": "Franck"
+    },
+    {
+     "family": "Mercado",
+     "given": "Ashley"
+    },
+    {
+     "family": "Levental",
+     "given": "Mark"
+    },
+    {
+     "family": "Ghai",
+     "given": "Sangeet"
+    },
+    {
+     "family": "Chang",
+     "given": "Silvia D."
+    },
+    {
+     "family": "Milot",
+     "given": "Laurent"
+    },
+    {
+     "family": "Patel",
+     "given": "Chirag"
+    },
+    {
+     "family": "Kassam",
+     "given": "Zahra"
+    },
+    {
+     "family": "Moore",
+     "given": "Caroline"
+    },
+    {
+     "family": "Kasivisvanathan",
+     "given": "Veeru"
+    },
+    {
+     "family": "Loblaw",
+     "given": "Andrew"
+    },
+    {
+     "family": "Kebabdjian",
+     "given": "Marlene"
+    },
+    {
+     "family": "Earle",
+     "given": "Craig C."
+    },
+    {
+     "family": "Pond",
+     "given": "Greg R."
+    },
+    {
+     "family": "Haider",
+     "given": "Masoom A."
+    }
+   ],
+   "url": "https://doi.org/10.1001/jamaoncol.2020.7589"
+  },
+  "pmid": "33538782",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 0.92
+ },
+ "11": {
+  "n": 11,
+  "line": "Elkhoury FF, Felker ER, Kwan L, et al. Comparison of Targeted vs Systematic Prostate Biopsy in Men Who Are Biopsy Naive: The Prospective Assessment of Image Registration in the Diagnosis of Prostate Cancer (PAIREDCAP) Study. JAMA Surg. 2019;154(9):811. https://doi.org/10.1001/jamasurg.2019.1734",
+  "doi": "10.1001/jamasurg.2019.1734",
+  "arxiv": null,
+  "years_in_line": [
+   "2019"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2019'] api=[2019]"
+  ],
+  "api": {
+   "title": "Comparison of Targeted vs Systematic Prostate Biopsy in Men Who Are Biopsy Naive",
+   "container": "JAMA Surgery",
+   "short_container": "JAMA Surg",
+   "type": "journal-article",
+   "volume": "154",
+   "issue": "9",
+   "pages": "811",
+   "article_number": null,
+   "years": [
+    2019
+   ],
+   "authors": [
+    {
+     "family": "Elkhoury",
+     "given": "Fuad F."
+    },
+    {
+     "family": "Felker",
+     "given": "Ely R."
+    },
+    {
+     "family": "Kwan",
+     "given": "Lorna"
+    },
+    {
+     "family": "Sisk",
+     "given": "Anthony E."
+    },
+    {
+     "family": "Delfin",
+     "given": "Merdie"
+    },
+    {
+     "family": "Natarajan",
+     "given": "Shyam"
+    },
+    {
+     "family": "Marks",
+     "given": "Leonard S."
+    }
+   ],
+   "url": "https://doi.org/10.1001/jamasurg.2019.1734"
+  },
+  "pmid": "31188412",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 0.92
+ },
+ "12": {
+  "n": 12,
+  "line": "Costa DN, Goldberg K, Leon ADD, et al. Magnetic Resonance Imaging–guided In-bore and Magnetic Resonance Imaging-transrectal Ultrasound Fusion Targeted Prostate Biopsies: An Adjusted Comparison of Clinically Significant Prostate Cancer Detection Rate. European Urology Oncology. 2019;2(4):397-404. https://doi.org/10.1016/j.euo.2018.08.022",
+  "doi": "10.1016/j.euo.2018.08.022",
+  "arxiv": null,
+  "years_in_line": [
+   "2019"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2019'] api=[2018, 2019]"
+  ],
+  "api": {
+   "title": "Magnetic Resonance Imaging–guided In-bore and Magnetic Resonance Imaging-transrectal Ultrasound Fusion Targeted Prostate Biopsies: An Adjusted Comparison of Clinically Significant Prostate Cancer Detection Rate",
+   "container": "European Urology Oncology",
+   "short_container": "European Urology Oncology",
+   "type": "journal-article",
+   "volume": "2",
+   "issue": "4",
+   "pages": "397-404",
+   "article_number": null,
+   "years": [
+    2018,
+    2019
+   ],
+   "authors": [
+    {
+     "family": "Costa",
+     "given": "Daniel N."
+    },
+    {
+     "family": "Goldberg",
+     "given": "Kenneth"
+    },
+    {
+     "family": "Leon",
+     "given": "Alberto Diaz de"
+    },
+    {
+     "family": "Lotan",
+     "given": "Yair"
+    },
+    {
+     "family": "Xi",
+     "given": "Yin"
+    },
+    {
+     "family": "Aziz",
+     "given": "Muhammad"
+    },
+    {
+     "family": "Freifeld",
+     "given": "Yuval"
+    },
+    {
+     "family": "Margulis",
+     "given": "Vitaly"
+    },
+    {
+     "family": "Raj",
+     "given": "Ganesh"
+    },
+    {
+     "family": "Roehrborn",
+     "given": "Claus G."
+    },
+    {
+     "family": "Hornberger",
+     "given": "Brad"
+    },
+    {
+     "family": "Desai",
+     "given": "Neil"
+    },
+    {
+     "family": "Bagrodia",
+     "given": "Aditya"
+    },
+    {
+     "family": "Francis",
+     "given": "Franto"
+    },
+    {
+     "family": "Pedrosa",
+     "given": "Ivan"
+    },
+    {
+     "family": "Cadeddu",
+     "given": "Jeffrey A."
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.euo.2018.08.022"
+  },
+  "pmid": "31277776",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "13": {
+  "n": 13,
+  "line": "Epstein JI, Feng Z, Trock BJ, Pierorazio PM. Upgrading and Downgrading of Prostate Cancer from Biopsy to Radical Prostatectomy: Incidence and Predictive Factors Using the Modified Gleason Grading System and Factoring in Tertiary Grades. European Urology. 2012;61(5):1019-1024. https://doi.org/10.1016/j.eururo.2012.01.050",
+  "doi": "10.1016/j.eururo.2012.01.050",
+  "arxiv": null,
+  "years_in_line": [
+   "2012"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2012'] api=[2012]"
+  ],
+  "api": {
+   "title": "Upgrading and Downgrading of Prostate Cancer from Biopsy to Radical Prostatectomy: Incidence and Predictive Factors Using the Modified Gleason Grading System and Factoring in Tertiary Grades",
+   "container": "European Urology",
+   "short_container": "European Urology",
+   "type": "journal-article",
+   "volume": "61",
+   "issue": "5",
+   "pages": "1019-1024",
+   "article_number": null,
+   "years": [
+    2012
+   ],
+   "authors": [
+    {
+     "family": "Epstein",
+     "given": "Jonathan I."
+    },
+    {
+     "family": "Feng",
+     "given": "Zhaoyong"
+    },
+    {
+     "family": "Trock",
+     "given": "Bruce J."
+    },
+    {
+     "family": "Pierorazio",
+     "given": "Phillip M."
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.eururo.2012.01.050"
+  },
+  "pmid": "22336380",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "14": {
+  "n": 14,
+  "line": "Ahmed HU, El-Shater Bosaily A, Brown LC, et al. Diagnostic accuracy of multi-parametric MRI and TRUS biopsy in prostate cancer (PROMIS): a paired validating confirmatory study. The Lancet. 2017;389(10071):815-822. https://doi.org/10.1016/s0140-6736(16)32401-1",
+  "doi": "10.1016/s0140-6736(16)32401-1",
+  "arxiv": null,
+  "years_in_line": [
+   "2017"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2017'] api=[2017]"
+  ],
+  "api": {
+   "title": "Diagnostic accuracy of multi-parametric MRI and TRUS biopsy in prostate cancer (PROMIS): a paired validating confirmatory study",
+   "container": "The Lancet",
+   "short_container": "The Lancet",
+   "type": "journal-article",
+   "volume": "389",
+   "issue": "10071",
+   "pages": "815-822",
+   "article_number": null,
+   "years": [
+    2017
+   ],
+   "authors": [
+    {
+     "family": "Ahmed",
+     "given": "Hashim U"
+    },
+    {
+     "family": "El-Shater Bosaily",
+     "given": "Ahmed"
+    },
+    {
+     "family": "Brown",
+     "given": "Louise C"
+    },
+    {
+     "family": "Gabe",
+     "given": "Rhian"
+    },
+    {
+     "family": "Kaplan",
+     "given": "Richard"
+    },
+    {
+     "family": "Parmar",
+     "given": "Mahesh K"
+    },
+    {
+     "family": "Collaco-Moraes",
+     "given": "Yolanda"
+    },
+    {
+     "family": "Ward",
+     "given": "Katie"
+    },
+    {
+     "family": "Hindley",
+     "given": "Richard G"
+    },
+    {
+     "family": "Freeman",
+     "given": "Alex"
+    },
+    {
+     "family": "Kirkham",
+     "given": "Alex P"
+    },
+    {
+     "family": "Oldroyd",
+     "given": "Robert"
+    },
+    {
+     "family": "Parker",
+     "given": "Chris"
+    },
+    {
+     "family": "Emberton",
+     "given": "Mark"
+    }
+   ],
+   "url": "https://doi.org/10.1016/s0140-6736(16)32401-1"
+  },
+  "pmid": "28110982",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "15": {
+  "n": 15,
+  "line": "Turkbey B, Rosenkrantz AB, Haider MA, et al. Prostate Imaging Reporting and Data System Version 2.1: 2019 Update of Prostate Imaging Reporting and Data System Version 2. European Urology. 2019;76(3):340-351. https://doi.org/10.1016/j.eururo.2019.02.033",
+  "doi": "10.1016/j.eururo.2019.02.033",
+  "arxiv": null,
+  "years_in_line": [
+   "2019",
+   "2019"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2019', '2019'] api=[2019]"
+  ],
+  "api": {
+   "title": "Prostate Imaging Reporting and Data System Version 2.1: 2019 Update of Prostate Imaging Reporting and Data System Version 2",
+   "container": "European Urology",
+   "short_container": "European Urology",
+   "type": "journal-article",
+   "volume": "76",
+   "issue": "3",
+   "pages": "340-351",
+   "article_number": null,
+   "years": [
+    2019
+   ],
+   "authors": [
+    {
+     "family": "Turkbey",
+     "given": "Baris"
+    },
+    {
+     "family": "Rosenkrantz",
+     "given": "Andrew B."
+    },
+    {
+     "family": "Haider",
+     "given": "Masoom A."
+    },
+    {
+     "family": "Padhani",
+     "given": "Anwar R."
+    },
+    {
+     "family": "Villeirs",
+     "given": "Geert"
+    },
+    {
+     "family": "Macura",
+     "given": "Katarzyna J."
+    },
+    {
+     "family": "Tempany",
+     "given": "Clare M."
+    },
+    {
+     "family": "Choyke",
+     "given": "Peter L."
+    },
+    {
+     "family": "Cornud",
+     "given": "Francois"
+    },
+    {
+     "family": "Margolis",
+     "given": "Daniel J."
+    },
+    {
+     "family": "Thoeny",
+     "given": "Harriet C."
+    },
+    {
+     "family": "Verma",
+     "given": "Sadhna"
+    },
+    {
+     "family": "Barentsz",
+     "given": "Jelle"
+    },
+    {
+     "family": "Weinreb",
+     "given": "Jeffrey C."
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.eururo.2019.02.033"
+  },
+  "pmid": "30898406",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "16": {
+  "n": 16,
+  "line": "Park KJ, Choi SH, Lee JS, Kim JK, Kim MH. Interreader Agreement with Prostate Imaging Reporting and Data System Version 2 for Prostate Cancer Detection: A Systematic Review and Meta-Analysis. Journal of Urology. 2020;204(4):661-670. https://doi.org/10.1097/ju.0000000000001200",
+  "doi": "10.1097/ju.0000000000001200",
+  "arxiv": null,
+  "years_in_line": [
+   "2020"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020'] api=[2020]"
+  ],
+  "api": {
+   "title": "Interreader Agreement with Prostate Imaging Reporting and Data System Version 2 for Prostate Cancer Detection: A Systematic Review and Meta-Analysis",
+   "container": "Journal of Urology",
+   "short_container": "Journal of Urology",
+   "type": "journal-article",
+   "volume": "204",
+   "issue": "4",
+   "pages": "661-670",
+   "article_number": null,
+   "years": [
+    2020
+   ],
+   "authors": [
+    {
+     "family": "Park",
+     "given": "Kye Jin"
+    },
+    {
+     "family": "Choi",
+     "given": "Sang Hyun"
+    },
+    {
+     "family": "Lee",
+     "given": "Ji Sung"
+    },
+    {
+     "family": "Kim",
+     "given": "Jeong Kon"
+    },
+    {
+     "family": "Kim",
+     "given": "Mi-hyun"
+    }
+   ],
+   "url": "https://doi.org/10.1097/ju.0000000000001200"
+  },
+  "pmid": "32552474",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "17": {
+  "n": 17,
+  "line": "Giganti F, Allen C, Emberton M, Moore CM, Kasivisvanathan V. Prostate Imaging Quality (PI-QUAL): A New Quality Control Scoring System for Multiparametric Magnetic Resonance Imaging of the Prostate from the PRECISION trial. European Urology Oncology. 2020;3(5):615-619. https://doi.org/10.1016/j.euo.2020.06.007",
+  "doi": "10.1016/j.euo.2020.06.007",
+  "arxiv": null,
+  "years_in_line": [
+   "2020"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020'] api=[2020]"
+  ],
+  "api": {
+   "title": "Prostate Imaging Quality (PI-QUAL): A New Quality Control Scoring System for Multiparametric Magnetic Resonance Imaging of the Prostate from the PRECISION trial",
+   "container": "European Urology Oncology",
+   "short_container": "European Urology Oncology",
+   "type": "journal-article",
+   "volume": "3",
+   "issue": "5",
+   "pages": "615-619",
+   "article_number": null,
+   "years": [
+    2020
+   ],
+   "authors": [
+    {
+     "family": "Giganti",
+     "given": "Francesco"
+    },
+    {
+     "family": "Allen",
+     "given": "Clare"
+    },
+    {
+     "family": "Emberton",
+     "given": "Mark"
+    },
+    {
+     "family": "Moore",
+     "given": "Caroline M."
+    },
+    {
+     "family": "Kasivisvanathan",
+     "given": "Veeru"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.euo.2020.06.007"
+  },
+  "pmid": "32646850",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "18": {
+  "n": 18,
+  "line": "Yusim I, Krenawi M, Mazor E, Novack V, Mabjeesh NJ. The use of prostate specific antigen density to predict clinically significant prostate cancer. Sci Rep. 2020;10(1):20015. https://doi.org/10.1038/s41598-020-76786-9",
+  "doi": "10.1038/s41598-020-76786-9",
+  "arxiv": null,
+  "years_in_line": [
+   "2020"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020'] api=[2020]"
+  ],
+  "api": {
+   "title": "The use of prostate specific antigen density to predict clinically significant prostate cancer",
+   "container": "Scientific Reports",
+   "short_container": "Sci Rep",
+   "type": "journal-article",
+   "volume": "10",
+   "issue": "1",
+   "pages": null,
+   "article_number": "20015",
+   "years": [
+    2020
+   ],
+   "authors": [
+    {
+     "family": "Yusim",
+     "given": "Igor"
+    },
+    {
+     "family": "Krenawi",
+     "given": "Muhammad"
+    },
+    {
+     "family": "Mazor",
+     "given": "Elad"
+    },
+    {
+     "family": "Novack",
+     "given": "Victor"
+    },
+    {
+     "family": "Mabjeesh",
+     "given": "Nicola J."
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41598-020-76786-9"
+  },
+  "pmid": "33203873",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "19": {
+  "n": 19,
+  "line": "Loeb S, Vellekoop A, Ahmed HU, et al. Systematic Review of Complications of Prostate Biopsy. European Urology. 2013;64(6):876-892. https://doi.org/10.1016/j.eururo.2013.05.049",
+  "doi": "10.1016/j.eururo.2013.05.049",
+  "arxiv": null,
+  "years_in_line": [
+   "2013"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2013'] api=[2013]"
+  ],
+  "api": {
+   "title": "Systematic Review of Complications of Prostate Biopsy",
+   "container": "European Urology",
+   "short_container": "European Urology",
+   "type": "journal-article",
+   "volume": "64",
+   "issue": "6",
+   "pages": "876-892",
+   "article_number": null,
+   "years": [
+    2013
+   ],
+   "authors": [
+    {
+     "family": "Loeb",
+     "given": "Stacy"
+    },
+    {
+     "family": "Vellekoop",
+     "given": "Annelies"
+    },
+    {
+     "family": "Ahmed",
+     "given": "Hashim U."
+    },
+    {
+     "family": "Catto",
+     "given": "James"
+    },
+    {
+     "family": "Emberton",
+     "given": "Mark"
+    },
+    {
+     "family": "Nam",
+     "given": "Robert"
+    },
+    {
+     "family": "Rosario",
+     "given": "Derek J."
+    },
+    {
+     "family": "Scattoni",
+     "given": "Vincenzo"
+    },
+    {
+     "family": "Lotan",
+     "given": "Yair"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.eururo.2013.05.049"
+  },
+  "pmid": "23787356",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "20": {
+  "n": 20,
+  "line": "Nam RK, Saskin R, Lee Y, et al. Increasing Hospital Admission Rates for Urological Complications After Transrectal Ultrasound Guided Prostate Biopsy. Journal of Urology. 2010;183(3):963-969. https://doi.org/10.1016/j.juro.2009.11.043",
+  "doi": "10.1016/j.juro.2009.11.043",
+  "arxiv": null,
+  "years_in_line": [
+   "2010"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2010'] api=[2010]"
+  ],
+  "api": {
+   "title": "Increasing Hospital Admission Rates for Urological Complications After Transrectal Ultrasound Guided Prostate Biopsy",
+   "container": "Journal of Urology",
+   "short_container": "Journal of Urology",
+   "type": "journal-article",
+   "volume": "183",
+   "issue": "3",
+   "pages": "963-969",
+   "article_number": null,
+   "years": [
+    2010
+   ],
+   "authors": [
+    {
+     "family": "Nam",
+     "given": "Robert K."
+    },
+    {
+     "family": "Saskin",
+     "given": "Refik"
+    },
+    {
+     "family": "Lee",
+     "given": "Yuna"
+    },
+    {
+     "family": "Liu",
+     "given": "Ying"
+    },
+    {
+     "family": "Law",
+     "given": "Calvin"
+    },
+    {
+     "family": "Klotz",
+     "given": "Laurence H."
+    },
+    {
+     "family": "Loblaw",
+     "given": "D. Andrew"
+    },
+    {
+     "family": "Trachtenberg",
+     "given": "John"
+    },
+    {
+     "family": "Stanimirovic",
+     "given": "Aleksandra"
+    },
+    {
+     "family": "Simor",
+     "given": "Andrew E."
+    },
+    {
+     "family": "Seth",
+     "given": "Arun"
+    },
+    {
+     "family": "Urbach",
+     "given": "David R."
+    },
+    {
+     "family": "Narod",
+     "given": "Steven A."
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.juro.2009.11.043"
+  },
+  "pmid": "20089283",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "21": {
+  "n": 21,
+  "line": "Chernysheva D, Di Bello F, Avesani G, et al. ProBIOPSY: A Multidisciplinary International Consensus on Standards for Prostate Biopsy. European Urology. 2026;90(3):212-224. https://doi.org/10.1016/j.eururo.2026.06.012",
+  "doi": "10.1016/j.eururo.2026.06.012",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026'] api=[2026]"
+  ],
+  "api": {
+   "title": "ProBIOPSY: A Multidisciplinary International Consensus on Standards for Prostate Biopsy",
+   "container": "European Urology",
+   "short_container": "European Urology",
+   "type": "journal-article",
+   "volume": "90",
+   "issue": "3",
+   "pages": "212-224",
+   "article_number": null,
+   "years": [
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Chernysheva",
+     "given": "Daria"
+    },
+    {
+     "family": "Di Bello",
+     "given": "Francesco"
+    },
+    {
+     "family": "Avesani",
+     "given": "Giulio"
+    },
+    {
+     "family": "Baboudjian",
+     "given": "Michael"
+    },
+    {
+     "family": "Barret",
+     "given": "Eric"
+    },
+    {
+     "family": "Breda",
+     "given": "Alberto"
+    },
+    {
+     "family": "Briganti",
+     "given": "Alberto"
+    },
+    {
+     "family": "Budäus",
+     "given": "Lars"
+    },
+    {
+     "family": "Comperat",
+     "given": "Eva"
+    },
+    {
+     "family": "Diamand",
+     "given": "Romain"
+    },
+    {
+     "family": "De Meerleer",
+     "given": "Gert"
+    },
+    {
+     "family": "De Rooij",
+     "given": "Maarten"
+    },
+    {
+     "family": "Giganti",
+     "given": "Francesco"
+    },
+    {
+     "family": "Giannarini",
+     "given": "Gianluca"
+    },
+    {
+     "family": "Goffin",
+     "given": "Karolien"
+    },
+    {
+     "family": "Hernández Mancera",
+     "given": "Jonathan"
+    },
+    {
+     "family": "Jereczek-Fossa",
+     "given": "Barbara Alicja"
+    },
+    {
+     "family": "Kasivisvanathan",
+     "given": "Veeru"
+    },
+    {
+     "family": "Kesch",
+     "given": "Claudia"
+    },
+    {
+     "family": "Klotz",
+     "given": "Laurence"
+    },
+    {
+     "family": "Lughezzani",
+     "given": "Giovanni"
+    },
+    {
+     "family": "Malavaud",
+     "given": "Bernard"
+    },
+    {
+     "family": "Moore",
+     "given": "Caroline"
+    },
+    {
+     "family": "Murphy",
+     "given": "Declan"
+    },
+    {
+     "family": "Oprea-Lager",
+     "given": "Daniela"
+    },
+    {
+     "family": "Padhani",
+     "given": "Anwar"
+    },
+    {
+     "family": "Panebianco",
+     "given": "Valeria"
+    },
+    {
+     "family": "Ploussard",
+     "given": "Guillaume"
+    },
+    {
+     "family": "Rannikko",
+     "given": "Antti"
+    },
+    {
+     "family": "Raspollini",
+     "given": "Maria Rosalia"
+    },
+    {
+     "family": "Rembak-Szynkiewicz",
+     "given": "Jystina"
+    },
+    {
+     "family": "Schoots",
+     "given": "Ivo"
+    },
+    {
+     "family": "Spohn",
+     "given": "Simon KB"
+    },
+    {
+     "family": "Stabile",
+     "given": "Armando"
+    },
+    {
+     "family": "Tilki",
+     "given": "Deria"
+    },
+    {
+     "family": "Tree",
+     "given": "Alison"
+    },
+    {
+     "family": "Walz",
+     "given": "Jochen"
+    },
+    {
+     "family": "MacLennan",
+     "given": "Steven"
+    },
+    {
+     "family": "Sanguedolce",
+     "given": "Francesco"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.eururo.2026.06.012"
+  },
+  "pmid": "42420069",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "22": {
+  "n": 22,
+  "line": "European Association of Urology. EAU Guidelines on Prostate Cancer. Arnhem: European Association of Urology; 2026. https://uroweb.org/guidelines/prostate-cancer (living guideline, accessed September 2026).",
+  "doi": null,
+  "arxiv": null,
+  "years_in_line": [
+   "2026",
+   "2026"
+  ],
+  "status": "OK-WEB",
+  "source": "web",
+  "errors": [],
+  "warnings": [],
+  "api": {
+   "http_status": 200
+  },
+  "pmid": null,
+  "title_sim": 0.92,
+  "year_ok": null
+ },
+ "23": {
+  "n": 23,
+  "line": "Eastham JA, Auffenberg GB, Barocas DA, et al. Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk Assessment, Staging, and Risk-Based Management. Journal of Urology. 2022;208(1):10-18. https://doi.org/10.1097/ju.0000000000002757",
+  "doi": "10.1097/ju.0000000000002757",
+  "arxiv": null,
+  "years_in_line": [
+   "2022"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2022'] api=[2022]"
+  ],
+  "api": {
+   "title": "Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk Assessment, Staging, and Risk-Based Management",
+   "container": "Journal of Urology",
+   "short_container": "Journal of Urology",
+   "type": "journal-article",
+   "volume": "208",
+   "issue": "1",
+   "pages": "10-18",
+   "article_number": null,
+   "years": [
+    2022
+   ],
+   "authors": [
+    {
+     "family": "Eastham",
+     "given": "James A."
+    },
+    {
+     "family": "Auffenberg",
+     "given": "Gregory B."
+    },
+    {
+     "family": "Barocas",
+     "given": "Daniel A."
+    },
+    {
+     "family": "Chou",
+     "given": "Roger"
+    },
+    {
+     "family": "Crispino",
+     "given": "Tony"
+    },
+    {
+     "family": "Davis",
+     "given": "John W."
+    },
+    {
+     "family": "Eggener",
+     "given": "Scott"
+    },
+    {
+     "family": "Horwitz",
+     "given": "Eric M."
+    },
+    {
+     "family": "Kane",
+     "given": "Christopher J."
+    },
+    {
+     "family": "Kirkby",
+     "given": "Erin"
+    },
+    {
+     "family": "Lin",
+     "given": "Daniel W."
+    },
+    {
+     "family": "McBride",
+     "given": "Sean M."
+    },
+    {
+     "family": "Morgans",
+     "given": "Alicia K."
+    },
+    {
+     "family": "Pierorazio",
+     "given": "Phillip M."
+    },
+    {
+     "family": "Rodrigues",
+     "given": "George"
+    },
+    {
+     "family": "Wong",
+     "given": "William W."
+    },
+    {
+     "family": "Boorjian",
+     "given": "Stephen A."
+    }
+   ],
+   "url": "https://doi.org/10.1097/ju.0000000000002757"
+  },
+  "pmid": "35536144",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "24": {
+  "n": 24,
+  "line": "Eastham JA, Barocas DA, Chu CE, et al. Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026). J Urol. 2026;216(1):2-11. https://doi.org/10.1097/ju.0000000000005060",
+  "doi": "10.1097/ju.0000000000005060",
+  "arxiv": null,
+  "years_in_line": [
+   "2026",
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026', '2026'] api=[2026]"
+  ],
+  "api": {
+   "title": "Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)",
+   "container": "Journal of Urology",
+   "short_container": "J Urol.",
+   "type": "journal-article",
+   "volume": "216",
+   "issue": "1",
+   "pages": "2-11",
+   "article_number": null,
+   "years": [
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Eastham",
+     "given": "James A."
+    },
+    {
+     "family": "Barocas",
+     "given": "Daniel A."
+    },
+    {
+     "family": "Chu",
+     "given": "Carissa E."
+    },
+    {
+     "family": "Morgans",
+     "given": "Alicia K."
+    },
+    {
+     "family": "Rodrigues",
+     "given": "George"
+    },
+    {
+     "family": "Kirkby",
+     "given": "Erin"
+    },
+    {
+     "family": "Pak",
+     "given": "Lauren J."
+    },
+    {
+     "family": "Patel",
+     "given": "Sheena"
+    }
+   ],
+   "url": "https://doi.org/10.1097/ju.0000000000005060"
+  },
+  "pmid": "41988960",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "25": {
+  "n": 25,
+  "line": "Wang Y, Peng C, Hu R, et al. A knowledge-enhanced domain-aware large language model agent for atrial fibrillation management. npj Digit. Med. 2026. https://doi.org/10.1038/s41746-026-03038-x",
+  "doi": "10.1038/s41746-026-03038-x",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026'] api=[2026]"
+  ],
+  "api": {
+   "title": "A knowledge-enhanced domain-aware large language model agent for atrial fibrillation management",
+   "container": "npj Digital Medicine",
+   "short_container": "npj Digit. Med.",
+   "type": "journal-article",
+   "volume": "9",
+   "issue": "1",
+   "pages": null,
+   "article_number": "915",
+   "years": [
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Wang",
+     "given": "Yijun"
+    },
+    {
+     "family": "Peng",
+     "given": "Chen"
+    },
+    {
+     "family": "Hu",
+     "given": "Ruijie"
+    },
+    {
+     "family": "Huang",
+     "given": "Liying"
+    },
+    {
+     "family": "Liu",
+     "given": "Hengyang"
+    },
+    {
+     "family": "Yao",
+     "given": "Zhuoya"
+    },
+    {
+     "family": "Ruan",
+     "given": "Huaiyu"
+    },
+    {
+     "family": "Leng",
+     "given": "Junjie"
+    },
+    {
+     "family": "Zhou",
+     "given": "Bowen"
+    },
+    {
+     "family": "Duan",
+     "given": "Shoupeng"
+    },
+    {
+     "family": "Tan",
+     "given": "Wuping"
+    },
+    {
+     "family": "Wang",
+     "given": "Jun"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41746-026-03038-x"
+  },
+  "pmid": "42477462",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "26": {
+  "n": 26,
+  "line": "Hao Y, Holmes J, Waddle MR, et al. Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent. npj Digit. Med. 2025;8(1):770. https://doi.org/10.1038/s41746-025-02166-0",
+  "doi": "10.1038/s41746-025-02166-0",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent",
+   "container": "npj Digital Medicine",
+   "short_container": "npj Digit. Med.",
+   "type": "journal-article",
+   "volume": "8",
+   "issue": "1",
+   "pages": null,
+   "article_number": "770",
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Hao",
+     "given": "Yuexing"
+    },
+    {
+     "family": "Holmes",
+     "given": "Jason"
+    },
+    {
+     "family": "Waddle",
+     "given": "Mark R."
+    },
+    {
+     "family": "Davis",
+     "given": "Brian J."
+    },
+    {
+     "family": "Yu",
+     "given": "Nathan Y."
+    },
+    {
+     "family": "Vickers",
+     "given": "Kristin S."
+    },
+    {
+     "family": "Preston",
+     "given": "Heather"
+    },
+    {
+     "family": "Margolin",
+     "given": "Drew"
+    },
+    {
+     "family": "Löckenhoff",
+     "given": "Corinna E."
+    },
+    {
+     "family": "Vashistha",
+     "given": "Aditya"
+    },
+    {
+     "family": "Kalantari",
+     "given": "Saleh"
+    },
+    {
+     "family": "Ghassemi",
+     "given": "Marzyeh"
+    },
+    {
+     "family": "Liu",
+     "given": "Wei"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41746-025-02166-0"
+  },
+  "pmid": "41413170",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "27": {
+  "n": 27,
+  "line": "Rajpurkar P, Chen E, Banerjee O, Topol EJ. AI in health and medicine. Nat Med. 2022;28(1):31-38. https://doi.org/10.1038/s41591-021-01614-0",
+  "doi": "10.1038/s41591-021-01614-0",
+  "arxiv": null,
+  "years_in_line": [
+   "2022"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2022'] api=[2022]"
+  ],
+  "api": {
+   "title": "AI in health and medicine",
+   "container": "Nature Medicine",
+   "short_container": "Nat Med",
+   "type": "journal-article",
+   "volume": "28",
+   "issue": "1",
+   "pages": "31-38",
+   "article_number": null,
+   "years": [
+    2022
+   ],
+   "authors": [
+    {
+     "family": "Rajpurkar",
+     "given": "Pranav"
+    },
+    {
+     "family": "Chen",
+     "given": "Emma"
+    },
+    {
+     "family": "Banerjee",
+     "given": "Oishi"
+    },
+    {
+     "family": "Topol",
+     "given": "Eric J."
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41591-021-01614-0"
+  },
+  "pmid": "35058619",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "28": {
+  "n": 28,
+  "line": "Thirunavukarasu AJ, Ting DSJ, Elangovan K, Gutierrez L, Tan TF, Ting DSW. Large language models in medicine. Nat Med. 2023;29(8):1930-1940. https://doi.org/10.1038/s41591-023-02448-8",
+  "doi": "10.1038/s41591-023-02448-8",
+  "arxiv": null,
+  "years_in_line": [
+   "2023",
+   "1930",
+   "1940"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2023', '1930', '1940'] api=[2023]"
+  ],
+  "api": {
+   "title": "Large language models in medicine",
+   "container": "Nature Medicine",
+   "short_container": "Nat Med",
+   "type": "journal-article",
+   "volume": "29",
+   "issue": "8",
+   "pages": "1930-1940",
+   "article_number": null,
+   "years": [
+    2023
+   ],
+   "authors": [
+    {
+     "family": "Thirunavukarasu",
+     "given": "Arun James"
+    },
+    {
+     "family": "Ting",
+     "given": "Darren Shu Jeng"
+    },
+    {
+     "family": "Elangovan",
+     "given": "Kabilan"
+    },
+    {
+     "family": "Gutierrez",
+     "given": "Laura"
+    },
+    {
+     "family": "Tan",
+     "given": "Ting Fang"
+    },
+    {
+     "family": "Ting",
+     "given": "Daniel Shu Wei"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41591-023-02448-8"
+  },
+  "pmid": "37460753",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "29": {
+  "n": 29,
+  "line": "Singhal K, Azizi S, Tu T, et al. Large language models encode clinical knowledge. Nature. 2023;620(7972):172-180. https://doi.org/10.1038/s41586-023-06291-2",
+  "doi": "10.1038/s41586-023-06291-2",
+  "arxiv": null,
+  "years_in_line": [
+   "2023"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2023'] api=[2023]"
+  ],
+  "api": {
+   "title": "Large language models encode clinical knowledge",
+   "container": "Nature",
+   "short_container": "Nature",
+   "type": "journal-article",
+   "volume": "620",
+   "issue": "7972",
+   "pages": "172-180",
+   "article_number": null,
+   "years": [
+    2023
+   ],
+   "authors": [
+    {
+     "family": "Singhal",
+     "given": "Karan"
+    },
+    {
+     "family": "Azizi",
+     "given": "Shekoofeh"
+    },
+    {
+     "family": "Tu",
+     "given": "Tao"
+    },
+    {
+     "family": "Mahdavi",
+     "given": "S. Sara"
+    },
+    {
+     "family": "Wei",
+     "given": "Jason"
+    },
+    {
+     "family": "Chung",
+     "given": "Hyung Won"
+    },
+    {
+     "family": "Scales",
+     "given": "Nathan"
+    },
+    {
+     "family": "Tanwani",
+     "given": "Ajay"
+    },
+    {
+     "family": "Cole-Lewis",
+     "given": "Heather"
+    },
+    {
+     "family": "Pfohl",
+     "given": "Stephen"
+    },
+    {
+     "family": "Payne",
+     "given": "Perry"
+    },
+    {
+     "family": "Seneviratne",
+     "given": "Martin"
+    },
+    {
+     "family": "Gamble",
+     "given": "Paul"
+    },
+    {
+     "family": "Kelly",
+     "given": "Chris"
+    },
+    {
+     "family": "Babiker",
+     "given": "Abubakr"
+    },
+    {
+     "family": "Schärli",
+     "given": "Nathanael"
+    },
+    {
+     "family": "Chowdhery",
+     "given": "Aakanksha"
+    },
+    {
+     "family": "Mansfield",
+     "given": "Philip"
+    },
+    {
+     "family": "Demner-Fushman",
+     "given": "Dina"
+    },
+    {
+     "family": "Agüera y Arcas",
+     "given": "Blaise"
+    },
+    {
+     "family": "Webster",
+     "given": "Dale"
+    },
+    {
+     "family": "Corrado",
+     "given": "Greg S."
+    },
+    {
+     "family": "Matias",
+     "given": "Yossi"
+    },
+    {
+     "family": "Chou",
+     "given": "Katherine"
+    },
+    {
+     "family": "Gottweis",
+     "given": "Juraj"
+    },
+    {
+     "family": "Tomasev",
+     "given": "Nenad"
+    },
+    {
+     "family": "Liu",
+     "given": "Yun"
+    },
+    {
+     "family": "Rajkomar",
+     "given": "Alvin"
+    },
+    {
+     "family": "Barral",
+     "given": "Joelle"
+    },
+    {
+     "family": "Semturs",
+     "given": "Christopher"
+    },
+    {
+     "family": "Karthikesalingam",
+     "given": "Alan"
+    },
+    {
+     "family": "Natarajan",
+     "given": "Vivek"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41586-023-06291-2"
+  },
+  "pmid": "37438534",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "30": {
+  "n": 30,
+  "line": "Singhal K, Tu T, Gottweis J, et al. Toward expert-level medical question answering with large language models. Nat Med. 2025;31(3):943-950. https://doi.org/10.1038/s41591-024-03423-7",
+  "doi": "10.1038/s41591-024-03423-7",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "Toward expert-level medical question answering with large language models",
+   "container": "Nature Medicine",
+   "short_container": "Nat Med",
+   "type": "journal-article",
+   "volume": "31",
+   "issue": "3",
+   "pages": "943-950",
+   "article_number": null,
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Singhal",
+     "given": "Karan"
+    },
+    {
+     "family": "Tu",
+     "given": "Tao"
+    },
+    {
+     "family": "Gottweis",
+     "given": "Juraj"
+    },
+    {
+     "family": "Sayres",
+     "given": "Rory"
+    },
+    {
+     "family": "Wulczyn",
+     "given": "Ellery"
+    },
+    {
+     "family": "Amin",
+     "given": "Mohamed"
+    },
+    {
+     "family": "Hou",
+     "given": "Le"
+    },
+    {
+     "family": "Clark",
+     "given": "Kevin"
+    },
+    {
+     "family": "Pfohl",
+     "given": "Stephen R."
+    },
+    {
+     "family": "Cole-Lewis",
+     "given": "Heather"
+    },
+    {
+     "family": "Neal",
+     "given": "Darlene"
+    },
+    {
+     "family": "Rashid",
+     "given": "Qazi Mamunur"
+    },
+    {
+     "family": "Schaekermann",
+     "given": "Mike"
+    },
+    {
+     "family": "Wang",
+     "given": "Amy"
+    },
+    {
+     "family": "Dash",
+     "given": "Dev"
+    },
+    {
+     "family": "Chen",
+     "given": "Jonathan H."
+    },
+    {
+     "family": "Shah",
+     "given": "Nigam H."
+    },
+    {
+     "family": "Lachgar",
+     "given": "Sami"
+    },
+    {
+     "family": "Mansfield",
+     "given": "Philip Andrew"
+    },
+    {
+     "family": "Prakash",
+     "given": "Sushant"
+    },
+    {
+     "family": "Green",
+     "given": "Bradley"
+    },
+    {
+     "family": "Dominowska",
+     "given": "Ewa"
+    },
+    {
+     "family": "Agüera y Arcas",
+     "given": "Blaise"
+    },
+    {
+     "family": "Tomašev",
+     "given": "Nenad"
+    },
+    {
+     "family": "Liu",
+     "given": "Yun"
+    },
+    {
+     "family": "Wong",
+     "given": "Renee"
+    },
+    {
+     "family": "Semturs",
+     "given": "Christopher"
+    },
+    {
+     "family": "Mahdavi",
+     "given": "S. Sara"
+    },
+    {
+     "family": "Barral",
+     "given": "Joelle K."
+    },
+    {
+     "family": "Webster",
+     "given": "Dale R."
+    },
+    {
+     "family": "Corrado",
+     "given": "Greg S."
+    },
+    {
+     "family": "Matias",
+     "given": "Yossi"
+    },
+    {
+     "family": "Azizi",
+     "given": "Shekoofeh"
+    },
+    {
+     "family": "Karthikesalingam",
+     "given": "Alan"
+    },
+    {
+     "family": "Natarajan",
+     "given": "Vivek"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41591-024-03423-7"
+  },
+  "pmid": "39779926",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "31": {
+  "n": 31,
+  "line": "Wang Y, Tan W, Cheng S, et al. Large Language Model Agent for Managing Patients With Suspected Hypertension. Hypertension. 2026;83(1):212-224. https://doi.org/10.1161/hypertensionaha.125.25305",
+  "doi": "10.1161/hypertensionaha.125.25305",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026'] api=[2025, 2026]"
+  ],
+  "api": {
+   "title": "Large Language Model Agent for Managing Patients With Suspected Hypertension",
+   "container": "Hypertension",
+   "short_container": "Hypertension",
+   "type": "journal-article",
+   "volume": "83",
+   "issue": "1",
+   "pages": "212-224",
+   "article_number": null,
+   "years": [
+    2025,
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Wang",
+     "given": "Yijun"
+    },
+    {
+     "family": "Tan",
+     "given": "Wuping"
+    },
+    {
+     "family": "Cheng",
+     "given": "Siyi"
+    },
+    {
+     "family": "Peng",
+     "given": "Chen"
+    },
+    {
+     "family": "Peng",
+     "given": "Jin"
+    },
+    {
+     "family": "Qin",
+     "given": "Fanglin"
+    },
+    {
+     "family": "Tang",
+     "given": "Long"
+    },
+    {
+     "family": "Zhu",
+     "given": "Tongjian"
+    },
+    {
+     "family": "Wu",
+     "given": "Bing"
+    },
+    {
+     "family": "Liu",
+     "given": "Jinjun"
+    },
+    {
+     "family": "Wang",
+     "given": "Jun"
+    }
+   ],
+   "url": "https://doi.org/10.1161/hypertensionaha.125.25305"
+  },
+  "pmid": "41064862",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "32": {
+  "n": 32,
+  "line": "Sha H, Gong F, Liu B, Liu R, Wang H, Wu T. Leveraging Retrieval-Augmented Large Language Models for Dietary Recommendations With Traditional Chinese Medicine's Medicine Food Homology: Algorithm Development and Validation. JMIR Med Inform. 2025;13:e75279-e75279. https://doi.org/10.2196/75279",
+  "doi": "10.2196/75279",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "Leveraging Retrieval-Augmented Large Language Models for Dietary Recommendations With Traditional Chinese Medicine’s Medicine Food Homology: Algorithm Development and Validation",
+   "container": "JMIR Medical Informatics",
+   "short_container": "JMIR Med Inform",
+   "type": "journal-article",
+   "volume": "13",
+   "issue": null,
+   "pages": "e75279-e75279",
+   "article_number": "v13i1e75279",
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Sha",
+     "given": "Hangyu"
+    },
+    {
+     "family": "Gong",
+     "given": "Fan"
+    },
+    {
+     "family": "Liu",
+     "given": "Bo"
+    },
+    {
+     "family": "Liu",
+     "given": "Runfeng"
+    },
+    {
+     "family": "Wang",
+     "given": "Haofen"
+    },
+    {
+     "family": "Wu",
+     "given": "Tianxing"
+    }
+   ],
+   "url": "https://doi.org/10.2196/75279"
+  },
+  "pmid": "40840437",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "33": {
+  "n": 33,
+  "line": "Wang Z, Jin Q, Wei CH, et al. GeneAgent: self-verification language agent for gene-set analysis using domain databases. Nat Methods. 2025;22(8):1677-1685. https://doi.org/10.1038/s41592-025-02748-6",
+  "doi": "10.1038/s41592-025-02748-6",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+   "container": "Nature Methods",
+   "short_container": "Nat Methods",
+   "type": "journal-article",
+   "volume": "22",
+   "issue": "8",
+   "pages": "1677-1685",
+   "article_number": null,
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Wang",
+     "given": "Zhizheng"
+    },
+    {
+     "family": "Jin",
+     "given": "Qiao"
+    },
+    {
+     "family": "Wei",
+     "given": "Chih-Hsuan"
+    },
+    {
+     "family": "Tian",
+     "given": "Shubo"
+    },
+    {
+     "family": "Lai",
+     "given": "Po-Ting"
+    },
+    {
+     "family": "Zhu",
+     "given": "Qingqing"
+    },
+    {
+     "family": "Day",
+     "given": "Chi-Ping"
+    },
+    {
+     "family": "Ross",
+     "given": "Christina"
+    },
+    {
+     "family": "Leaman",
+     "given": "Robert"
+    },
+    {
+     "family": "Lu",
+     "given": "Zhiyong"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41592-025-02748-6"
+  },
+  "pmid": "40721871",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "34": {
+  "n": 34,
+  "line": "Ji Z, Lee N, Frieske R, et al. Survey of Hallucination in Natural Language Generation. ACM Comput. Surv. 2023;55(12):1-38. https://doi.org/10.1145/3571730",
+  "doi": "10.1145/3571730",
+  "arxiv": null,
+  "years_in_line": [
+   "2023"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2023'] api=[2022, 2023]"
+  ],
+  "api": {
+   "title": "Survey of Hallucination in Natural Language Generation",
+   "container": "ACM Computing Surveys",
+   "short_container": "ACM Comput. Surv.",
+   "type": "journal-article",
+   "volume": "55",
+   "issue": "12",
+   "pages": "1-38",
+   "article_number": null,
+   "years": [
+    2022,
+    2023
+   ],
+   "authors": [
+    {
+     "family": "Ji",
+     "given": "Ziwei"
+    },
+    {
+     "family": "Lee",
+     "given": "Nayeon"
+    },
+    {
+     "family": "Frieske",
+     "given": "Rita"
+    },
+    {
+     "family": "Yu",
+     "given": "Tiezheng"
+    },
+    {
+     "family": "Su",
+     "given": "Dan"
+    },
+    {
+     "family": "Xu",
+     "given": "Yan"
+    },
+    {
+     "family": "Ishii",
+     "given": "Etsuko"
+    },
+    {
+     "family": "Bang",
+     "given": "Ye Jin"
+    },
+    {
+     "family": "Madotto",
+     "given": "Andrea"
+    },
+    {
+     "family": "Fung",
+     "given": "Pascale"
+    }
+   ],
+   "url": "https://doi.org/10.1145/3571730"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "35": {
+  "n": 35,
+  "line": "Fast D, Adams LC, Busch F, et al. Autonomous medical evaluation for guideline adherence of large language models. npj Digit. Med. 2024;7(1):358. https://doi.org/10.1038/s41746-024-01356-6",
+  "doi": "10.1038/s41746-024-01356-6",
+  "arxiv": null,
+  "years_in_line": [
+   "2024"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2024'] api=[2024]"
+  ],
+  "api": {
+   "title": "Autonomous medical evaluation for guideline adherence of large language models",
+   "container": "npj Digital Medicine",
+   "short_container": "npj Digit. Med.",
+   "type": "journal-article",
+   "volume": "7",
+   "issue": "1",
+   "pages": null,
+   "article_number": "358",
+   "years": [
+    2024
+   ],
+   "authors": [
+    {
+     "family": "Fast",
+     "given": "Dennis"
+    },
+    {
+     "family": "Adams",
+     "given": "Lisa C."
+    },
+    {
+     "family": "Busch",
+     "given": "Felix"
+    },
+    {
+     "family": "Fallon",
+     "given": "Conor"
+    },
+    {
+     "family": "Huppertz",
+     "given": "Marc"
+    },
+    {
+     "family": "Siepmann",
+     "given": "Robert"
+    },
+    {
+     "family": "Prucker",
+     "given": "Philipp"
+    },
+    {
+     "family": "Bayerl",
+     "given": "Nadine"
+    },
+    {
+     "family": "Truhn",
+     "given": "Daniel"
+    },
+    {
+     "family": "Makowski",
+     "given": "Marcus"
+    },
+    {
+     "family": "Löser",
+     "given": "Alexander"
+    },
+    {
+     "family": "Bressem",
+     "given": "Keno K."
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41746-024-01356-6"
+  },
+  "pmid": "39668168",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "36": {
+  "n": 36,
+  "line": "Lewis P, Perez E, Piktus A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. Adv Neural Inf Process Syst. 2020;33:9459-74. arXiv:2005.11401 (verified via arXiv API).",
+  "doi": null,
+  "arxiv": "2005.11401",
+  "years_in_line": [
+   "2020",
+   "2005"
+  ],
+  "status": "OK",
+  "source": "arXiv",
+  "errors": [],
+  "warnings": [],
+  "api": {
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "authors": [
+    "Patrick Lewis",
+    "Ethan Perez",
+    "Aleksandra Piktus",
+    "Fabio Petroni",
+    "Vladimir Karpukhin",
+    "Naman Goyal",
+    "Heinrich Küttler",
+    "Mike Lewis",
+    "Wen-tau Yih",
+    "Tim Rocktäschel",
+    "Sebastian Riedel",
+    "Douwe Kiela"
+   ],
+   "published_year": "2020"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": true,
+  "seq_sim": 1.0
+ },
+ "37": {
+  "n": 37,
+  "line": "Xiong G, Jin Q, Lu Z, Zhang A. Benchmarking Retrieval-Augmented Generation for Medicine. Findings of the Association for Computational Linguistics ACL 2024. 2024:6233-6251. https://doi.org/10.18653/v1/2024.findings-acl.372",
+  "doi": "10.18653/v1/2024.findings-acl.372",
+  "arxiv": null,
+  "years_in_line": [
+   "2024",
+   "2024"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2024', '2024'] api=[2024]"
+  ],
+  "api": {
+   "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+   "container": "Findings of the Association for Computational Linguistics ACL 2024",
+   "short_container": "",
+   "type": "proceedings-article",
+   "volume": null,
+   "issue": null,
+   "pages": "6233-6251",
+   "article_number": null,
+   "years": [
+    2024
+   ],
+   "authors": [
+    {
+     "family": "Xiong",
+     "given": "Guangzhi"
+    },
+    {
+     "family": "Jin",
+     "given": "Qiao"
+    },
+    {
+     "family": "Lu",
+     "given": "Zhiyong"
+    },
+    {
+     "family": "Zhang",
+     "given": "Aidong"
+    }
+   ],
+   "url": "https://doi.org/10.18653/v1/2024.findings-acl.372"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "38": {
+  "n": 38,
+  "line": "Sesen MB, Au Yeung JA, Asgari E. Development and evaluation of Retrieval-Augmented Generation (RAG) and GraphRAG for guideline-based clinical decision support in chronic kidney disease. BMJ Digit Health. 2026;2(1):e000041. https://doi.org/10.1136/bmjdh-2026-000041 (verified via Crossref API, 2026-11-20; author name as printed in the article byline).",
+  "doi": "10.1136/bmjdh-2026-000041",
+  "arxiv": null,
+  "years_in_line": [
+   "2026",
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026', '2026'] api=[2026]"
+  ],
+  "api": {
+   "title": "Development and evaluation of Retrieval-Augmented Generation (RAG) and GraphRAG for guideline-based clinical decision support in chronic kidney disease",
+   "container": "BMJ Digital Health &amp; AI",
+   "short_container": "BMJ Digit Health",
+   "type": "journal-article",
+   "volume": "2",
+   "issue": "1",
+   "pages": "e000041",
+   "article_number": null,
+   "years": [
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Sesen",
+     "given": "M Berkan"
+    },
+    {
+     "family": "Yeung",
+     "given": "Joshua Au"
+    },
+    {
+     "family": "Asgari",
+     "given": "Elham"
+    }
+   ],
+   "url": "https://doi.org/10.1136/bmjdh-2026-000041"
+  },
+  "pmid": "42990834",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "39": {
+  "n": 39,
+  "line": "Hao S, Chai C, Li G, Tang N, Wang N, Yu X. Outdated Fact Detection in Knowledge Bases. In: 2020 IEEE 36th International Conference on Data Engineering (ICDE). IEEE; 2020:1890-1893. https://doi.org/10.1109/icde48307.2020.00196",
+  "doi": "10.1109/icde48307.2020.00196",
+  "arxiv": null,
+  "years_in_line": [
+   "2020",
+   "2020"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020', '2020'] api=[2020]"
+  ],
+  "api": {
+   "title": "Outdated Fact Detection in Knowledge Bases",
+   "container": "2020 IEEE 36th International Conference on Data Engineering (ICDE)",
+   "short_container": "",
+   "type": "proceedings-article",
+   "volume": null,
+   "issue": null,
+   "pages": "1890-1893",
+   "article_number": null,
+   "years": [
+    2020
+   ],
+   "authors": [
+    {
+     "family": "Hao",
+     "given": "Shuang"
+    },
+    {
+     "family": "Chai",
+     "given": "Chengliang"
+    },
+    {
+     "family": "Li",
+     "given": "Guoliang"
+    },
+    {
+     "family": "Tang",
+     "given": "Nan"
+    },
+    {
+     "family": "Wang",
+     "given": "Ning"
+    },
+    {
+     "family": "Yu",
+     "given": "Xiang"
+    }
+   ],
+   "url": "https://doi.org/10.1109/icde48307.2020.00196"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "40": {
+  "n": 40,
+  "line": "Ray CE, Wilson GM, Hughes AM, et al. Alert fatigue measurement in clinical decision support: a systematic review. Journal of the American Medical Informatics Association. 2026;33(8):1523-1531. https://doi.org/10.1093/jamia/ocag064",
+  "doi": "10.1093/jamia/ocag064",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026'] api=[2026]"
+  ],
+  "api": {
+   "title": "Alert fatigue measurement in clinical decision support: a systematic review",
+   "container": "Journal of the American Medical Informatics Association",
+   "short_container": "",
+   "type": "journal-article",
+   "volume": "33",
+   "issue": "8",
+   "pages": "1523-1531",
+   "article_number": null,
+   "years": [
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Ray",
+     "given": "Cara E"
+    },
+    {
+     "family": "Wilson",
+     "given": "Geneva M"
+    },
+    {
+     "family": "Hughes",
+     "given": "Ashley M"
+    },
+    {
+     "family": "Cunningham Goedken",
+     "given": "Cassie"
+    },
+    {
+     "family": "Liu",
+     "given": "Eric Ping-Fei"
+    },
+    {
+     "family": "Fitzpatrick",
+     "given": "Margaret A"
+    },
+    {
+     "family": "Suda",
+     "given": "Katie J"
+    },
+    {
+     "family": "Kota",
+     "given": "Satya Manasa"
+    },
+    {
+     "family": "Nwankpa",
+     "given": "Chinonyerem"
+    },
+    {
+     "family": "Evans",
+     "given": "Charlesnika T"
+    }
+   ],
+   "url": "https://doi.org/10.1093/jamia/ocag064"
+  },
+  "pmid": "42148822",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "41": {
+  "n": 41,
+  "line": "Sutton RT, Pincock D, Baumgart DC, Sadowski DC, Fedorak RN, Kroeker KI. An overview of clinical decision support systems: benefits, risks, and strategies for success. npj Digit. Med. 2020;3(1):17. https://doi.org/10.1038/s41746-020-0221-y",
+  "doi": "10.1038/s41746-020-0221-y",
+  "arxiv": null,
+  "years_in_line": [
+   "2020"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2020'] api=[2020]"
+  ],
+  "api": {
+   "title": "An overview of clinical decision support systems: benefits, risks, and strategies for success",
+   "container": "npj Digital Medicine",
+   "short_container": "npj Digit. Med.",
+   "type": "journal-article",
+   "volume": "3",
+   "issue": "1",
+   "pages": null,
+   "article_number": "17",
+   "years": [
+    2020
+   ],
+   "authors": [
+    {
+     "family": "Sutton",
+     "given": "Reed T."
+    },
+    {
+     "family": "Pincock",
+     "given": "David"
+    },
+    {
+     "family": "Baumgart",
+     "given": "Daniel C."
+    },
+    {
+     "family": "Sadowski",
+     "given": "Daniel C."
+    },
+    {
+     "family": "Fedorak",
+     "given": "Richard N."
+    },
+    {
+     "family": "Kroeker",
+     "given": "Karen I."
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41746-020-0221-y"
+  },
+  "pmid": "32047862",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "42": {
+  "n": 42,
+  "line": "Pan S, Luo L, Wang Y, Chen C, Wang J, Wu X. Unifying Large Language Models and Knowledge Graphs: A Roadmap. IEEE Trans. Knowl. Data Eng. 2024;36(7):3580-3599. https://doi.org/10.1109/tkde.2024.3352100",
+  "doi": "10.1109/tkde.2024.3352100",
+  "arxiv": null,
+  "years_in_line": [
+   "2024"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2024'] api=[2024]"
+  ],
+  "api": {
+   "title": "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+   "container": "IEEE Transactions on Knowledge and Data Engineering",
+   "short_container": "IEEE Trans. Knowl. Data Eng.",
+   "type": "journal-article",
+   "volume": "36",
+   "issue": "7",
+   "pages": "3580-3599",
+   "article_number": null,
+   "years": [
+    2024
+   ],
+   "authors": [
+    {
+     "family": "Pan",
+     "given": "Shirui"
+    },
+    {
+     "family": "Luo",
+     "given": "Linhao"
+    },
+    {
+     "family": "Wang",
+     "given": "Yufei"
+    },
+    {
+     "family": "Chen",
+     "given": "Chen"
+    },
+    {
+     "family": "Wang",
+     "given": "Jiapu"
+    },
+    {
+     "family": "Wu",
+     "given": "Xindong"
+    }
+   ],
+   "url": "https://doi.org/10.1109/tkde.2024.3352100"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "43": {
+  "n": 43,
+  "line": "Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. https://doi.org/10.1136/bmj-2023-078378",
+  "doi": "10.1136/bmj-2023-078378",
+  "arxiv": null,
+  "years_in_line": [
+   "2024"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2024'] api=[2024]"
+  ],
+  "api": {
+   "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+   "container": "BMJ",
+   "short_container": "BMJ",
+   "type": "journal-article",
+   "volume": "385",
+   "issue": null,
+   "pages": "e078378",
+   "article_number": null,
+   "years": [
+    2024
+   ],
+   "authors": [
+    {
+     "family": "Collins",
+     "given": "Gary S"
+    },
+    {
+     "family": "Moons",
+     "given": "Karel G M"
+    },
+    {
+     "family": "Dhiman",
+     "given": "Paula"
+    },
+    {
+     "family": "Riley",
+     "given": "Richard D"
+    },
+    {
+     "family": "Beam",
+     "given": "Andrew L"
+    },
+    {
+     "family": "Van Calster",
+     "given": "Ben"
+    },
+    {
+     "family": "Ghassemi",
+     "given": "Marzyeh"
+    },
+    {
+     "family": "Liu",
+     "given": "Xiaoxuan"
+    },
+    {
+     "family": "Reitsma",
+     "given": "Johannes B"
+    },
+    {
+     "family": "van Smeden",
+     "given": "Maarten"
+    },
+    {
+     "family": "Boulesteix",
+     "given": "Anne-Laure"
+    },
+    {
+     "family": "Camaradou",
+     "given": "Jennifer Catherine"
+    },
+    {
+     "family": "Celi",
+     "given": "Leo Anthony"
+    },
+    {
+     "family": "Denaxas",
+     "given": "Spiros"
+    },
+    {
+     "family": "Denniston",
+     "given": "Alastair K"
+    },
+    {
+     "family": "Glocker",
+     "given": "Ben"
+    },
+    {
+     "family": "Golub",
+     "given": "Robert M"
+    },
+    {
+     "family": "Harvey",
+     "given": "Hugh"
+    },
+    {
+     "family": "Heinze",
+     "given": "Georg"
+    },
+    {
+     "family": "Hoffman",
+     "given": "Michael M"
+    },
+    {
+     "family": "Kengne",
+     "given": "André Pascal"
+    },
+    {
+     "family": "Lam",
+     "given": "Emily"
+    },
+    {
+     "family": "Lee",
+     "given": "Naomi"
+    },
+    {
+     "family": "Loder",
+     "given": "Elizabeth W"
+    },
+    {
+     "family": "Maier-Hein",
+     "given": "Lena"
+    },
+    {
+     "family": "Mateen",
+     "given": "Bilal A"
+    },
+    {
+     "family": "McCradden",
+     "given": "Melissa D"
+    },
+    {
+     "family": "Oakden-Rayner",
+     "given": "Lauren"
+    },
+    {
+     "family": "Ordish",
+     "given": "Johan"
+    },
+    {
+     "family": "Parnell",
+     "given": "Richard"
+    },
+    {
+     "family": "Rose",
+     "given": "Sherri"
+    },
+    {
+     "family": "Singh",
+     "given": "Karandeep"
+    },
+    {
+     "family": "Wynants",
+     "given": "Laure"
+    },
+    {
+     "family": "Logullo",
+     "given": "Patricia"
+    }
+   ],
+   "url": "https://doi.org/10.1136/bmj-2023-078378"
+  },
+  "pmid": "38626948",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "44": {
+  "n": 44,
+  "line": "Vasey B, Nagendran M, Campbell B, et al. Reporting guideline for the early stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI. BMJ. 2022;377:e070904. https://doi.org/10.1136/bmj-2022-070904",
+  "doi": "10.1136/bmj-2022-070904",
+  "arxiv": null,
+  "years_in_line": [
+   "2022"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2022'] api=[2022]"
+  ],
+  "api": {
+   "title": "Reporting guideline for the early stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI",
+   "container": "BMJ",
+   "short_container": "BMJ",
+   "type": "journal-article",
+   "volume": "377",
+   "issue": null,
+   "pages": "e070904",
+   "article_number": null,
+   "years": [
+    2022
+   ],
+   "authors": [
+    {
+     "family": "Vasey",
+     "given": "Baptiste"
+    },
+    {
+     "family": "Nagendran",
+     "given": "Myura"
+    },
+    {
+     "family": "Campbell",
+     "given": "Bruce"
+    },
+    {
+     "family": "Clifton",
+     "given": "David A"
+    },
+    {
+     "family": "Collins",
+     "given": "Gary S"
+    },
+    {
+     "family": "Denaxas",
+     "given": "Spiros"
+    },
+    {
+     "family": "Denniston",
+     "given": "Alastair K"
+    },
+    {
+     "family": "Faes",
+     "given": "Livia"
+    },
+    {
+     "family": "Geerts",
+     "given": "Bart"
+    },
+    {
+     "family": "Ibrahim",
+     "given": "Mudathir"
+    },
+    {
+     "family": "Liu",
+     "given": "Xiaoxuan"
+    },
+    {
+     "family": "Mateen",
+     "given": "Bilal A"
+    },
+    {
+     "family": "Mathur",
+     "given": "Piyush"
+    },
+    {
+     "family": "McCradden",
+     "given": "Melissa D"
+    },
+    {
+     "family": "Morgan",
+     "given": "Lauren"
+    },
+    {
+     "family": "Ordish",
+     "given": "Johan"
+    },
+    {
+     "family": "Rogers",
+     "given": "Campbell"
+    },
+    {
+     "family": "Saria",
+     "given": "Suchi"
+    },
+    {
+     "family": "Ting",
+     "given": "Daniel S W"
+    },
+    {
+     "family": "Watkinson",
+     "given": "Peter"
+    },
+    {
+     "family": "Weber",
+     "given": "Wim"
+    },
+    {
+     "family": "Wheatstone",
+     "given": "Peter"
+    },
+    {
+     "family": "McCulloch",
+     "given": "Peter"
+    }
+   ],
+   "url": "https://doi.org/10.1136/bmj-2022-070904"
+  },
+  "pmid": "35584845",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "45": {
+  "n": 45,
+  "line": "Epstein JI, Amin MB, Reuter VE, Humphrey PA. Contemporary Gleason Grading of Prostatic Carcinoma: An Update With Discussion on Practical Issues to Implement the 2014 International Society of Urological Pathology (ISUP) Consensus Conference on Gleason Grading of Prostatic Carcinoma. American Journal of Surgical Pathology. 2017;41(4):e1-e7. https://doi.org/10.1097/pas.0000000000000820",
+  "doi": "10.1097/pas.0000000000000820",
+  "arxiv": null,
+  "years_in_line": [
+   "2014",
+   "2017"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2014', '2017'] api=[2017]"
+  ],
+  "api": {
+   "title": "Contemporary Gleason Grading of Prostatic Carcinoma",
+   "container": "American Journal of Surgical Pathology",
+   "short_container": "",
+   "type": "journal-article",
+   "volume": "41",
+   "issue": "4",
+   "pages": "e1-e7",
+   "article_number": null,
+   "years": [
+    2017
+   ],
+   "authors": [
+    {
+     "family": "Epstein",
+     "given": "Jonathan I."
+    },
+    {
+     "family": "Amin",
+     "given": "Mahul B."
+    },
+    {
+     "family": "Reuter",
+     "given": "Victor E."
+    },
+    {
+     "family": "Humphrey",
+     "given": "Peter A."
+    }
+   ],
+   "url": "https://doi.org/10.1097/pas.0000000000000820"
+  },
+  "pmid": "28177964",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 0.92
+ },
+ "46": {
+  "n": 46,
+  "line": "Guo Z, Xia L, Yu Y, Ao T, Huang C. LightRAG: simple and fast retrieval-augmented generation. arXiv:2410.05779, 2024 (verified against arXiv listing).",
+  "doi": null,
+  "arxiv": "2410.05779",
+  "years_in_line": [
+   "2024"
+  ],
+  "status": "OK",
+  "source": "arXiv",
+  "errors": [],
+  "warnings": [],
+  "api": {
+   "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+   "authors": [
+    "Zirui Guo",
+    "Lianghao Xia",
+    "Yanhua Yu",
+    "Tu Ao",
+    "Chao Huang"
+   ],
+   "published_year": "2024"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": true,
+  "seq_sim": 1.0
+ },
+ "47": {
+  "n": 47,
+  "line": "Borghesi M, Ahmed H, Nam R, et al. Complications After Systematic, Random, and Image-guided Prostate Biopsy. European Urology. 2017;71(3):353-365. https://doi.org/10.1016/j.eururo.2016.08.004",
+  "doi": "10.1016/j.eururo.2016.08.004",
+  "arxiv": null,
+  "years_in_line": [
+   "2017"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2017'] api=[2016, 2017]"
+  ],
+  "api": {
+   "title": "Complications After Systematic, Random, and Image-guided Prostate Biopsy",
+   "container": "European Urology",
+   "short_container": "European Urology",
+   "type": "journal-article",
+   "volume": "71",
+   "issue": "3",
+   "pages": "353-365",
+   "article_number": null,
+   "years": [
+    2016,
+    2017
+   ],
+   "authors": [
+    {
+     "family": "Borghesi",
+     "given": "Marco"
+    },
+    {
+     "family": "Ahmed",
+     "given": "Hashim"
+    },
+    {
+     "family": "Nam",
+     "given": "Robert"
+    },
+    {
+     "family": "Schaeffer",
+     "given": "Edward"
+    },
+    {
+     "family": "Schiavina",
+     "given": "Riccardo"
+    },
+    {
+     "family": "Taneja",
+     "given": "Samir"
+    },
+    {
+     "family": "Weidner",
+     "given": "Wolfgang"
+    },
+    {
+     "family": "Loeb",
+     "given": "Stacy"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.eururo.2016.08.004"
+  },
+  "pmid": "27543165",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "48": {
+  "n": 48,
+  "line": "Morote J, Schwartzmann I, Celma A, et al. The current recommendation for the management of isolated high‐grade prostatic intraepithelial neoplasia. BJU International. 2021;129(5):627-633. https://doi.org/10.1111/bju.15568",
+  "doi": "10.1111/bju.15568",
+  "arxiv": null,
+  "years_in_line": [
+   "2021"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2021'] api=[2021, 2022]"
+  ],
+  "api": {
+   "title": "The current recommendation for the management of isolated high‐grade prostatic intraepithelial neoplasia",
+   "container": "BJU International",
+   "short_container": "BJU International",
+   "type": "journal-article",
+   "volume": "129",
+   "issue": "5",
+   "pages": "627-633",
+   "article_number": null,
+   "years": [
+    2021,
+    2022
+   ],
+   "authors": [
+    {
+     "family": "Morote",
+     "given": "Juan"
+    },
+    {
+     "family": "Schwartzmann",
+     "given": "Iván"
+    },
+    {
+     "family": "Celma",
+     "given": "Anna"
+    },
+    {
+     "family": "Roche",
+     "given": "Sarai"
+    },
+    {
+     "family": "de Torres",
+     "given": "Inés M."
+    },
+    {
+     "family": "Mast",
+     "given": "Richard"
+    },
+    {
+     "family": "Semidey",
+     "given": "Maria E."
+    },
+    {
+     "family": "Regis",
+     "given": "Lucas"
+    },
+    {
+     "family": "Santamaria",
+     "given": "Anna"
+    },
+    {
+     "family": "Planas",
+     "given": "Jacques"
+    },
+    {
+     "family": "Trilla",
+     "given": "Enrique"
+    }
+   ],
+   "url": "https://doi.org/10.1111/bju.15568"
+  },
+  "pmid": "34375498",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "49": {
+  "n": 49,
+  "line": "Ji WT, Jin XF, Wang Y. The Rate of Clinically Significant Prostate Cancer on Repeat Biopsy after a Diagnosis of Atypical Small Acinar Proliferation: A Systematic Review and Meta-Analysis. Oncology. 2023;102(7):631-640. https://doi.org/10.1159/000535123",
+  "doi": "10.1159/000535123",
+  "arxiv": null,
+  "years_in_line": [
+   "2023"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2023'] api=[2023, 2024]"
+  ],
+  "api": {
+   "title": "The Rate of Clinically Significant Prostate Cancer on Repeat Biopsy after a Diagnosis of Atypical Small Acinar Proliferation: A Systematic Review and Meta-Analysis",
+   "container": "Oncology",
+   "short_container": "Oncology",
+   "type": "journal-article",
+   "volume": "102",
+   "issue": "7",
+   "pages": "631-640",
+   "article_number": null,
+   "years": [
+    2023,
+    2024
+   ],
+   "authors": [
+    {
+     "family": "Ji",
+     "given": "Wen-Tong"
+    },
+    {
+     "family": "Jin",
+     "given": "Xue-Fei"
+    },
+    {
+     "family": "Wang",
+     "given": "Yao"
+    }
+   ],
+   "url": "https://doi.org/10.1159/000535123"
+  },
+  "pmid": "38061334",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "50": {
+  "n": 50,
+  "line": "Cohen J. A Coefficient of Agreement for Nominal Scales. Educational and Psychological Measurement. 1960;20(1):37-46. https://doi.org/10.1177/001316446002000104",
+  "doi": "10.1177/001316446002000104",
+  "arxiv": null,
+  "years_in_line": [
+   "1960"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['1960'] api=[1960, 2007]"
+  ],
+  "api": {
+   "title": "A Coefficient of Agreement for Nominal Scales",
+   "container": "Educational and Psychological Measurement",
+   "short_container": "Educational and Psychological Measurement",
+   "type": "journal-article",
+   "volume": "20",
+   "issue": "1",
+   "pages": "37-46",
+   "article_number": null,
+   "years": [
+    1960,
+    2007
+   ],
+   "authors": [
+    {
+     "family": "Cohen",
+     "given": "Jacob"
+    }
+   ],
+   "url": "https://doi.org/10.1177/001316446002000104"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "51": {
+  "n": 51,
+  "line": "Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society Series B: Statistical Methodology. 1995;57(1):289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+  "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+  "arxiv": null,
+  "years_in_line": [
+   "1995"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['1995'] api=[1995, 2018]"
+  ],
+  "api": {
+   "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+   "container": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+   "short_container": "",
+   "type": "journal-article",
+   "volume": "57",
+   "issue": "1",
+   "pages": "289-300",
+   "article_number": null,
+   "years": [
+    1995,
+    2018
+   ],
+   "authors": [
+    {
+     "family": "Benjamini",
+     "given": "Yoav"
+    },
+    {
+     "family": "Hochberg",
+     "given": "Yosef"
+    }
+   ],
+   "url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "52": {
+  "n": 52,
+  "line": "Fleiss JL. Measuring nominal scale agreement among many raters.. Psychological Bulletin. 1971;76(5):378-382. https://doi.org/10.1037/h0031619",
+  "doi": "10.1037/h0031619",
+  "arxiv": null,
+  "years_in_line": [
+   "1971"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['1971'] api=[1971, 2006]"
+  ],
+  "api": {
+   "title": "Measuring nominal scale agreement among many raters.",
+   "container": "Psychological Bulletin",
+   "short_container": "Psychological Bulletin",
+   "type": "journal-article",
+   "volume": "76",
+   "issue": "5",
+   "pages": "378-382",
+   "article_number": null,
+   "years": [
+    1971,
+    2006
+   ],
+   "authors": [
+    {
+     "family": "Fleiss",
+     "given": "Joseph L."
+    }
+   ],
+   "url": "https://doi.org/10.1037/h0031619"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "53": {
+  "n": 53,
+  "line": "Feinstein AR, Cicchetti DV. High agreement but low Kappa: I. the problems of two paradoxes. Journal of Clinical Epidemiology. 1990;43(6):543-549. https://doi.org/10.1016/0895-4356(90)90158-l",
+  "doi": "10.1016/0895-4356(90)90158-l",
+  "arxiv": null,
+  "years_in_line": [
+   "1990"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['1990'] api=[1990, 2004]"
+  ],
+  "api": {
+   "title": "High agreement but low Kappa: I. the problems of two paradoxes",
+   "container": "Journal of Clinical Epidemiology",
+   "short_container": "Journal of Clinical Epidemiology",
+   "type": "journal-article",
+   "volume": "43",
+   "issue": "6",
+   "pages": "543-549",
+   "article_number": null,
+   "years": [
+    1990,
+    2004
+   ],
+   "authors": [
+    {
+     "family": "Feinstein",
+     "given": "Alvan R."
+    },
+    {
+     "family": "Cicchetti",
+     "given": "Domenic V."
+    }
+   ],
+   "url": "https://doi.org/10.1016/0895-4356(90)90158-l"
+  },
+  "pmid": "2348207",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 0.92
+ },
+ "54": {
+  "n": 54,
+  "line": "Tung JYM, Le Q, Yao J, et al. Performance of Retrieval-Augmented Generation Large Language Models in Guideline-Concordant Prostate-Specific Antigen Testing: Comparative Study With Junior Clinicians. J Med Internet Res. 2025;27:e78393-e78393. https://doi.org/10.2196/78393",
+  "doi": "10.2196/78393",
+  "arxiv": null,
+  "years_in_line": [
+   "2025"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2025'] api=[2025]"
+  ],
+  "api": {
+   "title": "Performance of Retrieval-Augmented Generation Large Language Models in Guideline-Concordant Prostate-Specific Antigen Testing: Comparative Study With Junior Clinicians",
+   "container": "Journal of Medical Internet Research",
+   "short_container": "J Med Internet Res",
+   "type": "journal-article",
+   "volume": "27",
+   "issue": null,
+   "pages": "e78393-e78393",
+   "article_number": "v27i3e78393",
+   "years": [
+    2025
+   ],
+   "authors": [
+    {
+     "family": "Tung",
+     "given": "Joshua Yi Min"
+    },
+    {
+     "family": "Le",
+     "given": "Quan"
+    },
+    {
+     "family": "Yao",
+     "given": "Jinxuan"
+    },
+    {
+     "family": "Huang",
+     "given": "Yifei"
+    },
+    {
+     "family": "Lim",
+     "given": "Daniel Yan Zheng"
+    },
+    {
+     "family": "Sng",
+     "given": "Gerald Gui Ren"
+    },
+    {
+     "family": "Lau",
+     "given": "Rachel Shu En"
+    },
+    {
+     "family": "Tan",
+     "given": "Yu Guang"
+    },
+    {
+     "family": "Chen",
+     "given": "Kenneth"
+    },
+    {
+     "family": "Tay",
+     "given": "Kae Jack"
+    },
+    {
+     "family": "Tan",
+     "given": "Jen Hong"
+    },
+    {
+     "family": "Yuen",
+     "given": "John Shyi Peng"
+    },
+    {
+     "family": "Cheng",
+     "given": "Christopher Wai Sam"
+    },
+    {
+     "family": "Ho",
+     "given": "Henry Sun Sien"
+    }
+   ],
+   "url": "https://doi.org/10.2196/78393"
+  },
+  "pmid": "41259800",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "55": {
+  "n": 55,
+  "line": "Edge D, Trinh H, Cheng N, et al. From local to global: a Graph RAG approach to query-focused summarization. arXiv:2404.16130, 2024 (verified via arXiv API).",
+  "doi": null,
+  "arxiv": "2404.16130",
+  "years_in_line": [
+   "2024"
+  ],
+  "status": "OK",
+  "source": "arXiv",
+  "errors": [],
+  "warnings": [],
+  "api": {
+   "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+   "authors": [
+    "Darren Edge",
+    "Ha Trinh",
+    "Newman Cheng",
+    "Joshua Bradley",
+    "Alex Chao",
+    "Apurva Mody",
+    "Steven Truitt",
+    "Dasha Metropolitansky",
+    "Robert Osazuwa Ness",
+    "Jonathan Larson"
+   ],
+   "published_year": "2024"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": true,
+  "seq_sim": 1.0
+ },
+ "56": {
+  "n": 56,
+  "line": "Ayers JW, Poliak A, Dredze M, et al. Comparing Physician and Artificial Intelligence Chatbot Responses to Patient Questions Posted to a Public Social Media Forum. JAMA Intern Med. 2023;183(6):589. https://doi.org/10.1001/jamainternmed.2023.1838",
+  "doi": "10.1001/jamainternmed.2023.1838",
+  "arxiv": null,
+  "years_in_line": [
+   "2023"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2023'] api=[2023]"
+  ],
+  "api": {
+   "title": "Comparing Physician and Artificial Intelligence Chatbot Responses to Patient Questions Posted to a Public Social Media Forum",
+   "container": "JAMA Internal Medicine",
+   "short_container": "JAMA Intern Med",
+   "type": "journal-article",
+   "volume": "183",
+   "issue": "6",
+   "pages": "589",
+   "article_number": null,
+   "years": [
+    2023
+   ],
+   "authors": [
+    {
+     "family": "Ayers",
+     "given": "John W."
+    },
+    {
+     "family": "Poliak",
+     "given": "Adam"
+    },
+    {
+     "family": "Dredze",
+     "given": "Mark"
+    },
+    {
+     "family": "Leas",
+     "given": "Eric C."
+    },
+    {
+     "family": "Zhu",
+     "given": "Zechariah"
+    },
+    {
+     "family": "Kelley",
+     "given": "Jessica B."
+    },
+    {
+     "family": "Faix",
+     "given": "Dennis J."
+    },
+    {
+     "family": "Goodman",
+     "given": "Aaron M."
+    },
+    {
+     "family": "Longhurst",
+     "given": "Christopher A."
+    },
+    {
+     "family": "Hogarth",
+     "given": "Michael"
+    },
+    {
+     "family": "Smith",
+     "given": "Davey M."
+    }
+   ],
+   "url": "https://doi.org/10.1001/jamainternmed.2023.1838"
+  },
+  "pmid": "37115527",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "57": {
+  "n": 57,
+  "line": "Al-Khanaty A, Hennes D, Hofman MS, et al. Avoiding Prostate Biopsy in Early Prostate Cancer Detection: From Liquid Biopsy to PSMA-PET. European Urology Focus. 2026. https://doi.org/10.1016/j.euf.2026.05.019",
+  "doi": "10.1016/j.euf.2026.05.019",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "Crossref",
+  "errors": [],
+  "warnings": [
+   "year: line=['2026'] api=[2026]"
+  ],
+  "api": {
+   "title": "Avoiding Prostate Biopsy in Early Prostate Cancer Detection: From Liquid Biopsy to PSMA-PET",
+   "container": "European Urology Focus",
+   "short_container": "European Urology Focus",
+   "type": "journal-article",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "years": [
+    2026
+   ],
+   "authors": [
+    {
+     "family": "Al-Khanaty",
+     "given": "Abdullah"
+    },
+    {
+     "family": "Hennes",
+     "given": "David"
+    },
+    {
+     "family": "Hofman",
+     "given": "Michael S."
+    },
+    {
+     "family": "Buteau",
+     "given": "James"
+    },
+    {
+     "family": "Ye",
+     "given": "Dingwei"
+    },
+    {
+     "family": "Zhu",
+     "given": "Yao"
+    },
+    {
+     "family": "Eapen",
+     "given": "Renu"
+    },
+    {
+     "family": "Perera",
+     "given": "Marlon"
+    },
+    {
+     "family": "Murphy",
+     "given": "Declan G."
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.euf.2026.05.019"
+  },
+  "pmid": "42209339",
+  "title_sim": 1.0,
+  "year_ok": false,
+  "seq_sim": 1.0
+ },
+ "58": {
+  "n": 58,
+  "line": "XU Z. QianLieAnHui (probiopsy-rag): a hybrid rule-engine, knowledge-graph, and LLM-arbitration decision-support system for the prostate biopsy pathway, validated against the ProBIOPSY consensus [software, version v1.0.1]. Zenodo. 2026. https://doi.org/10.5281/zenodo.22898439 (verified via DataCite API).",
+  "doi": "10.5281/zenodo.22898439",
+  "arxiv": null,
+  "years_in_line": [
+   "2026"
+  ],
+  "status": "OK",
+  "source": "DataCite",
+  "errors": [],
+  "warnings": [],
+  "api": {
+   "title": "QianLieAnHui (probiopsy-rag): a hybrid rule-engine, knowledge-graph, and LLM-arbitration decision-support system for the prostate biopsy pathway, validated against the ProBIOPSY consensus",
+   "year": 2026,
+   "publisher": "Zenodo",
+   "creators": [
+    "XU, Zekun"
+   ],
+   "url": "https://zenodo.org/doi/10.5281/zenodo.22898439"
+  },
+  "pmid": null,
+  "title_sim": 1.0,
+  "year_ok": null,
+  "seq_sim": 0.938
+ }
+}
