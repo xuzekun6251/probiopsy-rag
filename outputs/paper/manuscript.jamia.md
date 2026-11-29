@@ -2,25 +2,13 @@
 
 **Running title:** A hybrid rule engine–knowledge graph–LLM agent for prostate biopsy decisions
 
-Zekun Xu<sup>1,\*</sup>, Min Ma<sup>1,\*\*</sup>, Ting Huang<sup>1,\*\*\*</sup>, Jiawei Jiang<sup>1</sup>, Hangming Jin<sup>2</sup>, Rongli Luo<sup>1</sup>, Min Xu<sup>1</sup>, Yongjin Fang<sup>2,#</sup>
-
-<sup>1</sup> Department of Urology Surgery, Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, P.R. China.
-
-<sup>2</sup> Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, P.R. China.
-
-<sup>\*</sup> First author. <sup>\*\*</sup> Co-first author. <sup>\*\*\*</sup> Co-first author; Zekun Xu, Min Ma, and Ting Huang contributed equally to the study.
-
-<sup>#</sup> Corresponding author: Yongjin Fang. E-mail: orsuanawehm@outlook.com; Telephone: +86 18005799688.
-
-**Keywords:** prostate cancer; prostate biopsy; clinical decision support; large language model; knowledge graph; retrieval-augmented generation
-
-**Word count:** abstract 249 / main text 3,987 (Introduction–Conclusions, excl. tables, captions, legends, references, declarations)
-
 > 2026-11-28 (JAMIA version): derived from manuscript.en.md for submission to JAMIA (Research and Applications) — abstract restructured to the JAMIA five-section format (Objective / Materials and Methods / Results / Discussion / Conclusion, ≤250 words); BMJ-specific elements removed (What this study adds / How this study might affect research, practice or policy / Patient and public involvement); main text compressed to within the 4,000-word limit per the JAMIA instructions (Acknowledgments and References excluded); title abbreviation expanded ("LLM-arbitration" → "large language model arbitration"); keywords trimmed to six; Table 4 body added from outputs/tables/table4_validation.md (previously caption-only); supplementary cross-references completed (S2, S5). All benchmark numbers, all 58 references, the action-space terminology scheme, and Figures 1–5 retained unchanged.
 >
 > 2026-11-28 (English-only): native-name gloss removed so the manuscript contains no Chinese characters; supplementary cross-reference for the patient-education consultations updated to the English translations (S7).
 >
-> 2026-11-29 (authorship): author list expanded for the journal title page — Zekun Xu, Min Ma, and Ting Huang (co-first authors), Jiawei Jiang, Hangming Jin, Rongli Luo, Min Xu, and corresponding author Yongjin Fang; affiliations updated to Jinhua Central Hospital; corresponding-author contact updated (orsuanawehm@outlook.com); CRediT roles drafted for all authors pending confirmation by the authors; acknowledgments and AI-use declaration adjusted to plural. Benchmark content unchanged.
+> 2026-11-29 (authorship): author list expanded for the journal title page — Zekun Xu, Min Ma, and Ting Huang (co-first authors), Jiawei Jiang, Hangming Jin, Rongli Luo, Min Xu, and corresponding author Yongjin Fang; affiliations updated to Jinhua Central Hospital; corresponding-author contact updated (orsuanawehm@outlook.com); CRediT roles drafted for all authors pending confirmation by the authors; acknowledgments and AI-use declaration adjusted to plural. Benchmark content unchanged. The author block, keywords, and word-count line were moved out of the manuscript body into the separate title page (title_page_JAMIA.docx), so the uploaded main document is anonymised; all authorship information lives in scripts/build_jamia_pkg.py build_title_page().
+>
+> 2026-11-29 (user-directed abstract edits): mirrored from the author's own Word edits of the manuscript — "voting; all 560 evidence packs" → "voting. All 560 evidence packs", "(pure LLM); κ 0.730" → "(pure LLM), κ 0.730", "versus 17.0%); a flagship" → "versus 17.0%). And a flagship" (abstract now 250 words, at the JAMIA limit). Benchmark numbers unchanged.
 
 ---
 
@@ -28,9 +16,9 @@ Zekun Xu<sup>1,\*</sup>, Min Ma<sup>1,\*\*</sup>, Ting Huang<sup>1,\*\*\*</sup>,
 
 **Objective:** To evaluate whether chaining deterministic rules, knowledge-graph retrieval, and large language model (LLM) arbitration can turn the written ProBIOPSY consensus into an executable, auditable decision-support agent for prostate biopsy.
 
-**Materials and Methods:** Four configurations answered the 112 ProBIOPSY consensus statements across five seeds under one generator (2,240 runs): a pure LLM, naive retrieval-augmented generation (RAG), GraphRAG-only retrieval, and the full agent QianLieAnHui, chaining a deterministic rule engine (16 hard-constraint rules), risk-guided retrieval over a GraphRAG knowledge graph, and an LLM arbiter emitting one of five consensus-semantic actions with statement-level citations. Baselines were repeated with a flagship generator, the arbiter with five-way self-consistency voting; all 560 evidence packs were reconstructed to localise residual errors.
+**Materials and Methods:** Four configurations answered the 112 ProBIOPSY consensus statements across five seeds under one generator (2,240 runs): a pure LLM, naive retrieval-augmented generation (RAG), GraphRAG-only retrieval, and the full agent QianLieAnHui, chaining a deterministic rule engine (16 hard-constraint rules), risk-guided retrieval over a GraphRAG knowledge graph, and an LLM arbiter emitting one of five consensus-semantic actions with statement-level citations. Baselines were repeated with a flagship generator, the arbiter with five-way self-consistency voting. All 560 evidence packs were reconstructed to localise residual errors.
 
-**Results:** Exact-5 accuracy 0.805 ± 0.012 (agent) versus 0.613 (GraphRAG-only), 0.605 (naive RAG), 0.304 (pure LLM); κ 0.730 ± 0.016 versus 0.525 / 0.512 / 0.079 (all FDR-corrected p ≤ 8.9 × 10⁻⁴). Against-class F1 reached 0.908 at specificity 0.986. Retrieval baselines collapsed onto frequent classes (conditional endorsement in 0.8% of runs versus 17.0%); a flagship generator deepened the collapse (naive RAG 0.605 → 0.538) and self-consistency voting lowered exact-5 to 0.777. Retrieval coverage was saturated; all 109 residual misclassifications were arbitration-layer.
+**Results:** Exact-5 accuracy 0.805 ± 0.012 (agent) versus 0.613 (GraphRAG-only), 0.605 (naive RAG), 0.304 (pure LLM), κ 0.730 ± 0.016 versus 0.525 / 0.512 / 0.079 (all FDR-corrected p ≤ 8.9 × 10⁻⁴). Against-class F1 reached 0.908 at specificity 0.986. Retrieval baselines collapsed onto frequent classes (conditional endorsement in 0.8% of runs versus 17.0%). And a flagship generator deepened the collapse (naive RAG 0.605 → 0.538) and self-consistency voting lowered exact-5 to 0.777. Retrieval coverage was saturated; all 109 residual misclassifications were arbitration-layer.
 
 **Discussion:** Retrieval augmentation alone cannot express conditional, guideline-qualified commitments; fine-grained action competence must be built into the architecture, and coarse metrics overestimate unconstrained medical RAG systems.
 
@@ -248,7 +236,9 @@ The authors declare no conflicts of interest.
 
 ## CRediT author contributions
 
-Zekun Xu: Conceptualization, Methodology, Software, Validation, Writing – original draft. Min Ma: Data curation, Investigation, Validation, Writing – review & editing. Ting Huang: Data curation, Formal analysis, Investigation. Jiawei Jiang: Investigation, Data curation. Hangming Jin: Resources, Data curation. Rongli Luo: Validation, Writing – review & editing. Min Xu: Data curation, Project administration. Yongjin Fang: Supervision, Project administration, Writing – review & editing.
+[Anonymised for review] — the full CRediT statement is provided on the submission form and title page.
+
+> Full CRediT draft (for the ScholarOne form; stripped from the uploaded docx): Zekun Xu: Conceptualization, Methodology, Software, Validation, Writing – original draft. Min Ma: Data curation, Investigation, Validation, Writing – review & editing. Ting Huang: Data curation, Formal analysis, Investigation. Jiawei Jiang: Investigation, Data curation. Hangming Jin: Resources, Data curation. Rongli Luo: Validation, Writing – review & editing. Min Xu: Data curation, Project administration. Yongjin Fang: Supervision, Project administration, Writing – review & editing.
 
 ## Declaration of generative AI and AI-assisted technologies in the writing process
 

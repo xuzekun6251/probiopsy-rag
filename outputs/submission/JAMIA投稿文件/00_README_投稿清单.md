@@ -4,7 +4,7 @@
 
 | 文件 | ScholarOne 上传位置 | 说明 |
 |---|---|---|
-| manuscript_JAMIA.docx | Main Document | 正文（含标题页、摘要五段式 249 词、正文 3,987 词、4 张三线表、图注、58 条参考文献） |
+| manuscript_JAMIA.docx | Main Document | 匿名版正文（作者信息已移至 title page；含摘要五段式 250 词、正文 3,987 词、4 张三线表、图注、58 条参考文献） |
 | title_page_JAMIA.docx | Title Page（如系统要求单独上传） | 8 位作者、共同第一作者与通讯作者标注、联系方式、声明摘要 |
 | cover_letter_JAMIA.docx | Cover Letter | 投稿信；系统若只收文本，可从 cover_letter_JAMIA.md 复制粘贴 |
 | supplementary_material_S1-S7.docx | Supplementary Material (File 1) | 英文翻译版（S1 混淆矩阵 / S2 旗舰档 / S3 病例报告 / S4 运行耗时 / S5 仲裁提示词 / S6 专家盲评 / S7 患者教育）；中文逐字稿原件存于仓库（outputs/demo_cases/ 与 demo_cases/patient_edu/） |
