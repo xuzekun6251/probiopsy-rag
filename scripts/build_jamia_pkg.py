@@ -157,6 +157,7 @@ README = """# JAMIA 投稿文件清单（本文件仅本地参考，不上传）
 | 文件 | ScholarOne 上传位置 | 说明 |
 |---|---|---|
 | manuscript_JAMIA.docx | Main Document | 正文（含标题页、摘要五段式 249 词、正文 3,987 词、4 张三线表、图注、58 条参考文献） |
+| title_page_JAMIA.docx | Title Page（如系统要求单独上传） | 8 位作者、共同第一作者与通讯作者标注、联系方式、声明摘要 |
 | cover_letter_JAMIA.docx | Cover Letter | 投稿信；系统若只收文本，可从 cover_letter_JAMIA.md 复制粘贴 |
 | supplementary_material_S1-S7.docx | Supplementary Material (File 1) | 英文翻译版（S1 混淆矩阵 / S2 旗舰档 / S3 病例报告 / S4 运行耗时 / S5 仲裁提示词 / S6 专家盲评 / S7 患者教育）；中文逐字稿原件存于仓库（outputs/demo_cases/ 与 demo_cases/patient_edu/） |
 | figure1_architecture.tiff | Figures | 600 dpi |
@@ -176,6 +177,68 @@ README = """# JAMIA 投稿文件清单（本文件仅本地参考，不上传）
 """
 
 
+TITLE_TEXT = ("QianLieAnHui: development and benchmark validation of a hybrid "
+              "rule-engine, knowledge-graph, and large language model arbitration "
+              "decision-support agent for the prostate biopsy pathway, against the "
+              "ProBIOPSY international consensus")
+
+
+def build_title_page(out_path):
+    """JAMIA title page (single-blind): authors, affiliations, correspondence."""
+    doc = new_doc_plain()
+
+    def par(txt, *, bold=False, center=False, size=12, before=0, after=6):
+        p = doc.add_paragraph()
+        pf = p.paragraph_format
+        pf.line_spacing = 1.5
+        pf.space_before = Pt(before)
+        pf.space_after = Pt(after)
+        if center:
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        add_inline(doc, p, txt, size=size, base_bold=bold)
+
+    par(TITLE_TEXT, bold=True, center=True, size=14, after=12)
+    par("Article type: Research and Applications.")
+    par("Running title: A hybrid rule engine–knowledge graph–LLM agent for prostate "
+        "biopsy decisions.")
+    par("")
+
+    # author line (superscripts rendered by add_inline via <sup>...</sup>)
+    par("Zekun Xu<sup>1,\\*</sup>, Min Ma<sup>1,\\*\\*</sup>, Ting Huang<sup>1,\\*\\*\\*</sup>, "
+        "Jiawei Jiang<sup>1</sup>, Hangming Jin<sup>2</sup>, Rongli Luo<sup>1</sup>, "
+        "Min Xu<sup>1</sup>, Yongjin Fang<sup>2,#</sup>")
+    par("<sup>1</sup> Department of Urology Surgery, Jinhua Central Hospital, 365 Renmin "
+        "Road, Jinhua, Zhejiang 321000, P.R. China.")
+    par("<sup>2</sup> Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, "
+        "P.R. China.")
+    par("\\*First author. \\*\\*Co-first author. \\*\\*\\*Co-first author. Zekun Xu, Min Ma, "
+        "and Ting Huang contributed equally to the study.")
+    par("")
+
+    par("Correspondence to: Yongjin Fang<sup>#</sup>.")
+    par("E-mail address: Yongjin Fang: orsuanawehm@outlook.com; Telephone number: "
+        "+86 18005799688.")
+    par("#Corresponding author. ORCID iD to be linked at submission.")
+    par("")
+
+    par("Keywords: prostate cancer; prostate biopsy; clinical decision support; large "
+        "language model; knowledge graph; retrieval-augmented generation.")
+    par("Word counts: abstract 249 / main text 3,987 (Introduction–Conclusions, excl. "
+        "tables, captions, legends, references, declarations).")
+    par("Funding: this research received no external funding.")
+    par("Conflicts of interest: the authors declare no conflicts of interest.")
+    par("Data availability: the rule base, dual seed registries, evidence chunks, gold "
+        "standard, all 2,240 raw prediction records, residual-error decomposition "
+        "artefacts, and evaluation scripts are released with the code repository "
+        "(https://github.com/xuzekun6251/probiopsy-rag) and archived on Zenodo.")
+    par("Declaration of generative AI and AI-assisted technologies: see the "
+        "corresponding section of the manuscript.")
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(out_path)
+    print(f"[docx] {out_path} ({out_path.stat().st_size:,} bytes)")
+
+
 def main():
     import build_jamia_docx  # rebuild the main manuscript fresh
 
@@ -183,8 +246,11 @@ def main():
 
     PKG.mkdir(parents=True, exist_ok=True)
 
-    # main manuscript + cover letter + supplementary + checklist
+    # main manuscript + title page + cover letter + supplementary + checklist
     shutil.copy2(build_jamia_docx.OUT, PKG / "manuscript_JAMIA.docx")
+    build_title_page(ROOT / "outputs" / "submission" / "jamia" / "title_page_JAMIA.docx")
+    shutil.copy2(ROOT / "outputs" / "submission" / "jamia" / "title_page_JAMIA.docx",
+                 PKG / "title_page_JAMIA.docx")
     render_md((SUB / "jamia" / "cover_letter_JAMIA.md").read_text(encoding="utf-8"),
               PKG / "cover_letter_JAMIA.docx", size=12, spacing=1.5,
               heading_sizes=(14, 12, 11), first_h1_centered=False)

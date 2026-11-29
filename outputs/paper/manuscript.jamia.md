@@ -2,17 +2,25 @@
 
 **Running title:** A hybrid rule engine–knowledge graph–LLM agent for prostate biopsy decisions
 
-XU Zekun<sup>1,\*</sup>
+Zekun Xu<sup>1,\*</sup>, Min Ma<sup>1,\*\*</sup>, Ting Huang<sup>1,\*\*\*</sup>, Jiawei Jiang<sup>1</sup>, Hangming Jin<sup>2</sup>, Rongli Luo<sup>1</sup>, Min Xu<sup>1</sup>, Yongjin Fang<sup>2,#</sup>
 
-<sup>1</sup> Department of Urology, Affiliated Jinhua Hospital, Zhejiang University School of Medicine.
+<sup>1</sup> Department of Urology Surgery, Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, P.R. China.
 
-<sup>\*</sup> Corresponding author: xuzekunurology@163.com
+<sup>2</sup> Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, P.R. China.
+
+<sup>\*</sup> First author. <sup>\*\*</sup> Co-first author. <sup>\*\*\*</sup> Co-first author; Zekun Xu, Min Ma, and Ting Huang contributed equally to the study.
+
+<sup>#</sup> Corresponding author: Yongjin Fang. E-mail: orsuanawehm@outlook.com; Telephone: +86 18005799688.
 
 **Keywords:** prostate cancer; prostate biopsy; clinical decision support; large language model; knowledge graph; retrieval-augmented generation
 
 **Word count:** abstract 249 / main text 3,987 (Introduction–Conclusions, excl. tables, captions, legends, references, declarations)
 
 > 2026-11-28 (JAMIA version): derived from manuscript.en.md for submission to JAMIA (Research and Applications) — abstract restructured to the JAMIA five-section format (Objective / Materials and Methods / Results / Discussion / Conclusion, ≤250 words); BMJ-specific elements removed (What this study adds / How this study might affect research, practice or policy / Patient and public involvement); main text compressed to within the 4,000-word limit per the JAMIA instructions (Acknowledgments and References excluded); title abbreviation expanded ("LLM-arbitration" → "large language model arbitration"); keywords trimmed to six; Table 4 body added from outputs/tables/table4_validation.md (previously caption-only); supplementary cross-references completed (S2, S5). All benchmark numbers, all 58 references, the action-space terminology scheme, and Figures 1–5 retained unchanged.
+>
+> 2026-11-28 (English-only): native-name gloss removed so the manuscript contains no Chinese characters; supplementary cross-reference for the patient-education consultations updated to the English translations (S7).
+>
+> 2026-11-29 (authorship): author list expanded for the journal title page — Zekun Xu, Min Ma, and Ting Huang (co-first authors), Jiawei Jiang, Hangming Jin, Rongli Luo, Min Xu, and corresponding author Yongjin Fang; affiliations updated to Jinhua Central Hospital; corresponding-author contact updated (orsuanawehm@outlook.com); CRediT roles drafted for all authors pending confirmation by the authors; acknowledgments and AI-use declaration adjusted to plural. Benchmark content unchanged.
 
 ---
 
@@ -228,7 +236,7 @@ No patient data or biological samples were involved. The evidence corpus and gol
 
 ## Acknowledgments
 
-The author gratefully thanks the four urology experts who participated in the blinded face-validity review (anonymous by design of the study), and the ProBIOPSY consensus group whose statement-level work made an executable, statement-by-statement validation possible.
+The authors gratefully thank the four urology experts who participated in the blinded face-validity review (anonymous by design of the study), and the ProBIOPSY consensus group whose statement-level work made an executable, statement-by-statement validation possible.
 
 ## Funding
 
@@ -240,11 +248,11 @@ The authors declare no conflicts of interest.
 
 ## CRediT author contributions
 
-XU Zekun: Conceptualization, Methodology, Software, Validation, Writing – original draft.
+Zekun Xu: Conceptualization, Methodology, Software, Validation, Writing – original draft. Min Ma: Data curation, Investigation, Validation, Writing – review & editing. Ting Huang: Data curation, Formal analysis, Investigation. Jiawei Jiang: Investigation, Data curation. Hangming Jin: Resources, Data curation. Rongli Luo: Validation, Writing – review & editing. Min Xu: Data curation, Project administration. Yongjin Fang: Supervision, Project administration, Writing – review & editing.
 
 ## Declaration of generative AI and AI-assisted technologies in the writing process
 
-During the preparation of this work the author used large language model tools (GLM; Zhipu AI) in order to assist with software implementation, corpus curation support, and manuscript drafting. After using these tools, the author reviewed and edited all content as needed and takes full responsibility for the content of the published article. The evaluated system itself — including all reported benchmark results — additionally uses LLM components as an object of study, as described in Methods; all quantitative results were produced and verified by deterministic evaluation scripts.
+During the preparation of this work the authors used large language model tools (GLM; Zhipu AI) in order to assist with software implementation, corpus curation support, and manuscript drafting. After using these tools, the authors reviewed and edited all content as needed and take full responsibility for the content of the published article. The evaluated system itself — including all reported benchmark results — additionally uses LLM components as an object of study, as described in Methods; all quantitative results were produced and verified by deterministic evaluation scripts.
 
 ## References
 

@@ -8,7 +8,7 @@ Prostate biopsy is the gateway to every treatment decision in prostate cancer, a
 
 We believe the manuscript fits JAMIA's readership squarely: it is an architecture-level study of clinical decision support — how deterministic rule constraints, knowledge-graph retrieval, and LLM arbitration can be combined so that each layer covers the others' failure modes — benchmarked with informatics-grade rigour (multi-seed statistics, FDR-corrected paired comparisons, an offline layer-attribution method, and complete release of the rule base, registries, corpus, gold standard, and all raw predictions at https://github.com/xuzekun6251/probiopsy-rag, archived on Zenodo). Reporting follows the TRIPOD+AI and DECIDE-AI items applicable to decision-support systems; a completed DECIDE-AI checklist can be supplied with the submission. The study involved no patient data or biological samples and required no institutional review board approval; the four-expert blinded face-validity review used anonymous, voluntary participation with synthetic cases only.
 
-This manuscript is original, is not published elsewhere, and is not under consideration by any other journal. All authors have approved the submission and declare no conflicts of interest. The work received no external funding. During preparation, large language model tools (GLM; Zhipu AI) were used to assist with software implementation, corpus curation support, and manuscript drafting, with the author reviewing and editing all content and taking full responsibility for it; this use is disclosed in the manuscript's declaration section.
+This manuscript is original, is not published elsewhere, and is not under consideration by any other journal. All authors have approved the submission and declare no conflicts of interest. The work received no external funding. During preparation, large language model tools (GLM; Zhipu AI) were used to assist with software implementation, corpus curation support, and manuscript drafting, with the authors reviewing and editing all content and taking full responsibility for it; this use is disclosed in the manuscript's declaration section.
 
 Suggested reviewers: we have no specific reviewer requests and defer to the editors' judgement.
 
@@ -16,6 +16,6 @@ Thank you for your consideration.
 
 Sincerely,
 
-XU Zekun, MD
-Department of Urology, Affiliated Jinhua Hospital, Zhejiang University School of Medicine
-Email: xuzekunurology@163.com
+Yongjin Fang, on behalf of all authors
+Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, P.R. China
+E-mail: orsuanawehm@outlook.com · Telephone: +86 18005799688
