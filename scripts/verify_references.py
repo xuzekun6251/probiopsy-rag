@@ -313,8 +313,12 @@ for n in sorted(raw):
             ta = None
         else:
             ty = "JOUR"
-            jm = re.search(r"\.\s*([A-Z][^.;]{2,}?)\.\s*(?:19|20)\d{2}", clean)
-            jf = jm.group(1).strip() if jm else (a.get("container") or "")
+            # prefer the official Crossref abbreviation, fall back to the
+            # printed line, then to the full container title
+            jf = a.get("short_container") or None
+            if not jf:
+                jm = re.search(r"\.\s*([A-Z][^.;]{2,}?)\.\s*(?:19|20)\d{2}", clean)
+                jf = jm.group(1).strip() if jm else (a.get("container") or "")
             ta = a.get("container") if jf != a.get("container") else None
     ris.append(f"ID  - jamia-ref-{n:02d}")
     ris.append(f"TY  - {ty}")
@@ -342,8 +346,17 @@ for n in sorted(raw):
                 ris.append(f"EP  - {ep}")
         else:
             ris.append(f"SP  - {pages}")
-    yr = (a.get("year") or (a.get("years") or [None])[0] or
-          a.get("published_year") or (years[-1] if years else ""))
+    # prefer the year printed in the manuscript (print year, not online-first)
+    printed_year = None
+    vy = (re.search(r"\.\s*((?:19|20)\d{2});", clean)
+          or re.search(r"[.;]\s*((?:19|20)\d{2}):", clean))
+    if vy:
+        printed_year = vy.group(1)
+    if printed_year and (not a.get("years") or int(printed_year) in a["years"]):
+        yr = printed_year
+    else:
+        yr = (a.get("year") or (a.get("years") or [None])[0] or
+              a.get("published_year") or (years[-1] if years else ""))
     if yr:
         ris.append(f"PY  - {yr}")
     if doi:

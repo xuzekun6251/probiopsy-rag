@@ -97,7 +97,7 @@ VL  - 39
 IS  - 3
 SP  - 193.e1
 EP  - 193.e6
-PY  - 2020
+PY  - 2021
 DO  - 10.1016/j.urolonc.2020.09.019
 UR  - https://doi.org/10.1016/j.urolonc.2020.09.019
 N1  - Verified via Crossref API, 2026-11-29 (OK); PMID: 33127298
@@ -270,7 +270,7 @@ JF  - European Urology Open Science
 VL  - 83
 SP  - 205
 EP  - 218
-PY  - 2025
+PY  - 2026
 DO  - 10.1016/j.euros.2025.12.008
 UR  - https://doi.org/10.1016/j.euros.2025.12.008
 N1  - Verified via Crossref API, 2026-11-29 (OK); PMID: 41551330
@@ -406,7 +406,7 @@ VL  - 2
 IS  - 4
 SP  - 397
 EP  - 404
-PY  - 2018
+PY  - 2019
 DO  - 10.1016/j.euo.2018.08.022
 UR  - https://doi.org/10.1016/j.euo.2018.08.022
 N1  - Verified via Crossref API, 2026-11-29 (OK); PMID: 31277776
@@ -697,7 +697,7 @@ AU  - Kirkby, Erin
 AU  - Pak, Lauren J.
 AU  - Patel, Sheena
 TI  - Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)
-JF  - J Urol
+JF  - J Urol.
 TA  - Journal of Urology
 VL  - 216
 IS  - 1
@@ -724,7 +724,7 @@ AU  - Duan, Shoupeng
 AU  - Tan, Wuping
 AU  - Wang, Jun
 TI  - A knowledge-enhanced domain-aware large language model agent for atrial fibrillation management
-JF  - Med
+JF  - npj Digit. Med.
 TA  - npj Digital Medicine
 VL  - 9
 IS  - 1
@@ -751,7 +751,7 @@ AU  - Kalantari, Saleh
 AU  - Ghassemi, Marzyeh
 AU  - Liu, Wei
 TI  - Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent
-JF  - Med
+JF  - npj Digit. Med.
 TA  - npj Digital Medicine
 VL  - 8
 IS  - 1
@@ -917,7 +917,7 @@ VL  - 83
 IS  - 1
 SP  - 212
 EP  - 224
-PY  - 2025
+PY  - 2026
 DO  - 10.1161/hypertensionaha.125.25305
 UR  - https://doi.org/10.1161/hypertensionaha.125.25305
 N1  - Verified via Crossref API, 2026-11-29 (OK); PMID: 41064862
@@ -980,13 +980,13 @@ AU  - Bang, Ye Jin
 AU  - Madotto, Andrea
 AU  - Fung, Pascale
 TI  - Survey of Hallucination in Natural Language Generation
-JF  - Surv
+JF  - ACM Comput. Surv.
 TA  - ACM Computing Surveys
 VL  - 55
 IS  - 12
 SP  - 1
 EP  - 38
-PY  - 2022
+PY  - 2023
 DO  - 10.1145/3571730
 UR  - https://doi.org/10.1145/3571730
 N1  - Verified via Crossref API, 2026-11-29 (OK)
@@ -1007,7 +1007,7 @@ AU  - Makowski, Marcus
 AU  - Löser, Alexander
 AU  - Bressem, Keno K.
 TI  - Autonomous medical evaluation for guideline adherence of large language models
-JF  - Med
+JF  - npj Digit. Med.
 TA  - npj Digital Medicine
 VL  - 7
 IS  - 1
@@ -1127,7 +1127,7 @@ AU  - Sadowski, Daniel C.
 AU  - Fedorak, Richard N.
 AU  - Kroeker, Karen I.
 TI  - An overview of clinical decision support systems: benefits, risks, and strategies for success
-JF  - Med
+JF  - npj Digit. Med.
 TA  - npj Digital Medicine
 VL  - 3
 IS  - 1
@@ -1147,7 +1147,7 @@ AU  - Chen, Chen
 AU  - Wang, Jiapu
 AU  - Wu, Xindong
 TI  - Unifying Large Language Models and Knowledge Graphs: A Roadmap
-JF  - Data Eng
+JF  - IEEE Trans. Knowl. Data Eng.
 TA  - IEEE Transactions on Knowledge and Data Engineering
 VL  - 36
 IS  - 7
@@ -1289,7 +1289,7 @@ VL  - 71
 IS  - 3
 SP  - 353
 EP  - 365
-PY  - 2016
+PY  - 2017
 DO  - 10.1016/j.eururo.2016.08.004
 UR  - https://doi.org/10.1016/j.eururo.2016.08.004
 N1  - Verified via Crossref API, 2026-11-29 (OK); PMID: 27543165
