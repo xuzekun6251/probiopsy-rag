@@ -118,7 +118,7 @@ Implemented in Python 3.13 on lightrag-hku 1.5.7; the rule base, registries, evi
 
 ### Benchmark overview and headline performance (Table 3, Figure 2)
 
-Four configurations answered the same 112 statements under one generator (2,240 runs, zero errors, zero degraded records). The full system leads every fine-grained metric (Table 3; Figure 2): exact-5 accuracy 0.805 ± 0.012, +19.2 points over the strongest baseline GraphRAG-only (0.613), naive RAG 0.605, pure LLM 0.304; κ 0.730 ± 0.016 versus 0.525 / 0.512 / 0.079. All six paired seed-level comparisons remain significant after FDR correction (paired t(4) = 8.9–25.3, adjusted p ≤ 8.9 × 10⁻⁴), and seed-to-seed variation was small (SD 0.012).
+Four configurations answered the same 112 statements under one generator (2,240 runs, zero errors, zero degraded records). The full system leads every fine-grained metric (Table 3; Figure 2A): exact-5 accuracy 0.805 ± 0.012, +19.2 points over the strongest baseline GraphRAG-only (0.613), naive RAG 0.605, pure LLM 0.304; κ 0.730 ± 0.016 versus 0.525 / 0.512 / 0.079. All six paired seed-level comparisons remain significant after FDR correction (paired t(4) = 8.9–25.3, adjusted p ≤ 8.9 × 10⁻⁴), and seed-to-seed variation was small (SD 0.012; Figure 2B).
 
 **Table 3.** Benchmark performance matrix: mean ± SD over five seeds (560 runs per method; 2,240 total). Context = mean retrieved characters per run.
 
