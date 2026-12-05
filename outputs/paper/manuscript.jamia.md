@@ -149,7 +149,7 @@ In a self-consistency ablation (identical to the full system except five arbiter
 
 ### Domain breakdown (Table 4)
 
-Against-class density varies sharply by domain (Table 4: indication 8.7%, procedure 14.7%, treatment planning 32.7%); the full system retains its advantage in the against-densest domain (per-domain matrices in Supplementary Table S1).
+Against-class density varies sharply by domain (Table 4: indication 8.7%, procedure 14.7%, treatment planning 32.7%); the full system retains its advantage in the against-densest domain (per-domain matrices and per-domain accuracy by method in Supplementary Table S1).
 
 **Table 4.** Gold-standard domain × action distribution across the 112 final statements (statement counts; the run-level distribution reported in the text multiplies each cell by five seeds).
 

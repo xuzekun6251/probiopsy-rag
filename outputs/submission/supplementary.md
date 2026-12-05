@@ -62,6 +62,17 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 | probiopsy-rag vs pure_llm | exact5 | 25.286 | 1.45e-05 | 4.00e-05 |
 | probiopsy-rag vs pure_llm | kappa | 23.72 | 1.87e-05 | 4.00e-05 |
 
+**Table S1d. Exact-5 accuracy by method and domain (all five seeds pooled; n = statements × 5).**
+
+| Method | Indication (n = 115) | Procedure (n = 170) | Treatment planning (n = 275) |
+|---|---|---|---|
+| pure LLM | 0.530 | 0.453 | 0.116 |
+| naive RAG | 0.670 | 0.576 | 0.596 |
+| GraphRAG-only | 0.704 | 0.559 | 0.607 |
+| Full agent (QianLieAnHui) | 0.957 | 0.841 | 0.720 |
+
+The against-class density of each domain is given in main-text Table 4 (indication 8.7%, procedure 14.7%, treatment planning 32.7%). The full agent's advantage persists in the against-densest treatment-planning domain: +11.3 points over the strongest retrieval baseline (GraphRAG-only 0.607), with the largest margins in the indication (+25.2) and procedure (+26.5) domains.
+
 ## S2. Generator-robustness supplement (flagship GLM-5.3 tier, 1,120 runs)
 
 | method | generator tier | exact-5 (mean ± SD) | Cohen's κ | macro-F1 |
