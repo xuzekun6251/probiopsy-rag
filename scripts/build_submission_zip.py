@@ -26,8 +26,8 @@ files = [
     (SUB / "graphical_abstract.png", "graphical_abstract.png"),
 ]
 for stem in ["figure1_architecture", "figure2_performance",
-             "figure3_expert_agreement", "figure4_demo_case",
-             "figure5_reasoning_trace"]:
+             "figure5_expert_agreement", "figure3_demo_case",
+             "figure4_reasoning_trace"]:
     for ext in ["svg", "pdf", "png", "tiff"]:
         files.append((FIG / f"{stem}.{ext}", f"figures/{stem}.{ext}"))
 

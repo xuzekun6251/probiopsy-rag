@@ -10,9 +10,9 @@
 | supplementary_material_S1-S7.docx | Supplementary Material (File 1) | 英文翻译版（S1 混淆矩阵 / S2 旗舰档 / S3 病例报告 / S4 运行耗时 / S5 仲裁提示词 / S6 专家盲评 / S7 患者教育）；中文逐字稿原件存于仓库（outputs/demo_cases/ 与 demo_cases/patient_edu/） |
 | figure1_architecture.tiff | Figures | 600 dpi |
 | figure2_performance.tiff | Figures | 600 dpi（2026-11-27 修复 B 面板标注重叠后的最新版） |
-| figure3_expert_agreement.tiff | Figures | 600 dpi |
-| figure4_demo_case.tiff | Figures | 600 dpi |
-| figure5_reasoning_trace.tiff | Figures | 600 dpi |
+| figure5_expert_agreement.tiff | Figures | 600 dpi |
+| figure3_demo_case.tiff | Figures | 600 dpi |
+| figure4_reasoning_trace.tiff | Figures | 600 dpi |
 | references_JAMIA.ris | 本地 EndNote 导入（不上传） | 58 条文献的 RIS 库，全部经 Crossref/PubMed/arXiv/DataCite 核验（PMID 已附）；EndNote: File → Import → File → Import Option 选 RefMan RIS |
 | references_in_text_order.docx | 本地参考（不上传） | 58 条文献按文中序号排序，含印刷格式、EndNote 标签、PMID |
 | manuscript_JAMIA_EndNote_WIP.docx | 本地工作稿（不上传） | 您用 EndNote 插入引文的进行中版本（32 个 EndNote 字段、31 条书目）；投稿请用 manuscript_JAMIA.docx |

@@ -21,29 +21,30 @@ SRC = ROOT / "outputs/submission/supplementary.en.md"
 OUT = ROOT / "outputs/submission/JAMIA投稿文件/补充材料_S1-S7"
 
 # where each item is cited in manuscript.jamia.md (verified 2026-12-05 by
-# grepping every "Supplementary" mention and its enclosing section heading)
+# grepping every "Supplementary" mention and its enclosing section heading;
+# renumbered to first-citation order)
 LOCATIONS = {
-    1: ("Results — \"Residual errors: arbitration, not retrieval\" and "
+    1: ("Methods — \"System architecture\", Layer 3: LLM arbitration."),
+    2: ("Methods — \"Expert blinded review\"."),
+    3: ("Results — \"Residual errors: arbitration, not retrieval\" and "
         "Results — \"Domain breakdown (Table 4)\"; referred to in the text as "
-        "Supplementary Table S1."),
-    2: ("Results — subsection heading \"Generator tier does not rescue baseline "
-        "architectures (Supplementary S2)\"."),
-    3: ("Results — \"Demonstration cases and patient-facing education "
-        "(Figures 4, 5)\"."),
-    4: ("Results — \"Runtime cost\"."),
-    5: ("Methods — \"System architecture\", Layer 3: LLM arbitration."),
-    6: ("Methods — \"Expert blinded review\"."),
-    7: ("Results — \"Demonstration cases and patient-facing education "
-        "(Figures 4, 5)\"."),
+        "Supplementary Table S3."),
+    4: ("Results — subsection heading \"Generator tier does not rescue baseline "
+        "architectures (Supplementary S4)\"."),
+    5: ("Results — \"Demonstration cases and patient-facing education "
+        "(Figures 3, 4)\"."),
+    6: ("Results — \"Demonstration cases and patient-facing education "
+        "(Figures 3, 4)\"."),
+    7: ("Results — \"Runtime cost\" (Figure 4A)."),
 }
 FILENAMES = {
-    1: "S1_full_system_confusion_analysis.docx",
-    2: "S2_generator_robustness_flagship_tier.docx",
-    3: "S3_demonstration_case_reports.docx",
-    4: "S4_runtime_per_demonstration_case.docx",
-    5: "S5_arbitration_prompt_and_action_definitions.docx",
-    6: "S6_expert_blinded_review.docx",
-    7: "S7_patient_education_consultations.docx",
+    1: "S1_arbitration_prompt_and_action_definitions.docx",
+    2: "S2_expert_blinded_review.docx",
+    3: "S3_full_system_confusion_analysis.docx",
+    4: "S4_generator_robustness_flagship_tier.docx",
+    5: "S5_demonstration_case_reports.docx",
+    6: "S6_patient_education_consultations.docx",
+    7: "S7_runtime_per_demonstration_case.docx",
 }
 
 

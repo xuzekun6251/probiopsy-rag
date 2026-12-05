@@ -532,14 +532,14 @@ def fig4() -> None:
     ax1.set_title("(a) Demo cases: rules fired → verdict action", fontsize=7)
     style(ax1)
     fig.tight_layout()
-    _export(fig, "figure4_demo_case")
+    _export(fig, "figure3_demo_case")
 
 
 # ------------------------------------------------------------------ Figure 5
 def fig5() -> None:
-    trace = list(csv.DictReader((FIG / "source_data" / "figure5_reasoning_trace.csv")
+    trace = list(csv.DictReader((FIG / "source_data" / "figure4_reasoning_trace.csv")
                                 .open(encoding="utf-8")))
-    paths = list(csv.DictReader((FIG / "source_data" / "figure5_paths.csv")
+    paths = list(csv.DictReader((FIG / "source_data" / "figure4_paths.csv")
                                 .open(encoding="utf-8")))
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.0, 2.7),
@@ -580,7 +580,7 @@ def fig5() -> None:
     ax2.set_title("(b) Strongest knowledge-graph relations", fontsize=7)
     ax2.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
-    _export(fig, "figure5_reasoning_trace")
+    _export(fig, "figure4_reasoning_trace")
 
 
 # ------------------------------------------------------------------ Figure 3
@@ -613,7 +613,7 @@ CASE_LABELS = {
 def fig3() -> None:
     stats = json.loads((ROOT / "outputs" / "tables" /
                         "expert_review_stats.json").read_text(encoding="utf-8"))
-    rows = list(csv.DictReader(open(FIG / "source_data" / "figure3_expert_agreement.csv",
+    rows = list(csv.DictReader(open(FIG / "source_data" / "figure5_expert_agreement.csv",
                                     encoding="utf-8-sig")))
     case_ids = list(CASE_LABELS)
     rating = {(r["case_id"], int(r["expert_id"])): r["expert_rating"] for r in rows}
@@ -691,7 +691,7 @@ def fig3() -> None:
     ax3.set_title("(c) Expert Likert ratings\n(uniform 5 — ceiling)", fontsize=6.6)
     style(ax3)
     fig.tight_layout()
-    _export(fig, "figure3_expert_agreement")
+    _export(fig, "figure5_expert_agreement")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@
 S1 confusion matrices + paired tests   <- outputs/tables/internal_review_stats.json
 S2 flagship-tier supplement            <- outputs/evaluation_summary_glm53_baselines.json
 S3 demonstration case reports          <- outputs/demo_cases/*.md (embedded verbatim)
-S4 runtime latency table               <- outputs/figures/source_data/figure5_paths.csv
+S4 runtime latency table               <- outputs/figures/source_data/figure4_paths.csv
 """
 import csv
 import json
@@ -97,12 +97,12 @@ for md in sorted((OUT / "demo_cases").glob("*.md")):
 L.append("## S4. Runtime per demonstration case")
 L.append("")
 L.append("**Table S4. End-to-end pipeline steps per demonstration case "
-         "(source: `outputs/figures/source_data/figure5_reasoning_trace.csv`; "
+         "(source: `outputs/figures/source_data/figure4_reasoning_trace.csv`; "
          "plotted in Figure 5A). The rule-engine layer is deterministic (0 ms); "
          "latency is dominated by the arbitration pass (retrieval + GLM arbitration).**")
 L.append("")
 trace = list(csv.DictReader(open(OUT / "figures" / "source_data" /
-                                 "figure5_reasoning_trace.csv", encoding="utf-8-sig")))
+                                 "figure4_reasoning_trace.csv", encoding="utf-8-sig")))
 L.append("| case | step | layer | duration (ms) | input | output |")
 L.append("|---|---|---|---|---|---|")
 for r in trace:

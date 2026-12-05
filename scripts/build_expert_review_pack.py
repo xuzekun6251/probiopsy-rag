@@ -203,7 +203,7 @@ P.append("  - `action_choice`：五类动作之一（endorse / endorse_option / 
 P.append("  - `likert_*`：1–5 整数")
 P.append("  - `note`：可空")
 P.append("- 填好后运行：`.venv\\Scripts\\python.exe scripts\\finalize_expert_review.py`")
-P.append("  （校验取值 → 回填官方 `figure3_expert_agreement.csv` → 计算 Fleiss κ / Cohen κ →")
+P.append("  （校验取值 → 回填官方 `figure5_expert_agreement.csv` → 计算 Fleiss κ / Cohen κ →")
 P.append("  写 `outputs/tables/expert_review_stats.json`）；随后由我渲染图3并更新稿件。")
 P.append("")
 P.append("## 4. 预注册统计规则（写进 Methods，避免事后挑选）")

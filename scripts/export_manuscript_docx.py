@@ -19,9 +19,9 @@ FIG = ROOT / "outputs" / "figures"
 LEGEND_FILES = {
     "Figure 1": "figure1_architecture.png",
     "Figure 2": "figure2_performance.png",
-    "Figure 3": "figure3_expert_agreement.png",
-    "Figure 4": "figure4_demo_case.png",
-    "Figure 5": "figure5_reasoning_trace.png",
+    "Figure 3": "figure5_expert_agreement.png",
+    "Figure 4": "figure3_demo_case.png",
+    "Figure 5": "figure4_reasoning_trace.png",
 }
 
 TNR = "Times New Roman"

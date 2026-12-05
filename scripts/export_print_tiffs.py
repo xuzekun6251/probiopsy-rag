@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FIG = ROOT / "outputs" / "figures"
-STEMS = ["figure1_architecture", "figure2_performance", "figure3_expert_agreement",
-         "figure4_demo_case", "figure5_reasoning_trace"]
+STEMS = ["figure1_architecture", "figure2_performance", "figure5_expert_agreement",
+         "figure3_demo_case", "figure4_reasoning_trace"]
 
 try:
     import fitz  # PyMuPDF

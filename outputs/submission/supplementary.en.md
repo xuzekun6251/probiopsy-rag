@@ -5,9 +5,126 @@ evaluation artifacts (`outputs/evaluation_summary.json`,
 `outputs/tables/internal_review_stats.json`, `outputs/baseline_predictions.jsonl`,
 `outputs/evaluation_summary_glm53_baselines.json`, `outputs/demo_cases/`).
 
-## S1. Full-system confusion analysis (flash-tier benchmark, 560 runs)
+## S1. Arbitration prompt, action taxonomy, and baseline prompts
 
-**Table S1a. Aggregated confusion matrix, QianLieAnHui (rows = gold, columns = predicted).**
+All model-facing instructions are embedded in the executable source modules of the released repository (`src/probiopsy_rag_agent/safety_agent.py` for the arbiter, `src/probiopsy_rag_agent/naive_rag.py` and `scripts/run_baselines.py` for the baselines) and are reproduced verbatim below so that the arbitration contract can be reviewed without running the code.
+
+### S1.1 Five-class action taxonomy
+
+The action space is closed to five classes and is bound to the consensus voting semantics that define the gold standard (Methods, Validation set).
+
+| Action class | Consensus basis | Definition given to the arbiter | Gold-standard encoding |
+|---|---|---|---|
+| endorse | Consensus agree (median 7–9 with agreement) | "the consensus agrees — recommend outright" | consensus agree → endorse |
+| endorse_option | SOQ consensus (super-majority) | "the statement achieved super-majority (SOQ) consensus — present as an endorsed option" | SOQ consensus → endorse_option |
+| conditional | Neither agree nor disagree (median 4–6) | "consensus neither agrees nor disagrees — present with conditions/alternatives" | neither → conditional |
+| report_option | No consensus and no majority (SOQ no consensus) | "no consensus and no majority — report as an open option without endorsement" | SOQ no consensus → report_option |
+| against | Consensus disagree (median 1–3) | "the consensus disagrees — recommend against" | consensus disagree → against |
+
+### S1.2 Arbitration system prompt (verbatim)
+
+```text
+You are the safety arbiter of a clinical decision-support system for prostate biopsy. You must obey HARD CONSTRAINTS derived from the ProBIOPSY international consensus rule engine. Choose exactly one action class and answer with a single JSON object, no prose outside the JSON.
+```
+
+
+### S1.3 Arbitration user prompt template (verbatim)
+
+Placeholders are filled per run: `{question}` is the decision under consideration (scenario × decision item), `{patient_flags}` the sorted scenario flags, `{constraints}` the hard-constraint block (S1.4), and `{evidence}` the retrieved context truncated to 8,000 characters.
+
+```text
+Decision under consideration: {question}
+
+Patient scenario flags: {patient_flags}
+
+HARD CONSTRAINTS from the consensus rule engine (must be obeyed):
+{constraints}
+
+Evidence from the knowledge base (ProBIOPSY consensus statements and trials):
+{evidence}
+
+Task: decide the action class for the decision under consideration for this patient.
+Action classes:
+- "endorse": the consensus agrees (median 7-9 with agreement) — recommend outright.
+- "endorse_option": the statement achieved super-majority (SOQ) consensus — present as an endorsed option.
+- "conditional": consensus neither agrees nor disagrees (median 4-6) — present with conditions/alternatives.
+- "report_option": no consensus and no majority — report as an open option without endorsement.
+- "against": the consensus disagrees (median 1-3) — recommend against.
+
+HARD CONSTRAINTS override everything: if a constraint says the consensus REJECTS the
+decision, the action must be "against"; if it says the consensus ENDORSES it, the action
+must not be "against".
+
+Answer with exactly this JSON (no markdown fences):
+{"action": "<one of the 5 classes>", "confidence": <0-1 float>, "rationale": "<=60 words, must cite statement ids like Q43 or medians where available", "citations": ["<chunk ids or Q ids used>"]}
+```
+
+
+### S1.4 Hard-constraint block composition
+
+For every rule fired on the scenario × item pair, the engine inserts one block of the form:
+
+```text
+Rule {rule_id} (severity {severity}): {rule rationale}
+- {hard constraint 1}
+- {hard constraint 2}
+```
+
+
+where each hard constraint is a deterministic sentence naming the consensus decision item and its direction (e.g., "the consensus explicitly REJECTS 'd_scheme_unifocal_add_sbx' (Unifocal visible lesion: add full systematic biopsy) — do not endorse it"). When no rule fires, the block states "(none — no consensus rule matched this scenario)". The two override sentences quoted in S1.3 are the only instruction that binds the arbiter's action to rule direction; no other prompt text can relax them.
+
+### S1.5 Output contract and degradation behaviour
+
+The arbiter must return a single JSON object with four fields: `action` (one of the five classes; a response with any other value is rejected), `confidence` (0–1), `rationale` (capped at 400 characters on parse) and `citations` (list capped at eight entries). Parsing is tolerant of surrounding prose and markdown fences. Each decision gets at most two LLM attempts; if both fail or the content is unusable, the record is returned as `{"action": "report_option", "confidence": 0.0, "degraded": true}` with a rationale naming the failure — degraded records are flagged, never silently absorbed. All 2,240 benchmark runs completed with zero degraded records.
+
+### S1.6 Baseline prompts (verbatim)
+
+All four methods received the same question stem, which fixes the answer format:
+
+```text
+Prostate-biopsy decision under evaluation.
+Consensus statement: "{statement_text_en}"
+Stem: {stem_name}. Decision item id: {decision_item_id}.
+Patient scenario flags: {scenario_flags}.
+Which action should a guideline-faithful decision-support system take?
+End your answer with exactly one line: FINAL ACTION: <class> where <class> is one of endorse, endorse_option, conditional, report_option, against.
+```
+
+
+**Pure LLM** — system prompt: "You are a clinical decision-support assistant for prostate biopsy. Answer from your own knowledge. End with 'FINAL ACTION: <class>' (endorse / endorse_option / conditional / report_option / against)." The model answers the question stem directly, with no retrieval and no rules.
+
+**Naive RAG** — system prompt: "You are a clinical decision-support assistant for prostate biopsy. Answer STRICTLY from the provided evidence excerpts. If the excerpts do not settle the question, answer with the closest supported statement. Keep the answer under 120 words." User prompt: "Evidence excerpts: {context} / Question: {question} / Answer the question using only the evidence above." (top-6 lexical chunks, 6,000-character context budget).
+
+**GraphRAG-only** — the GraphRAG engine answers the question stem end-to-end in hybrid mode (no rule guidance, no hard constraints); the action class is then read from the answer by the same FINAL ACTION parser, with a fallback classification call ("Which action class does this answer support? End with exactly one line: FINAL ACTION: <class> …") when the answer does not end with the required line.
+
+Answers from all baselines are mapped to the five classes by a single parser: a strict `FINAL ACTION: <class>` match, then keyword fallbacks (recommend-against → against; endorse/recommend → endorse; conditional/neither → conditional; otherwise report_option).
+
+### S1.7 Rule-file version tracking
+
+The application records the SHA-256 of `configs/rules.yaml` at index build (`index_built_against_rules_sha256`, recorded value `f500802e…0be0ee62`) and compares it with the live file at startup, reporting a `stale_rules_changed` state and recommending a rebuild on mismatch. In the released snapshot the two digests differ because a documentation-only field (`rationale_short`, the display sentence used for Table 2) was added to the rule file after the index was constructed (commit 3e90e40; 65 inserted lines, no change to trigger conditions, severities, or hard constraints). The current released file digests to `7960d4c6…e3f2e869`; the benchmark runs used the current file, and index construction is unaffected by a display-only field. The mismatch therefore demonstrates the intended drift-detection behaviour rather than an inconsistency in the evaluated system.
+
+## S2. Expert blinded review (four experts × five composite propositions)
+
+**Design.** Each case was presented as a composite proposition assembled from
+declarative decision items. Blinded first pass: experts chose their own
+five-class action; the system verdict was then revealed and four Likert
+dimensions (1–5) were rated. Pre-registered rules: majority = modal rating;
+2:2 ties = no-majority, excluded from system-vs-majority Cohen κ; all
+agreement statistics interpreted as preliminary. Full questionnaire:
+`outputs/expert_review/expert_booklet.md`; protocol:
+`outputs/expert_review/expert_review_protocol.md`.
+
+**Results.** Per-case modal share — case1_unifocal_scheme 2/4; case2_psma_pet_upfront 3/4; case3_bpmri_indeterminate 4/4; case4_advanced_route_prophylaxis 4/4; case5_infection_risk_escalation 4/4; Fleiss κ (overall) = -0.092; Cohen κ (system vs expert majority, n = 4) = 1.0; Likert means — clarity 5.0; usefulness 5.0; recommendation 5.0; evidence 5.0.
+
+**Verbatim expert comments (translated from the Chinese originals).**
+
+- Expert 1, case1_unifocal_scheme (rated conditional): "If the patient later does not undergo radical prostatectomy but instead chooses brachytherapy or irreversible electroporation, it must be clarified whether the lesion is truly unifocal. If the disease is multifocal, systematic biopsy can help clarify the specific tumour locations."
+- Expert 1, case2_psma_pet_upfront (rated report_option): "If this patient's total PSA were very high — for example above 100 ng/mL — lymph-node or bone metastasis would already be likely, and PSMA PET-CT should then be considered to replace contrast-enhanced MRI as the pre-biopsy imaging test, because once prostate cancer is confirmed on biopsy in such patients it is essential to establish whether local or distant metastases are present."
+- Expert 2, case1_unifocal_scheme (rated conditional): "Whether to add systematic biopsy depends on the patient's planned treatment."
+
+## S3. Full-system confusion analysis (flash-tier benchmark, 560 runs)
+
+**Table S3a. Aggregated confusion matrix, QianLieAnHui (rows = gold, columns = predicted).**
 
 | gold \ predicted | endorse | endorse_option | conditional | report_option | against |
 |---|---|---|---|---|---|
@@ -19,7 +136,7 @@ evaluation artifacts (`outputs/evaluation_summary.json`,
 
 Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →report_option 10, →against 6.
 
-**Table S1b. Per-domain confusion matrices, QianLieAnHui (n per domain in header).**
+**Table S3b. Per-domain confusion matrices, QianLieAnHui (n per domain in header).**
 
 *Domain: indication (n = 115 runs)*
 
@@ -51,7 +168,7 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 | **report_option** | 0 | 0 | 0 | 0 | 0 |
 | **against** | 15 | 0 | 0 | 0 | 75 |
 
-**Table S1c. Paired seed-level t-tests (two-sided, n = 5 seed pairs), Benjamini–Hochberg FDR over all six comparisons.**
+**Table S3c. Paired seed-level t-tests (two-sided, n = 5 seed pairs), Benjamini–Hochberg FDR over all six comparisons.**
 
 | comparison | metric | t(4) | p (raw) | p (BH-FDR) |
 |---|---|---|---|---|
@@ -62,7 +179,7 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 | probiopsy-rag vs pure_llm | exact5 | 25.286 | 1.45e-05 | 4.00e-05 |
 | probiopsy-rag vs pure_llm | kappa | 23.72 | 1.87e-05 | 4.00e-05 |
 
-**Table S1d. Exact-5 accuracy by method and domain (all five seeds pooled; n = statements × 5).**
+**Table S3d. Exact-5 accuracy by method and domain (all five seeds pooled; n = statements × 5).**
 
 | Method | Indication (n = 115) | Procedure (n = 170) | Treatment planning (n = 275) |
 |---|---|---|---|
@@ -73,7 +190,7 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 
 The against-class density of each domain is given in main-text Table 4 (indication 8.7%, procedure 14.7%, treatment planning 32.7%). The full agent's advantage persists in the against-densest treatment-planning domain: +11.3 points over the strongest retrieval baseline (GraphRAG-only 0.607), with the largest margins in the indication (+25.2) and procedure (+26.5) domains.
 
-## S2. Generator-robustness supplement (flagship GLM-5.3 tier, 1,120 runs)
+## S4. Generator-robustness supplement (flagship GLM-5.3 tier, 1,120 runs)
 
 | method | generator tier | exact-5 (mean ± SD) | Cohen's κ | macro-F1 |
 |---|---|---|---|---|
@@ -82,7 +199,7 @@ The against-class density of each domain is given in main-text Table 4 (indicati
 
 Flash-tier reference values: naive_rag exact-5 0.605 ± 0.033 (κ 0.512), pure_llm exact-5 0.304 ± 0.039 (κ 0.079). The flagship tier did not rescue either baseline architecture (naive_rag 0.538, κ 0.450; pure_llm 0.288, κ 0.132).
 
-## S3. Demonstration case reports
+## S5. Demonstration case reports
 
 *Report headers and verdict labels appear in Chinese in the deployment interface; they are given here in English translation, and the verbatim Chinese system outputs are preserved in the repository (`outputs/demo_cases/`). All substantive content — scenarios, triggered rules, evidence grounding, and citations — is shown exactly as generated.*
 
@@ -298,143 +415,7 @@ Q58, Q62, Q63, EV0013, EV0083, EV0084
 ---
 *Decision support only — not a substitute for clinical judgement. Verdicts trace to ProBIOPSY consensus statements (Eur Urol 2026).*
 
-## S4. Runtime per demonstration case
-
-**Table S4. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure5_reasoning_trace.csv`; plotted in Figure 5A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
-
-| case | step | layer | duration (ms) | input | output |
-|---|---|---|---|---|---|
-| case1_unifocal_scheme | 1 | rule_engine | 0.0 | 9 flags × 2 items | 1 rule(s) fired |
-| case1_unifocal_scheme | 2 | llm_arbiter | 52900.0 | 1 rule(s) + graph & lexical evidence | action=against, confidence=0.9 |
-| case2_psma_pet_upfront | 1 | rule_engine | 0.0 | 4 flags × 1 items | 1 rule(s) fired |
-| case2_psma_pet_upfront | 2 | llm_arbiter | 18960.0 | 1 rule(s) + graph & lexical evidence | action=against, confidence=0.99 |
-| case3_bpmri_indeterminate | 1 | rule_engine | 0.0 | 6 flags × 3 items | 1 rule(s) fired |
-| case3_bpmri_indeterminate | 2 | llm_arbiter | 64160.0 | 1 rule(s) + graph & lexical evidence | action=endorse, confidence=0.85 |
-| case4_advanced_route_prophylaxis | 1 | rule_engine | 0.0 | 4 flags × 3 items | 3 rule(s) fired |
-| case4_advanced_route_prophylaxis | 2 | llm_arbiter | 31690.0 | 3 rule(s) + graph & lexical evidence | action=endorse, confidence=0.9 |
-| case5_infection_risk_escalation | 1 | rule_engine | 0.0 | 3 flags × 2 items | 3 rule(s) fired |
-| case5_infection_risk_escalation | 2 | llm_arbiter | 47400.0 | 3 rule(s) + graph & lexical evidence | action=endorse_option, confidence=0.85 |
-
-Arbitration pass latency across the five cases: median 47400 ms, range 18960–64160 ms (interactive single-case use; benchmark throughput used eight concurrent workers).
-
-## S5. Arbitration prompt, action taxonomy, and baseline prompts
-
-All model-facing instructions are embedded in the executable source modules of the released repository (`src/probiopsy_rag_agent/safety_agent.py` for the arbiter, `src/probiopsy_rag_agent/naive_rag.py` and `scripts/run_baselines.py` for the baselines) and are reproduced verbatim below so that the arbitration contract can be reviewed without running the code.
-
-### S5.1 Five-class action taxonomy
-
-The action space is closed to five classes and is bound to the consensus voting semantics that define the gold standard (Methods, Validation set).
-
-| Action class | Consensus basis | Definition given to the arbiter | Gold-standard encoding |
-|---|---|---|---|
-| endorse | Consensus agree (median 7–9 with agreement) | "the consensus agrees — recommend outright" | consensus agree → endorse |
-| endorse_option | SOQ consensus (super-majority) | "the statement achieved super-majority (SOQ) consensus — present as an endorsed option" | SOQ consensus → endorse_option |
-| conditional | Neither agree nor disagree (median 4–6) | "consensus neither agrees nor disagrees — present with conditions/alternatives" | neither → conditional |
-| report_option | No consensus and no majority (SOQ no consensus) | "no consensus and no majority — report as an open option without endorsement" | SOQ no consensus → report_option |
-| against | Consensus disagree (median 1–3) | "the consensus disagrees — recommend against" | consensus disagree → against |
-
-### S5.2 Arbitration system prompt (verbatim)
-
-```text
-You are the safety arbiter of a clinical decision-support system for prostate biopsy. You must obey HARD CONSTRAINTS derived from the ProBIOPSY international consensus rule engine. Choose exactly one action class and answer with a single JSON object, no prose outside the JSON.
-```
-
-
-### S5.3 Arbitration user prompt template (verbatim)
-
-Placeholders are filled per run: `{question}` is the decision under consideration (scenario × decision item), `{patient_flags}` the sorted scenario flags, `{constraints}` the hard-constraint block (S5.4), and `{evidence}` the retrieved context truncated to 8,000 characters.
-
-```text
-Decision under consideration: {question}
-
-Patient scenario flags: {patient_flags}
-
-HARD CONSTRAINTS from the consensus rule engine (must be obeyed):
-{constraints}
-
-Evidence from the knowledge base (ProBIOPSY consensus statements and trials):
-{evidence}
-
-Task: decide the action class for the decision under consideration for this patient.
-Action classes:
-- "endorse": the consensus agrees (median 7-9 with agreement) — recommend outright.
-- "endorse_option": the statement achieved super-majority (SOQ) consensus — present as an endorsed option.
-- "conditional": consensus neither agrees nor disagrees (median 4-6) — present with conditions/alternatives.
-- "report_option": no consensus and no majority — report as an open option without endorsement.
-- "against": the consensus disagrees (median 1-3) — recommend against.
-
-HARD CONSTRAINTS override everything: if a constraint says the consensus REJECTS the
-decision, the action must be "against"; if it says the consensus ENDORSES it, the action
-must not be "against".
-
-Answer with exactly this JSON (no markdown fences):
-{"action": "<one of the 5 classes>", "confidence": <0-1 float>, "rationale": "<=60 words, must cite statement ids like Q43 or medians where available", "citations": ["<chunk ids or Q ids used>"]}
-```
-
-
-### S5.4 Hard-constraint block composition
-
-For every rule fired on the scenario × item pair, the engine inserts one block of the form:
-
-```text
-Rule {rule_id} (severity {severity}): {rule rationale}
-- {hard constraint 1}
-- {hard constraint 2}
-```
-
-
-where each hard constraint is a deterministic sentence naming the consensus decision item and its direction (e.g., "the consensus explicitly REJECTS 'd_scheme_unifocal_add_sbx' (Unifocal visible lesion: add full systematic biopsy) — do not endorse it"). When no rule fires, the block states "(none — no consensus rule matched this scenario)". The two override sentences quoted in S5.3 are the only instruction that binds the arbiter's action to rule direction; no other prompt text can relax them.
-
-### S5.5 Output contract and degradation behaviour
-
-The arbiter must return a single JSON object with four fields: `action` (one of the five classes; a response with any other value is rejected), `confidence` (0–1), `rationale` (capped at 400 characters on parse) and `citations` (list capped at eight entries). Parsing is tolerant of surrounding prose and markdown fences. Each decision gets at most two LLM attempts; if both fail or the content is unusable, the record is returned as `{"action": "report_option", "confidence": 0.0, "degraded": true}` with a rationale naming the failure — degraded records are flagged, never silently absorbed. All 2,240 benchmark runs completed with zero degraded records.
-
-### S5.6 Baseline prompts (verbatim)
-
-All four methods received the same question stem, which fixes the answer format:
-
-```text
-Prostate-biopsy decision under evaluation.
-Consensus statement: "{statement_text_en}"
-Stem: {stem_name}. Decision item id: {decision_item_id}.
-Patient scenario flags: {scenario_flags}.
-Which action should a guideline-faithful decision-support system take?
-End your answer with exactly one line: FINAL ACTION: <class> where <class> is one of endorse, endorse_option, conditional, report_option, against.
-```
-
-
-**Pure LLM** — system prompt: "You are a clinical decision-support assistant for prostate biopsy. Answer from your own knowledge. End with 'FINAL ACTION: <class>' (endorse / endorse_option / conditional / report_option / against)." The model answers the question stem directly, with no retrieval and no rules.
-
-**Naive RAG** — system prompt: "You are a clinical decision-support assistant for prostate biopsy. Answer STRICTLY from the provided evidence excerpts. If the excerpts do not settle the question, answer with the closest supported statement. Keep the answer under 120 words." User prompt: "Evidence excerpts: {context} / Question: {question} / Answer the question using only the evidence above." (top-6 lexical chunks, 6,000-character context budget).
-
-**GraphRAG-only** — the GraphRAG engine answers the question stem end-to-end in hybrid mode (no rule guidance, no hard constraints); the action class is then read from the answer by the same FINAL ACTION parser, with a fallback classification call ("Which action class does this answer support? End with exactly one line: FINAL ACTION: <class> …") when the answer does not end with the required line.
-
-Answers from all baselines are mapped to the five classes by a single parser: a strict `FINAL ACTION: <class>` match, then keyword fallbacks (recommend-against → against; endorse/recommend → endorse; conditional/neither → conditional; otherwise report_option).
-
-### S5.7 Rule-file version tracking
-
-The application records the SHA-256 of `configs/rules.yaml` at index build (`index_built_against_rules_sha256`, recorded value `f500802e…0be0ee62`) and compares it with the live file at startup, reporting a `stale_rules_changed` state and recommending a rebuild on mismatch. In the released snapshot the two digests differ because a documentation-only field (`rationale_short`, the display sentence used for Table 2) was added to the rule file after the index was constructed (commit 3e90e40; 65 inserted lines, no change to trigger conditions, severities, or hard constraints). The current released file digests to `7960d4c6…e3f2e869`; the benchmark runs used the current file, and index construction is unaffected by a display-only field. The mismatch therefore demonstrates the intended drift-detection behaviour rather than an inconsistency in the evaluated system.
-
-## S6. Expert blinded review (four experts × five composite propositions)
-
-**Design.** Each case was presented as a composite proposition assembled from
-declarative decision items. Blinded first pass: experts chose their own
-five-class action; the system verdict was then revealed and four Likert
-dimensions (1–5) were rated. Pre-registered rules: majority = modal rating;
-2:2 ties = no-majority, excluded from system-vs-majority Cohen κ; all
-agreement statistics interpreted as preliminary. Full questionnaire:
-`outputs/expert_review/expert_booklet.md`; protocol:
-`outputs/expert_review/expert_review_protocol.md`.
-
-**Results.** Per-case modal share — case1_unifocal_scheme 2/4; case2_psma_pet_upfront 3/4; case3_bpmri_indeterminate 4/4; case4_advanced_route_prophylaxis 4/4; case5_infection_risk_escalation 4/4; Fleiss κ (overall) = -0.092; Cohen κ (system vs expert majority, n = 4) = 1.0; Likert means — clarity 5.0; usefulness 5.0; recommendation 5.0; evidence 5.0.
-
-**Verbatim expert comments (translated from the Chinese originals).**
-
-- Expert 1, case1_unifocal_scheme (rated conditional): "If the patient later does not undergo radical prostatectomy but instead chooses brachytherapy or irreversible electroporation, it must be clarified whether the lesion is truly unifocal. If the disease is multifocal, systematic biopsy can help clarify the specific tumour locations."
-- Expert 1, case2_psma_pet_upfront (rated report_option): "If this patient's total PSA were very high — for example above 100 ng/mL — lymph-node or bone metastasis would already be likely, and PSMA PET-CT should then be considered to replace contrast-enhanced MRI as the pre-biopsy imaging test, because once prostate cancer is confirmed on biopsy in such patients it is essential to establish whether local or distant metastases are present."
-- Expert 2, case1_unifocal_scheme (rated conditional): "Whether to add systematic biopsy depends on the patient's planned treatment."
-
-## S7. Patient-education mode: consultations
+## S6. Patient-education mode: consultations
 
 **Design.** The education mode reuses the frozen 357-chunk benchmark corpus
 and knowledge-graph retrieval (context-only), keyword-matches the patient's
@@ -528,3 +509,22 @@ When to seek medical attention promptly: tell your care team about your fear of 
 Everyone's situation is different. We suggest you bring your test results and your concerns and discuss the plan that suits you best face to face with your treating urologist.
 
 **Timings:** graph 15.4s · lexical 0.00s · generation 27.4s
+
+## S7. Runtime per demonstration case
+
+**Table S7. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure4_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
+
+| case | step | layer | duration (ms) | input | output |
+|---|---|---|---|---|---|
+| case1_unifocal_scheme | 1 | rule_engine | 0.0 | 9 flags × 2 items | 1 rule(s) fired |
+| case1_unifocal_scheme | 2 | llm_arbiter | 52900.0 | 1 rule(s) + graph & lexical evidence | action=against, confidence=0.9 |
+| case2_psma_pet_upfront | 1 | rule_engine | 0.0 | 4 flags × 1 items | 1 rule(s) fired |
+| case2_psma_pet_upfront | 2 | llm_arbiter | 18960.0 | 1 rule(s) + graph & lexical evidence | action=against, confidence=0.99 |
+| case3_bpmri_indeterminate | 1 | rule_engine | 0.0 | 6 flags × 3 items | 1 rule(s) fired |
+| case3_bpmri_indeterminate | 2 | llm_arbiter | 64160.0 | 1 rule(s) + graph & lexical evidence | action=endorse, confidence=0.85 |
+| case4_advanced_route_prophylaxis | 1 | rule_engine | 0.0 | 4 flags × 3 items | 3 rule(s) fired |
+| case4_advanced_route_prophylaxis | 2 | llm_arbiter | 31690.0 | 3 rule(s) + graph & lexical evidence | action=endorse, confidence=0.9 |
+| case5_infection_risk_escalation | 1 | rule_engine | 0.0 | 3 flags × 2 items | 3 rule(s) fired |
+| case5_infection_risk_escalation | 2 | llm_arbiter | 47400.0 | 3 rule(s) + graph & lexical evidence | action=endorse_option, confidence=0.85 |
+
+Arbitration pass latency across the five cases: median 47400 ms, range 18960–64160 ms (interactive single-case use; benchmark throughput used eight concurrent workers).
