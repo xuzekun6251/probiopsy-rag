@@ -26,9 +26,10 @@ OUT = ROOT / "outputs/submission/JAMIA投稿文件/补充材料_S1-S7"
 LOCATIONS = {
     1: ("Methods — \"System architecture\", Layer 3: LLM arbitration."),
     2: ("Methods — \"Expert blinded review\"."),
-    3: ("Results — \"Residual errors: arbitration, not retrieval\" and "
-        "Results — \"Domain breakdown (Table 4)\"; referred to in the text as "
-        "Supplementary Table S3."),
+    3: ("Results — \"Residual errors: arbitration, not retrieval\" (Table S3b), "
+        "the headline-performance paragraph (Table S3a, paired tests) and "
+        "\"Domain breakdown (Table 4)\" (Tables S3c and S3d); referred to in the "
+        "text as Supplementary Tables S3a–S3d."),
     4: ("Results — subsection heading \"Generator tier does not rescue baseline "
         "architectures (Supplementary S4)\"."),
     5: ("Results — \"Demonstration cases and patient-facing education "

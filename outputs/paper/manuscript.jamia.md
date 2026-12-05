@@ -118,7 +118,7 @@ Implemented in Python 3.13 on lightrag-hku 1.5.7; the rule base, registries, evi
 
 ### Benchmark overview and headline performance (Table 3, Figure 2)
 
-Four configurations answered the same 112 statements under one generator (2,240 runs, zero errors, zero degraded records). The full system leads every fine-grained metric (Table 3; Figure 2A): exact-5 accuracy 0.805 ± 0.012, +19.2 points over the strongest baseline GraphRAG-only (0.613), naive RAG 0.605, pure LLM 0.304; κ 0.730 ± 0.016 versus 0.525 / 0.512 / 0.079. All six paired seed-level comparisons remain significant after FDR correction (paired t(4) = 8.9–25.3, adjusted p ≤ 8.9 × 10⁻⁴), and seed-to-seed variation was small (SD 0.012; Figure 2B).
+Four configurations answered the same 112 statements under one generator (2,240 runs, zero errors, zero degraded records). The full system leads every fine-grained metric (Table 3; Figure 2A): exact-5 accuracy 0.805 ± 0.012, +19.2 points over the strongest baseline GraphRAG-only (0.613), naive RAG 0.605, pure LLM 0.304; κ 0.730 ± 0.016 versus 0.525 / 0.512 / 0.079. All six paired seed-level comparisons remain significant after FDR correction (paired t(4) = 8.9–25.3, adjusted p ≤ 8.9 × 10⁻⁴; Supplementary Table S3a), and seed-to-seed variation was small (SD 0.012; Figure 2B).
 
 **Table 3.** Benchmark performance matrix: mean ± SD over five seeds (560 runs per method; 2,240 total). Context = mean retrieved characters per run.
 
@@ -137,7 +137,7 @@ Against is the safety-critical class (22.3% of the gold standard). The full syst
 
 ### Residual errors: arbitration, not retrieval
 
-The aggregated confusion matrix (Supplementary Table S3) shows near-perfect endorsement (190/190) but conditional recall of 95/185 (0.51) with 74 gold-conditional statements predicted endorse — an over-permissive skew, most pronounced in treatment planning. To locate the responsible layer, we reconstructed offline, for all 560 full-system runs, the exact evidence pack the arbiter saw (the lexical layer's scoring is deterministic): all packs contained item-linked evidence (100% coverage; no corpus gap), so all 109 residual misclassifications are arbitration errors. A stricter criterion — the gold statement's own chunk (by Q-code) in the pack — was met in 385 of 560 runs (68.8%); 66 of the 109 errors occurred with the gold chunk already in the pack (including all 16 against→endorse and all 10 conditional→optional-pathway-reporting transitions); 77 of 109 sit in treatment planning. With retrieval saturated, the residual conditional weakness is an arbitration-layer calibration problem; the per-run decomposition is released with the repository.
+The aggregated confusion matrix (Supplementary Table S3b) shows near-perfect endorsement (190/190) but conditional recall of 95/185 (0.51) with 74 gold-conditional statements predicted endorse — an over-permissive skew, most pronounced in treatment planning. To locate the responsible layer, we reconstructed offline, for all 560 full-system runs, the exact evidence pack the arbiter saw (the lexical layer's scoring is deterministic): all packs contained item-linked evidence (100% coverage; no corpus gap), so all 109 residual misclassifications are arbitration errors. A stricter criterion — the gold statement's own chunk (by Q-code) in the pack — was met in 385 of 560 runs (68.8%); 66 of the 109 errors occurred with the gold chunk already in the pack (including all 16 against→endorse and all 10 conditional→optional-pathway-reporting transitions); 77 of 109 sit in treatment planning. With retrieval saturated, the residual conditional weakness is an arbitration-layer calibration problem; the per-run decomposition is released with the repository.
 
 ### Generator tier does not rescue baseline architectures (Supplementary S4)
 
@@ -149,7 +149,7 @@ In a self-consistency ablation (identical to the full system except five arbiter
 
 ### Domain breakdown (Table 4)
 
-Against-class density varies sharply by domain (Table 4: indication 8.7%, procedure 14.7%, treatment planning 32.7%); the full system retains its advantage in the against-densest domain (per-domain matrices and per-domain accuracy by method in Supplementary Table S3).
+Against-class density varies sharply by domain (Table 4: indication 8.7%, procedure 14.7%, treatment planning 32.7%); the full system retains its advantage in the against-densest domain (Supplementary Tables S3c and S3d).
 
 **Table 4.** Gold-standard domain × action distribution across the 112 final statements (statement counts; the run-level distribution reported in the text multiplies each cell by five seeds).
 

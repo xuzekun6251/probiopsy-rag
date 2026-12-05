@@ -122,9 +122,20 @@ agreement statistics interpreted as preliminary. Full questionnaire:
 - Expert 1, case2_psma_pet_upfront (rated report_option): 如果这名患者TPSA非常高，比如＞100ng/ml，很可能已经发生淋巴结转移或者骨转移，则应该考虑将PSMA PET-CT代替增强MR作为前列腺穿刺前的影像学检查。因为这类患者在穿刺病例证实为前列腺癌以后，绝对有必要探明有无前列腺癌局部或远处转移
 - Expert 2, case1_unifocal_scheme (rated conditional): 是否增加系统穿刺，需要考虑患者手术方案的选择
 
-## S3. Full-system confusion analysis (flash-tier benchmark, 560 runs)
+## S3. Benchmark statistics: paired seed-level tests, aggregated and per-domain confusion matrices
 
-**Table S3a. Aggregated confusion matrix, QianLieAnHui (rows = gold, columns = predicted).**
+**Table S3a. Paired seed-level t-tests (two-sided, n = 5 seed pairs), Benjamini–Hochberg FDR over all six comparisons.**
+
+| comparison | metric | t(4) | p (raw) | p (BH-FDR) |
+|---|---|---|---|---|
+| probiopsy-rag vs lightrag | exact5 | 22.045 | 2.51e-05 | 4.00e-05 |
+| probiopsy-rag vs lightrag | kappa | 21.669 | 2.68e-05 | 4.00e-05 |
+| probiopsy-rag vs naive_rag | exact5 | 10.377 | 4.87e-04 | 5.84e-04 |
+| probiopsy-rag vs naive_rag | kappa | 8.875 | 8.90e-04 | 8.90e-04 |
+| probiopsy-rag vs pure_llm | exact5 | 25.286 | 1.45e-05 | 4.00e-05 |
+| probiopsy-rag vs pure_llm | kappa | 23.72 | 1.87e-05 | 4.00e-05 |
+
+**Table S3b. Aggregated confusion matrix, QianLieAnHui (rows = gold, columns = predicted).**
 
 | gold \ predicted | endorse | endorse_option | conditional | report_option | against |
 |---|---|---|---|---|---|
@@ -136,7 +147,7 @@ agreement statistics interpreted as preliminary. Full questionnaire:
 
 Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →report_option 10, →against 6.
 
-**Table S3b. Per-domain confusion matrices, QianLieAnHui (n per domain in header).**
+**Table S3c. Per-domain confusion matrices, QianLieAnHui (n per domain in header).**
 
 *Domain: indication (n = 115 runs)*
 
@@ -167,17 +178,6 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 | **conditional** | 59 | 0 | 33 | 0 | 3 |
 | **report_option** | 0 | 0 | 0 | 0 | 0 |
 | **against** | 15 | 0 | 0 | 0 | 75 |
-
-**Table S3c. Paired seed-level t-tests (two-sided, n = 5 seed pairs), Benjamini–Hochberg FDR over all six comparisons.**
-
-| comparison | metric | t(4) | p (raw) | p (BH-FDR) |
-|---|---|---|---|---|
-| probiopsy-rag vs lightrag | exact5 | 22.045 | 2.51e-05 | 4.00e-05 |
-| probiopsy-rag vs lightrag | kappa | 21.669 | 2.68e-05 | 4.00e-05 |
-| probiopsy-rag vs naive_rag | exact5 | 10.377 | 4.87e-04 | 5.84e-04 |
-| probiopsy-rag vs naive_rag | kappa | 8.875 | 8.90e-04 | 8.90e-04 |
-| probiopsy-rag vs pure_llm | exact5 | 25.286 | 1.45e-05 | 4.00e-05 |
-| probiopsy-rag vs pure_llm | kappa | 23.72 | 1.87e-05 | 4.00e-05 |
 
 **Table S3d. Exact-5 accuracy by method and domain (all five seeds pooled; n = statements × 5).**
 
