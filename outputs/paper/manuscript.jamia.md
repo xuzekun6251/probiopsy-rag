@@ -102,13 +102,13 @@ The full system uses a mean of 7,640 characters (graph + lexical).
 
 Four methods × five seeds (0–4; temperature 0.2) × 112 statements = **2,240 runs**. **The generator was held fixed at GLM-5.3-Flash for all methods and seeds**, so inter-method differences are attributable to architecture rather than model capability. All 2,240 runs completed with zero errors and zero degraded records. In supplements, pure LLM and naive RAG were re-run in full with the flagship GLM-5.3 tier (1,120 records), and the arbiter was sampled five times per statement at temperature 0.7 with plurality voting (560 calls; all raw votes logged).
 
-### Expert blinded review
-
-The five demonstration cases were rated by an independent four-expert panel (two urological surgeons, one radiologist, one radiation oncologist; none involved in development). In a blinded first pass, experts selected their own five-class action for each composite proposition; the verdict was then revealed and experts rated four Likert dimensions (clarity, usefulness, recommendation, evidence; 1–5). Pre-registered rules: expert majority = modal rating; 2:2 splits excluded from the system-versus-majority κ; all agreement statistics interpreted as preliminary. The questionnaire and expert comments are in Supplementary S2.
-
 ### Metrics
 
 Exact-5-class accuracy (primary), exact-3 accuracy (collapsing equivalent-option endorsement into endorse and optional-pathway reporting into conditional, exposing majority-class inflation), five-class macro-F1, Cohen's κ [50], and binary against-class sensitivity/specificity/F1; mean ± standard deviation (SD) over the five seeds. Method differences were assessed with two-sided paired t-tests across seeds (six comparisons) with Benjamini–Hochberg false-discovery-rate (FDR) correction [51].
+
+### Expert blinded review
+
+The five demonstration cases were rated by an independent four-expert panel (two urological surgeons, one radiologist, one radiation oncologist; none involved in development). In a blinded first pass, experts selected their own five-class action for each composite proposition; the verdict was then revealed and experts rated four Likert dimensions (clarity, usefulness, recommendation, evidence; 1–5). Pre-registered rules: expert majority = modal rating; 2:2 splits excluded from the system-versus-majority κ; all agreement statistics interpreted as preliminary. The questionnaire and expert comments are in Supplementary S2.
 
 ### Implementation and reproducibility
 
