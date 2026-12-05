@@ -74,8 +74,35 @@ def add_inline(doc, p, text, size=12, base_bold=False):
             set_run(r, size=size, bold=base_bold)
 
 
+def iter_segments(md_text):
+    """Split markdown into ('code', text) fenced blocks and ('text', text) runs.
+
+    Fenced blocks are needed for verbatim prompts: the docx renderer otherwise
+    strips '>' lines as workflow notes, which would silently drop quoted text.
+    """
+    lines = md_text.splitlines()
+    buf = []
+    i = 0
+    while i < len(lines):
+        if lines[i].strip().startswith("```"):
+            if buf:
+                yield ("text", "\n".join(buf))
+                buf = []
+            i += 1
+            code = []
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                code.append(lines[i])
+                i += 1
+            i += 1
+            yield ("code", "\n".join(code))
+        else:
+            buf.append(lines[i])
+            i += 1
+    if buf:
+        yield ("text", "\n".join(buf))
+
+
 def build_doc(md_text, out_path):
-    text = "\n".join(ln for ln in md_text.splitlines() if not ln.strip().startswith(">"))
     doc = new_doc()
 
     def add_body(txt, indent=True):
@@ -147,8 +174,30 @@ def build_doc(md_text, out_path):
                 add_inline(doc, p, val, size=10.5, base_bold=(i == 0))
         doc.add_paragraph()
 
-    blocks = [b for b in re.split(r"\n\s*\n", text) if b.strip()]
+    def add_code_block(code):
+        for line in code.splitlines() or [""]:
+            p = doc.add_paragraph()
+            pf = p.paragraph_format
+            pf.line_spacing = 1.0
+            pf.space_before = Pt(0)
+            pf.space_after = Pt(0)
+            pf.left_indent = Pt(18)
+            r = p.add_run(line if line.strip() else " ")
+            set_run(r, size=9)
+            r.font.name = "Courier New"
+            r._element.get_or_add_rPr().get_or_add_rFonts().set(qn("w:eastAsia"), "Courier New")
+        doc.add_paragraph()
+
     current_section = ""
+    blocks = []
+    for kind, content in iter_segments(md_text):
+        if kind == "code":
+            add_code_block(content)
+            continue
+        # drop workflow-note lines ("> …") outside code fences
+        body = "\n".join(l for l in content.splitlines()
+                         if not l.strip().startswith(">"))
+        blocks.extend(b for b in re.split(r"\n\s*\n", body) if b.strip())
     for b in blocks:
         raw_lines = b.splitlines()
         if all(l.lstrip().startswith("|") for l in raw_lines if l.strip()):

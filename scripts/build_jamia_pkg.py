@@ -25,7 +25,7 @@ from docx.oxml.ns import qn
 from docx.shared import Mm, Pt
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_jamia_docx import CITE, TOKEN, add_inline, set_run  # noqa: E402
+from build_jamia_docx import CITE, TOKEN, add_inline, iter_segments, set_run  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SUB = ROOT / "outputs" / "submission"
@@ -93,8 +93,7 @@ def add_table(doc, rows, cell_size=10.0):
 
 def render_md(md_text, out_path, *, size=12, spacing=1.5, heading_sizes=(14, 12, 11),
               first_h1_centered=True, cell_size=10.0):
-    """Generic md -> docx renderer (headings, paragraphs, bullets, tables)."""
-    text = "\n".join(ln for ln in md_text.splitlines() if not ln.strip().startswith(">"))
+    """Generic md -> docx renderer (headings, paragraphs, bullets, tables, code)."""
     doc = new_doc_plain()
     seen_h1 = False
 
@@ -122,7 +121,29 @@ def render_md(md_text, out_path, *, size=12, spacing=1.5, heading_sizes=(14, 12,
         pPr = p._p.get_or_add_pPr()
         pPr.append(pPr.makeelement(qn("w:outlineLvl"), {qn("w:val"): str(level - 1)}))
 
-    blocks = [b for b in re.split(r"\n\s*\n", text) if b.strip()]
+    def code_block(code):
+        for line in code.splitlines() or [""]:
+            p = doc.add_paragraph()
+            pf = p.paragraph_format
+            pf.line_spacing = 1.0
+            pf.space_before = Pt(0)
+            pf.space_after = Pt(0)
+            pf.left_indent = Pt(18)
+            r = p.add_run(line if line.strip() else " ")
+            set_run(r, size=8.5)
+            r.font.name = "Courier New"
+            r._element.get_or_add_rPr().get_or_add_rFonts().set(
+                qn("w:eastAsia"), "Courier New")
+        doc.add_paragraph()
+
+    blocks = []
+    for kind, content in iter_segments(md_text):
+        if kind == "code":
+            code_block(content)
+            continue
+        body = "\n".join(l for l in content.splitlines()
+                         if not l.strip().startswith(">"))
+        blocks.extend(b for b in re.split(r"\n\s*\n", body) if b.strip())
     for b in blocks:
         raw_lines = b.splitlines()
         if all(l.lstrip().startswith("|") for l in raw_lines if l.strip()):
