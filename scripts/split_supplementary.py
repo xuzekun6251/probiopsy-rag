@@ -32,10 +32,10 @@ LOCATIONS = {
     4: ("Results — subsection heading \"Generator tier does not rescue baseline "
         "architectures (Supplementary S4)\"."),
     5: ("Results — \"Demonstration cases and patient-facing education "
-        "(Figures 3, 4)\"."),
+        "(Figure 4)\"."),
     6: ("Results — \"Demonstration cases and patient-facing education "
-        "(Figures 3, 4)\"."),
-    7: ("Results — \"Runtime cost\" (Figure 4A)."),
+        "(Figure 4)\"."),
+    7: ("Results — \"Runtime cost\" (Figure 5A)."),
 }
 FILENAMES = {
     1: "S1_arbitration_prompt_and_action_definitions.docx",

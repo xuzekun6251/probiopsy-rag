@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WS = ROOT / "outputs" / "expert_review" / "answer_worksheet.csv"
-OFFICIAL = ROOT / "outputs" / "figures" / "source_data" / "figure5_expert_agreement.csv"
+OFFICIAL = ROOT / "outputs" / "figures" / "source_data" / "figure3_expert_agreement.csv"
 STATS_OUT = ROOT / "outputs" / "tables" / "expert_review_stats.json"
 CASES_DIR = ROOT / "outputs" / "demo_cases"
 ACTIONS = ["endorse", "endorse_option", "conditional", "report_option", "against"]

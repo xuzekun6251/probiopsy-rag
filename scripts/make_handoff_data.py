@@ -7,7 +7,7 @@ All values come from real project artifacts:
   - outputs/evaluation_summary.json        -> performance_matrix.csv, figure2
   - outputs/demo_cases/case*.json          -> figure3 (system side), figure4, figure5
   - data/seed/evidence_chunks.jsonl        -> figure4 evidence levels/sources
-  - data/processed/lightrag_index graphml  -> figure4_paths.csv (top-weight edges)
+  - data/processed/lightrag_index graphml  -> figure5_paths.csv (top-weight edges)
 
 No value is invented: expert-panel columns (figure3) are emitted blank because
 the expert blind review (Planner phase 4.5) is a pending manual step; blank
@@ -185,7 +185,7 @@ def gen_fig1() -> None:
 
 
 # --------------------------------------------------------------------------- #
-# 6. figure5_expert_agreement.csv (system side only; expert columns BLANK)
+# 6. figure3_expert_agreement.csv (system side only; expert columns BLANK)
 # --------------------------------------------------------------------------- #
 def gen_fig3() -> None:
     rows = []
@@ -194,7 +194,7 @@ def gen_fig3() -> None:
         for expert in (1, 2, 3, 4):
             rows.append([d["case_id"], expert, "", "", "", d["verdict"]["action"],
                          "", "", "", "", ""])
-    write_csv(SRC / "figure5_expert_agreement.csv",
+    write_csv(SRC / "figure3_expert_agreement.csv",
               ["case_id", "expert_id", "expert_rating", "system_output",
                "expert_majority", "llm_arbiter_decision",
                "likert_clarity", "likert_usefulness", "likert_recommendation",
@@ -202,7 +202,7 @@ def gen_fig3() -> None:
 
 
 # --------------------------------------------------------------------------- #
-# 7. figure3_demo_case.csv
+# 7. figure4_demo_case.csv
 # --------------------------------------------------------------------------- #
 def gen_fig4(cfg) -> None:
     sev, rtype = {}, {}
@@ -235,7 +235,7 @@ def gen_fig4(cfg) -> None:
                          "|".join(d.get("patient_flags") or []),
                          rid, sev.get(rid, ""), rtype.get(rid, ""),
                          eid, lvl, ev.get("locator", ""), pmid, action, action])
-    write_csv(SRC / "figure3_demo_case.csv",
+    write_csv(SRC / "figure4_demo_case.csv",
               ["case_id", "entity_a_id", "entity_b_id", "patient_factors", "rule_id",
                "rule_severity", "rule_mechanism", "evidence_chunk_id", "evidence_level",
                "evidence_source", "evidence_pmid", "llm_arbiter_decision",
@@ -243,7 +243,7 @@ def gen_fig4(cfg) -> None:
 
 
 # --------------------------------------------------------------------------- #
-# 8. figure4_reasoning_trace.csv + figure4_paths.csv
+# 8. figure5_reasoning_trace.csv + figure5_paths.csv
 # --------------------------------------------------------------------------- #
 def gen_fig5(cfg) -> None:
     import sys
@@ -279,7 +279,7 @@ def gen_fig5(cfg) -> None:
                           f"{len(m)} rule(s) + graph & lexical evidence",
                           f"action={action}, confidence={d['verdict'].get('confidence')}"])
     rows = case_rows
-    write_csv(SRC / "figure4_reasoning_trace.csv",
+    write_csv(SRC / "figure5_reasoning_trace.csv",
               ["case_id", "step_id", "layer", "step_label", "duration_ms",
                "input_summary", "output_summary"], rows)
 
@@ -306,7 +306,7 @@ def gen_fig5(cfg) -> None:
                 pass
             edges.append((e.get("source"), e.get("target"), w))
         edges.sort(key=lambda x: -x[2])
-    write_csv(SRC / "figure4_paths.csv",
+    write_csv(SRC / "figure5_paths.csv",
               ["source_node", "target_node", "weight", "path_type"],
               [[s, t, round(w, 3), "knowledge_graph_edge"] for s, t, w in edges[:40]])
 

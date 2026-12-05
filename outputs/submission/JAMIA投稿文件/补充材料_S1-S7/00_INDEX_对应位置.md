@@ -8,6 +8,6 @@ Seven standalone Word files, one per supplementary item of the JAMIA manuscript.
 | S2_expert_blinded_review.docx | S2. Expert blinded review (four experts × five composite propositions) | Methods — "Expert blinded review". |
 | S3_full_system_confusion_analysis.docx | S3. Full-system confusion analysis (flash-tier benchmark, 560 runs) | Results — "Residual errors: arbitration, not retrieval" and Results — "Domain breakdown (Table 4)"; referred to in the text as Supplementary Table S3. |
 | S4_generator_robustness_flagship_tier.docx | S4. Generator-robustness supplement (flagship GLM-5.3 tier, 1,120 runs) | Results — subsection heading "Generator tier does not rescue baseline architectures (Supplementary S4)". |
-| S5_demonstration_case_reports.docx | S5. Demonstration case reports | Results — "Demonstration cases and patient-facing education (Figures 3, 4)". |
-| S6_patient_education_consultations.docx | S6. Patient-education mode: consultations | Results — "Demonstration cases and patient-facing education (Figures 3, 4)". |
-| S7_runtime_per_demonstration_case.docx | S7. Runtime per demonstration case | Results — "Runtime cost" (Figure 4A). |
+| S5_demonstration_case_reports.docx | S5. Demonstration case reports | Results — "Demonstration cases and patient-facing education (Figure 4)". |
+| S6_patient_education_consultations.docx | S6. Patient-education mode: consultations | Results — "Demonstration cases and patient-facing education (Figure 4)". |
+| S7_runtime_per_demonstration_case.docx | S7. Runtime per demonstration case | Results — "Runtime cost" (Figure 5A). |

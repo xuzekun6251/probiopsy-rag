@@ -512,7 +512,7 @@ Everyone's situation is different. We suggest you bring your test results and yo
 
 ## S7. Runtime per demonstration case
 
-**Table S7. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure4_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
+**Table S7. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure5_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
 
 | case | step | layer | duration (ms) | input | output |
 |---|---|---|---|---|---|

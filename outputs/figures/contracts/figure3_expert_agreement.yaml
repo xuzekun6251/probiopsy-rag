@@ -2,9 +2,9 @@
 # Consumed by nature-figure skill.
 # Project: probiopsy-rag (前列安汇)
 
-figure_id: figure5_expert_agreement
+figure_id: figure3_expert_agreement
 title: "Expert-system agreement and inter-rater reliability"
-figure_number: 5
+figure_number: 3
 manuscript_section: Results → Face Validity
 
 core_conclusion: >-
@@ -136,7 +136,7 @@ color_palette:
     lightness contrast for colorblind users (tested with Coblis simulator).
 
 source_data:
-  csv_path: outputs/figures/source_data/figure5_expert_agreement.csv
+  csv_path: outputs/figures/source_data/figure3_expert_agreement.csv
   schema:
     - column: case_id
     - column: expert_id

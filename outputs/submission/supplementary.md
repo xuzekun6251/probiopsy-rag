@@ -508,7 +508,7 @@ ASAP的中文全称是“非典型小腺泡增生”。简单说：病理科医�
 
 ## S7. Runtime per demonstration case
 
-**Table S7. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure4_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
+**Table S7. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure5_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
 
 | case | step | layer | duration (ms) | input | output |
 |---|---|---|---|---|---|

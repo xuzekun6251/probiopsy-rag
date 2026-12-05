@@ -2,9 +2,9 @@
 # Consumed by nature-figure skill.
 # Project: probiopsy-rag (前列安汇)
 
-figure_id: figure3_demo_case
+figure_id: figure4_demo_case
 title: "Demo case: 患者临床情境要素 × 穿刺决策项 risk evaluation"
-figure_number: 3
+figure_number: 4
 manuscript_section: Results → Qualitative Case Demonstration
 
 core_conclusion: >-
@@ -124,7 +124,7 @@ color_palette:
     strength gradient.
 
 source_data:
-  csv_path: outputs/figures/source_data/figure3_demo_case.csv
+  csv_path: outputs/figures/source_data/figure4_demo_case.csv
   schema:
     - column: case_id
     - column: entity_a_id

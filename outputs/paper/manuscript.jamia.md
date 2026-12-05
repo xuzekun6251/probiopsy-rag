@@ -2,7 +2,7 @@
 
 **Running title:** A hybrid rule engine–knowledge graph–LLM agent for prostate biopsy decisions
 
-> 2026-11-28 (JAMIA version): derived from manuscript.en.md for submission to JAMIA (Research and Applications) — abstract restructured to the JAMIA five-section format (Objective / Materials and Methods / Results / Discussion / Conclusion, ≤250 words); BMJ-specific elements removed (What this study adds / How this study might affect research, practice or policy / Patient and public involvement); main text compressed to within the 4,000-word limit per the JAMIA instructions (Acknowledgments and References excluded); title abbreviation expanded ("LLM-arbitration" → "large language model arbitration"); keywords trimmed to six; Table 4 body added from outputs/tables/table4_validation.md (previously caption-only); supplementary cross-references completed (S2, S5). All benchmark numbers, all 58 references, the action-space terminology scheme, and Figures 1–4 retained unchanged.
+> 2026-11-28 (JAMIA version): derived from manuscript.en.md for submission to JAMIA (Research and Applications) — abstract restructured to the JAMIA five-section format (Objective / Materials and Methods / Results / Discussion / Conclusion, ≤250 words); BMJ-specific elements removed (What this study adds / How this study might affect research, practice or policy / Patient and public involvement); main text compressed to within the 4,000-word limit per the JAMIA instructions (Acknowledgments and References excluded); title abbreviation expanded ("LLM-arbitration" → "large language model arbitration"); keywords trimmed to six; Table 4 body added from outputs/tables/table4_validation.md (previously caption-only); supplementary cross-references completed (S2, S5). All benchmark numbers, all 58 references, the action-space terminology scheme, and Figures 1–5 retained unchanged.
 >
 > 2026-11-28 (English-only): native-name gloss removed so the manuscript contains no Chinese characters; supplementary cross-reference for the patient-education consultations updated to the English translations (S7).
 >
@@ -160,17 +160,17 @@ Against-class density varies sharply by domain (Table 4: indication 8.7%, proced
 | Treatment planning | 55 | 18 | 0 | 19 | 0 | 18 | 32.7 |
 | All | 112 | 38 | 7 | 37 | 5 | 25 | 22.3 |
 
-### Demonstration cases and patient-facing education (Figures 3, 4)
+### Face validity: four-expert blinded review (Figure 3)
+
+Raw inter-expert agreement was 17/20 ratings (modal share 4/4 ×3, 3/4 ×1, one 2:2 split; Figure 3A); the overall Fleiss κ [52] of −0.09 reflects the known instability of κ at this sample size [53] rather than poor agreement. The system matched the expert majority in all four decisive cases (Cohen κ = 1.000; Figure 3B); in the split case the dissenting experts cited treatment-plan dependence, the same consideration the system's evidence chain raises (contralateral systematic yield 0.3–4%, EV0024). All 80 Likert ratings were 5/5 (ceiling; Figure 3C). At this sample size, all agreement estimates are preliminary.
+
+### Demonstration cases and patient-facing education (Figure 4)
 
 Five synthetic vignettes — unifocal scheme, upfront prostate-specific membrane antigen (PSMA) positron emission tomography (PET), indeterminate bpMRI lesions, advanced disease, infection-risk escalation — ran end-to-end, each producing the correct five-class action, the expected rules including escalations, and a citation chain traceable to Q-codes and evidence chunks (Supplementary S5). Three daily consultations were submitted to the education mode in Chinese (English translations in Supplementary S6): asked whether a benign biopsy report ends follow-up, the agent answered that a biopsy samples only the cores taken, small tumours can be missed, and PSA testing should continue, closing with a safety-netting paragraph; asked what ASAP means, it distinguished ASAP from isolated HGPIN and advised against delaying the repeat biopsy [49]; asked whether fear of pain justifies declining, it described periprostatic nerve block [6,21] and warned that avoidance can delay a curable diagnosis. All outputs cited their fact entries, referred the patient to the treating clinician, and invented no numbers; these are demonstrations, not benchmarked results.
 
-### Face validity: four-expert blinded review (Figure 5)
-
-Raw inter-expert agreement was 17/20 ratings (modal share 4/4 ×3, 3/4 ×1, one 2:2 split; Figure 5A); the overall Fleiss κ [52] of −0.09 reflects the known instability of κ at this sample size [53] rather than poor agreement. The system matched the expert majority in all four decisive cases (Cohen κ = 1.000; Figure 5B); in the split case the dissenting experts cited treatment-plan dependence, the same consideration the system's evidence chain raises (contralateral systematic yield 0.3–4%, EV0024). All 80 Likert ratings were 5/5 (ceiling; Figure 5C). At this sample size, all agreement estimates are preliminary.
-
 ### Runtime cost
 
-The 7,640-character mean context (~2,500–3,000 tokens) yields a median latency of ~20–40 s per verdict (flash generator, eight workers; Figure 4A, Supplementary S7); an interactive Streamlit interface supports use.
+The 7,640-character mean context (~2,500–3,000 tokens) yields a median latency of ~20–40 s per verdict (flash generator, eight workers; Figure 5A, Supplementary S7); an interactive Streamlit interface supports use.
 
 ## Discussion
 
@@ -178,7 +178,7 @@ The 7,640-character mean context (~2,500–3,000 tokens) yields a median latency
 
 QianLieAnHui operationalises the decision points where prostate-biopsy practice varies most; benchmarked under a strictly fixed generator against all 112 ProBIOPSY final statements, it reached exact-5 0.805 (κ 0.730, against-F1 0.908, specificity 0.986), +19.2 points over the strongest baseline. To our knowledge, this is the first biopsy-pathway decision-support agent validated statement by statement against an international consensus. More informative than the margin is how the baselines lost: across 1,120 retrieval-baseline runs, conditional endorsement was actively emitted 9 times (0.8%; pure LLM 14 of 560) against 17.0% for the full system (Figure 2C). Retrieval-augmented models are not ignorant of the consensus text; they simply do not narrow or qualify their commitments as the patient's condition changes. The baselines' superior exact-3 is majority-class inflation — coarse metrics overestimate unconstrained medical RAG systems, and evaluation should be reported at fine-grained action level.
 
-The full system's own errors also have a clinical profile: endorsement is near-perfect (190/190), but 74 of 185 gold-conditional statements were predicted endorse (recall 0.51) — an over-permissive skew, the direction governance worries about most, since misreading conditional support as unconditional endorsement leaves a scheme mismatched to the treatment intent. The four-expert review adds a human line of evidence: expert judgements matched the system in all four decisive cases (Cohen κ = 1.000; Figure 5), the split-case dissent citing treatment-plan dependence — the same consideration the evidence chain raises (EV0024). The system presents reasoning material experts can verify, not a black-box verdict.
+The full system's own errors also have a clinical profile: endorsement is near-perfect (190/190), but 74 of 185 gold-conditional statements were predicted endorse (recall 0.51) — an over-permissive skew, the direction governance worries about most, since misreading conditional support as unconditional endorsement leaves a scheme mismatched to the treatment intent. The four-expert review adds a human line of evidence: expert judgements matched the system in all four decisive cases (Cohen κ = 1.000; Figure 3), the split-case dissent citing treatment-plan dependence — the same consideration the evidence chain raises (EV0024). The system presents reasoning material experts can verify, not a black-box verdict.
 
 ### Clinical implications
 
@@ -216,11 +216,11 @@ No patient data or biological samples were involved. The evidence corpus and gol
 
 **Figure 2.** Multi-seed benchmark (4 methods × 5 seeds × 112 statements). **(a)** Core metrics by method (mean ± SD across 5 seeds): exact-5 accuracy, exact-3 accuracy, macro-F1, Cohen's κ, and against-class F1. **(b)** Exact-5 accuracy per seed (dots; dash = mean). **(c)** Predicted class distribution per method over 560 runs (bars) with the gold-standard distribution (diamonds) — retrieval baselines almost never emit conditional; the full system's distribution tracks the gold standard most closely.
 
-**Figure 3.** Demonstration cases. **(a)** Consensus rules fired per case, coloured by recommended action. **(b)** Evidence corpus composition (112 consensus statements, 218 literature entries, 20 narrative passages, 7 systematic-review summaries).
+**Figure 3.** Four-expert blinded review of the five demonstration cases (composite propositions). **(a)** Per-case inter-rater agreement (modal-rating share of 4 experts; dashed line = 3/4). The Fleiss κ of −0.09 (marked *) is a small-sample artefact — raw agreement is 17/20. **(b)** Ratings by case and rater (End = endorse, EndO = endorse_option, Cond = conditional, RepO = report_option, Aga = against). The System column shows the system verdict, which matches the expert majority in all four cases with a decisive majority; case 1 was a 2:2 tie (excluded per the pre-registered rule). **(c)** Expert Likert ratings of the system output (clarity, usefulness, recommendation, evidence; uniformly 5 — ceiling).
 
-**Figure 4.** Runtime and knowledge-graph statistics. **(a)** Decision-pass latency per demonstration case (log scale): the rule-engine layer (blue) versus retrieval + arbitration (yellow). **(b)** Strongest knowledge-graph relations: the top-12 of 3,078 edges by relation weight.
+**Figure 4.** Demonstration cases. **(a)** Consensus rules fired per case, coloured by recommended action. **(b)** Evidence corpus composition (112 consensus statements, 218 literature entries, 20 narrative passages, 7 systematic-review summaries).
 
-**Figure 5.** Four-expert blinded review of the five demonstration cases (composite propositions). **(a)** Per-case inter-rater agreement (modal-rating share of 4 experts; dashed line = 3/4). The Fleiss κ of −0.09 (marked *) is a small-sample artefact — raw agreement is 17/20. **(b)** Ratings by case and rater (End = endorse, EndO = endorse_option, Cond = conditional, RepO = report_option, Aga = against). The System column shows the system verdict, which matches the expert majority in all four cases with a decisive majority; case 1 was a 2:2 tie (excluded per the pre-registered rule). **(c)** Expert Likert ratings of the system output (clarity, usefulness, recommendation, evidence; uniformly 5 — ceiling).
+**Figure 5.** Runtime and knowledge-graph statistics. **(a)** Decision-pass latency per demonstration case (log scale): the rule-engine layer (blue) versus retrieval + arbitration (yellow). **(b)** Strongest knowledge-graph relations: the top-12 of 3,078 edges by relation weight.
 
 ## Acknowledgments
 

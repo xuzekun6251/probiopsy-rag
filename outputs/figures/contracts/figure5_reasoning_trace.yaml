@@ -2,9 +2,9 @@
 # Consumed by nature-figure skill.
 # Project: probiopsy-rag (前列安汇)
 
-figure_id: figure4_reasoning_trace
+figure_id: figure5_reasoning_trace
 title: "Step-by-step reasoning trace across the three architectural layers"
-figure_number: 4
+figure_number: 5
 manuscript_section: Results → Interpretability / Supplementary
 
 core_conclusion: >-
@@ -81,7 +81,7 @@ panels:
       edges = extracted paths. Path thickness = retrieval frequency.
     plot_type: network
     nodes: [entity_a, entity_b, gene_a, gene_b, pathway_c, disease_d]
-    edges_from: outputs/figures/source_data/figure4_paths.csv
+    edges_from: outputs/figures/source_data/figure5_paths.csv
     layout: spring
     node_color: type
     edge_width: 0.5_to_3
@@ -140,7 +140,7 @@ color_palette:
     the manuscript.
 
 source_data:
-  csv_path: outputs/figures/source_data/figure4_reasoning_trace.csv
+  csv_path: outputs/figures/source_data/figure5_reasoning_trace.csv
   schema:
     - column: case_id
     - column: step_id
@@ -151,7 +151,7 @@ source_data:
     - column: input_summary
     - column: output_summary
   secondary_csv:
-    path: outputs/figures/source_data/figure4_paths.csv
+    path: outputs/figures/source_data/figure5_paths.csv
     schema:
       - column: source_node
       - column: target_node

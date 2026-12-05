@@ -310,9 +310,9 @@ conditional 与 against 的必要性，用一个常见情境就能说明：面�
 
 - **图 1** 系统架构（outputs/figures/figure1_architecture.*）
 - **图 2** 多方法多种子性能对比（outputs/figures/figure2_performance.*）
-- **图 3** 四专家盲评一致性（outputs/figures/figure5_expert_agreement.*）
-- **图 4** 演示病例报告（outputs/figures/figure3_demo_case.*）
-- **图 5** 推理链追踪（outputs/figures/figure4_reasoning_trace.*）
+- **图 3** 四专家盲评一致性（outputs/figures/figure3_expert_agreement.*）
+- **图 4** 演示病例报告（outputs/figures/figure4_demo_case.*）
+- **图 5** 推理链追踪（outputs/figures/figure5_reasoning_trace.*）
 - **表 1** 双实体注册表摘要（outputs/tables/table1_registry.md）
 - **表 2** 规则清单（outputs/tables/table2_rules.md）
 - **表 3** 性能矩阵（outputs/tables/table3_performance.md）
