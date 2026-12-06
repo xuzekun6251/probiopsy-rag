@@ -177,8 +177,8 @@ README = """# JAMIA 投稿文件清单（本文件仅本地参考，不上传）
 
 | 文件 | ScholarOne 上传位置 | 说明 |
 |---|---|---|
-| manuscript_JAMIA.docx | Main Document | 匿名版正文（作者信息已移至 title page；含摘要五段式 250 词、正文 3,987 词、4 张三线表、图注、58 条参考文献） |
-| title_page_JAMIA.docx | Title Page（如系统要求单独上传） | 8 位作者、共同第一作者与通讯作者标注、联系方式、声明摘要 |
+| manuscript_JAMIA.docx | Main Document | 匿名版正文（作者信息已移至 title page；含摘要五段式 250 词、正文 3,993 词、4 张三线表、图注、58 条参考文献） |
+| title_page_JAMIA.docx | Title Page（如系统要求单独上传） | 7 位作者、共同第一作者与通讯作者标注、联系方式、声明摘要 |
 | cover_letter_JAMIA.docx | Cover Letter | 投稿信；系统若只收文本，可从 cover_letter_JAMIA.md 复制粘贴 |
 | supplementary_material_S1-S7.docx | Supplementary Material (File 1) | 英文翻译版（S1 混淆矩阵 / S2 旗舰档 / S3 病例报告 / S4 运行耗时 / S5 仲裁提示词 / S6 专家盲评 / S7 患者教育）；中文逐字稿原件存于仓库（outputs/demo_cases/ 与 demo_cases/patient_edu/） |
 | figure1_architecture.tiff | Figures | 600 dpi |
@@ -228,26 +228,33 @@ def build_title_page(out_path):
     par("")
 
     # author line (superscripts rendered by add_inline via <sup>...</sup>)
-    par("Zekun Xu<sup>1,\\*</sup>, Min Ma<sup>1,\\*\\*</sup>, Ting Huang<sup>1,\\*\\*\\*</sup>, "
-        "Jiawei Jiang<sup>1</sup>, Hangming Jin<sup>2</sup>, Rongli Luo<sup>1</sup>, "
-        "Min Xu<sup>1</sup>, Yongjin Fang<sup>2,#</sup>")
+    par("Zekun Xu<sup>1,\\*</sup>, Ting Huang<sup>1,\\*\\*</sup>, Min Ma<sup>1,\\*\\*\\*</sup>, "
+        "Yiping Huang<sup>1</sup>, Qing Yang<sup>1</sup>, Peng Sun<sup>1</sup>, "
+        "Min Xu<sup>1,#</sup>")
     par("<sup>1</sup> Department of Urology Surgery, Jinhua Central Hospital, 365 Renmin "
         "Road, Jinhua, Zhejiang 321000, P.R. China.")
-    par("<sup>2</sup> Jinhua Central Hospital, 365 Renmin Road, Jinhua, Zhejiang 321000, "
-        "P.R. China.")
-    par("\\*First author. \\*\\*Co-first author. \\*\\*\\*Co-first author. Zekun Xu, Min Ma, "
-        "and Ting Huang contributed equally to the study.")
+    par("\\*First author. \\*\\*Co-first author. \\*\\*\\*Co-first author. Zekun Xu, Ting Huang, "
+        "and Min Ma contributed equally to the study.")
     par("")
 
-    par("Correspondence to: Yongjin Fang<sup>#</sup>.")
-    par("E-mail address: Yongjin Fang: orsuanawehm@outlook.com; Telephone number: "
-        "+86 18005799688.")
+    par("Correspondence to: Min Xu<sup>#</sup>.")
+    par("E-mail address: Min Xu: [TO BE COMPLETED AT SUBMISSION]; Telephone number: "
+        "[TO BE COMPLETED AT SUBMISSION].")
     par("#Corresponding author. ORCID iD to be linked at submission.")
+    par("")
+    par("CRediT: Zekun Xu (Conceptualization, Methodology, Software, Formal analysis, "
+        "Validation, Visualization, Writing – original draft); Ting Huang (Data curation, "
+        "Investigation, Validation, Writing – review & editing); Min Ma (Data curation, "
+        "Formal analysis, Investigation, Writing – review & editing); Yiping Huang "
+        "(Investigation, Resources, Writing – review & editing); Qing Yang (Investigation, "
+        "Data curation); Peng Sun (Validation, Resources); Min Xu (Supervision, Project "
+        "administration, Writing – review & editing). All authors approved the final "
+        "manuscript and agree to be accountable for all aspects of the work.")
     par("")
 
     par("Keywords: prostate cancer; prostate biopsy; clinical decision support; large "
         "language model; knowledge graph; retrieval-augmented generation.")
-    par("Word counts: abstract 250 / main text 3,987 (Introduction–Conclusions, excl. "
+    par("Word counts: abstract 250 / main text 3,993 (Introduction–Conclusions, excl. "
         "tables, captions, legends, references, declarations).")
     par("Funding: this research received no external funding.")
     par("Conflicts of interest: the authors declare no conflicts of interest.")
