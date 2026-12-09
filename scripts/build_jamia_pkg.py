@@ -201,10 +201,9 @@ README = """# JAMIA 投稿文件清单（本文件仅本地参考，不上传）
 """
 
 
-TITLE_TEXT = ("QianLieAnHui: development and benchmark validation of a hybrid "
-              "rule-engine, knowledge-graph, and large language model arbitration "
-              "decision-support agent for the prostate biopsy pathway, against the "
-              "ProBIOPSY international consensus")
+TITLE_TEXT = ("QianLieAnHui: a hybrid rule-engine, knowledge-graph, and large "
+              "language model agent for prostate biopsy, validated against the "
+              "ProBIOPSY consensus")
 
 
 def build_title_page(out_path):

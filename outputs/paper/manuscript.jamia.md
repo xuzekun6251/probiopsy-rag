@@ -1,4 +1,4 @@
-# QianLieAnHui: development and benchmark validation of a hybrid rule-engine, knowledge-graph, and large language model arbitration decision-support agent for the prostate biopsy pathway, against the ProBIOPSY international consensus
+# QianLieAnHui: a hybrid rule-engine, knowledge-graph, and large language model agent for prostate biopsy, validated against the ProBIOPSY consensus
 
 **Running title:** A hybrid rule engine–knowledge graph–LLM agent for prostate biopsy decisions
 
