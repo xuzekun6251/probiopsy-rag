@@ -5,11 +5,36 @@ evaluation artifacts (`outputs/evaluation_summary.json`,
 `outputs/tables/internal_review_stats.json`, `outputs/baseline_predictions.jsonl`,
 `outputs/evaluation_summary_glm53_baselines.json`, `outputs/demo_cases/`).
 
-## S1. Arbitration prompt, action taxonomy, and baseline prompts
+## S1. Rule base: 16 deterministic rules (12 consensus, 4 patient-factor escalation)
+
+The rule base is released as `configs/rules.yaml`. Each rule specifies trigger-flag combinations (Entity A x Entity B flags), severity, mechanism category, and recommended action; matching is fully deterministic and each match emits the hard constraints passed to the arbiter (S2.4). Rule names correspond to the `rule_id` keys of the released file in lowercase snake case.
+
+**Table S1.** The 16-rule base: 12 consensus rules and 4 patient-factor escalation rules. Trigger-flag counts are per rule set; full trigger definitions, recommended actions, and Q-code citations are released in `configs/rules.yaml`, whose `rule_id` keys match the rule names below in lowercase snake case.
+
+| Rule | Set | Severity | Mechanism | Trigger flags (A) | Target flags (B) | Rationale (first sentence) |
+|---|---|---|---|---|---|---|
+| MRI acquisition quality pathway | consensus | high | imaging pathway | 5 | 5 | Every prostate MRI must be checked against PI-QUAL v2 quality criteria before the biopsy pathway is decided (Q4a median 9, Q4b median 8 — consensus agree); a quality-assured scan — 1.5T or 3T, biparametric without routine contrast-enhanced sequences — is acceptable (Q1, Q5-Q7 median 8), and MRI that fails quality standards must not gate the biopsy decision. |
+| Indeterminate lesion: ancillary workup | consensus | medium | ancillary workup | 8 | 10 | For an indeterminate lesion (PI-RADS 3), ProBIOPSY endorses PSAD as the primary gate to reduce unnecessary biopsies — for bpMRI (Q11 median 7) and even more strongly for mpMRI (Q14 median 8) — whereas PSMA PET and microultrasound remain conditional options rather than standard workup (Q18, Q21). |
+| Negative MRI with high clinical suspicion | consensus | high | imaging pathway | 7 | 4 | When MRI is negative but clinical suspicion remains high (abnormal DRE, persistently elevated PSA, strong family history, Black ethnicity, or prior negative biopsy), a 12-core systematic biopsy is still endorsed (Q25 median 7 — consensus agree; Q55a median 7) and PSMA PET may serve as an ancillary test (Q19 median 8 — consensus agree). |
+| Upfront new-imaging rejection | consensus | high | imaging pathway | 3 | 2 | ProBIOPSY explicitly rejects PSMA PET/MRI as an upfront first-line biopsy-decision tool (Q17 median 2 — consensus disagree) and microultrasound as an upfront alternative to prostate MRI (Q20 median 2 — consensus disagree); both modalities have defined ancillary niches but must not replace quality-assured MRI at triage. |
+| AI MRI lesion-detection aid | consensus | low | AI decision support | 4 | 1 | ProBIOPSY endorses AI software as an aid to MRI lesion detection and characterization, with interpretation remaining the radiologist's responsibility (Q26 median 7 — consensus agree). |
+| Advanced disease: reduced systematic scheme | consensus | high | scheme selection | 4 | 2 | ProBIOPSY endorses a reduced (6-core) systematic scheme in advanced disease, where detection of any grade group confirms management rather than changing mapping precision (Q57 median 8 — consensus agree). |
+| Systematic template selection | consensus | medium | scheme selection | 4 | 4 | ProBIOPSY endorses the 12-core systematic template as the standard when systematic cores are indicated (Q52 median 8 — consensus agree) and rejects the classical 6-core sextant template (Q51 median 3), the Ginsburg 4-6 core template (Q53 median 3) and saturation biopsy (Q54 median 2) — all by consensus disagree. |
+| Targeted core-count adaptation | consensus | low | targeted biopsy | 5 | 2 | ProBIOPSY reached no consensus on a fixed targeted-core count: adapting the number of targeted cores to PI-RADS score was rated 'neither' (Q34 median 6) and the proposed minimum of 3 cores per target failed to reach consensus in both rounds (Q35, Q36), so the system reports core count as an open option rather than enforcing a fixed number. |
+| Perilesional biopsy technique | consensus | low | targeted biopsy | 5 | 5 | ProBIOPSY adopts the term 'perilesional biopsy' for cores placed just outside the MRI lesion margin (Q37a — SOQ consensus), requires targeted cores to be placed within 10 mm of the lesion (Q38 — SOQ consensus) and scales the number of perilesional cores to lesion size (Q39 median 7 — consensus agree), with a maximum of 2 cores per large lesion (Q41 — SOQ consensus). |
+| Biopsy scheme by lesion distribution | consensus | medium | scheme selection | 5 | 5 | For a unifocal lesion, ProBIOPSY endorses targeted + perilesional biopsy without contralateral systematic cores (Q43 median 7 — consensus agree) and bilateral targeted+perilesional schemes for multifocal bilateral disease (Q49 median 7 — consensus agree), while adding full systematic biopsy to a targeted+perilesional scheme is rejected (Q45 median 3 — consensus disagree). |
+| Route, anaesthesia and prophylaxis | consensus | high | perioperative | 4 | 5 | ProBIOPSY endorses the transperineal route as the standard for prostate biopsy (Q58 — SOQ consensus) with periprostatic nerve block for both transrectal (Q59) and transperineal (Q60) approaches (both SOQ consensus). |
+| Treatment-planning tissue requirements | consensus | high | treatment planning | 6 | 10 | ProBIOPSY links biopsy scheme to downstream treatment intent: for focal therapy, targeted+perilesional alone is deemed insufficient and contralateral systematic biopsy must be added (Q65 median 7 — consensus agree), whereas nerve sparing, whole-gland radiotherapy, focal boost and ADT-duration planning are adequately served by targeted+perilesional schemes (Q67, Q70, Q79, Q85, Q88, Q91, Q94 median 7-8). |
+| Immunocompromised or infection history | patient factor | high |  | 1 | 2 | Infection risk factors (Q62 catalogue: immunosuppression, prior prostatitis, recent instrumentation, MRSA colonization) escalate the perioperative rule R11 — prefer the transperineal route and augmented prophylaxis when transrectal access is unavoidable. |
+| Unfit for curative treatment | patient factor | medium |  | 2 | 1 | Patients unfit for curative treatment shift the goal from mapping precision to confirmation — R06 reduced systematic scheme applies. |
+| Repeat-biopsy setting | patient factor | medium |  | 1 | 2 | Prior negative biopsy with persisting suspicion raises sepsis risk on repeat access and keeps the 12-core template relevant (R03/R11 escalation). |
+| Suspicious DRE without MRI lesion | patient factor | medium |  | 1 | 1 | Abnormal DRE with negative MRI keeps clinical suspicion high — systematic 12-core biopsy per R03. |
+
+## S2. Arbitration prompt, action taxonomy, and baseline prompts
 
 All model-facing instructions are embedded in the executable source modules of the released repository (`src/probiopsy_rag_agent/safety_agent.py` for the arbiter, `src/probiopsy_rag_agent/naive_rag.py` and `scripts/run_baselines.py` for the baselines) and are reproduced verbatim below so that the arbitration contract can be reviewed without running the code.
 
-### S1.1 Five-class action taxonomy
+### S2.1 Five-class action taxonomy
 
 The action space is closed to five classes and is bound to the consensus voting semantics that define the gold standard (Methods, Validation set).
 
@@ -21,16 +46,16 @@ The action space is closed to five classes and is bound to the consensus voting 
 | report_option | No consensus and no majority (SOQ no consensus) | "no consensus and no majority — report as an open option without endorsement" | SOQ no consensus → report_option |
 | against | Consensus disagree (median 1–3) | "the consensus disagrees — recommend against" | consensus disagree → against |
 
-### S1.2 Arbitration system prompt (verbatim)
+### S2.2 Arbitration system prompt (verbatim)
 
 ```text
 You are the safety arbiter of a clinical decision-support system for prostate biopsy. You must obey HARD CONSTRAINTS derived from the ProBIOPSY international consensus rule engine. Choose exactly one action class and answer with a single JSON object, no prose outside the JSON.
 ```
 
 
-### S1.3 Arbitration user prompt template (verbatim)
+### S2.3 Arbitration user prompt template (verbatim)
 
-Placeholders are filled per run: `{question}` is the decision under consideration (scenario × decision item), `{patient_flags}` the sorted scenario flags, `{constraints}` the hard-constraint block (S1.4), and `{evidence}` the retrieved context truncated to 8,000 characters.
+Placeholders are filled per run: `{question}` is the decision under consideration (scenario × decision item), `{patient_flags}` the sorted scenario flags, `{constraints}` the hard-constraint block (S2.4), and `{evidence}` the retrieved context truncated to 8,000 characters.
 
 ```text
 Decision under consideration: {question}
@@ -60,7 +85,7 @@ Answer with exactly this JSON (no markdown fences):
 ```
 
 
-### S1.4 Hard-constraint block composition
+### S2.4 Hard-constraint block composition
 
 For every rule fired on the scenario × item pair, the engine inserts one block of the form:
 
@@ -71,13 +96,13 @@ Rule {rule_id} (severity {severity}): {rule rationale}
 ```
 
 
-where each hard constraint is a deterministic sentence naming the consensus decision item and its direction (e.g., "the consensus explicitly REJECTS 'd_scheme_unifocal_add_sbx' (Unifocal visible lesion: add full systematic biopsy) — do not endorse it"). When no rule fires, the block states "(none — no consensus rule matched this scenario)". The two override sentences quoted in S1.3 are the only instruction that binds the arbiter's action to rule direction; no other prompt text can relax them.
+where each hard constraint is a deterministic sentence naming the consensus decision item and its direction (e.g., "the consensus explicitly REJECTS 'd_scheme_unifocal_add_sbx' (Unifocal visible lesion: add full systematic biopsy) — do not endorse it"). When no rule fires, the block states "(none — no consensus rule matched this scenario)". The two override sentences quoted in S2.3 are the only instruction that binds the arbiter's action to rule direction; no other prompt text can relax them.
 
-### S1.5 Output contract and degradation behaviour
+### S2.5 Output contract and degradation behaviour
 
 The arbiter must return a single JSON object with four fields: `action` (one of the five classes; a response with any other value is rejected), `confidence` (0–1), `rationale` (capped at 400 characters on parse) and `citations` (list capped at eight entries). Parsing is tolerant of surrounding prose and markdown fences. Each decision gets at most two LLM attempts; if both fail or the content is unusable, the record is returned as `{"action": "report_option", "confidence": 0.0, "degraded": true}` with a rationale naming the failure — degraded records are flagged, never silently absorbed. All 2,240 benchmark runs completed with zero degraded records.
 
-### S1.6 Baseline prompts (verbatim)
+### S2.6 Baseline prompts (verbatim)
 
 All four methods received the same question stem, which fixes the answer format:
 
@@ -99,11 +124,11 @@ End your answer with exactly one line: FINAL ACTION: <class> where <class> is on
 
 Answers from all baselines are mapped to the five classes by a single parser: a strict `FINAL ACTION: <class>` match, then keyword fallbacks (recommend-against → against; endorse/recommend → endorse; conditional/neither → conditional; otherwise report_option).
 
-### S1.7 Rule-file version tracking
+### S2.7 Rule-file version tracking
 
 The application records the SHA-256 of `configs/rules.yaml` at index build (`index_built_against_rules_sha256`, recorded value `f500802e…0be0ee62`) and compares it with the live file at startup, reporting a `stale_rules_changed` state and recommending a rebuild on mismatch. In the released snapshot the two digests differ because a documentation-only field (`rationale_short`, the display sentence used for Table 2) was added to the rule file after the index was constructed (commit 3e90e40; 65 inserted lines, no change to trigger conditions, severities, or hard constraints). The current released file digests to `7960d4c6…e3f2e869`; the benchmark runs used the current file, and index construction is unaffected by a display-only field. The mismatch therefore demonstrates the intended drift-detection behaviour rather than an inconsistency in the evaluated system.
 
-## S2. Expert blinded review (four experts × five composite propositions)
+## S3. Expert blinded review (four experts × five composite propositions)
 
 **Design.** Each case was presented as a composite proposition assembled from
 declarative decision items. Blinded first pass: experts chose their own
@@ -122,9 +147,9 @@ agreement statistics interpreted as preliminary. Full questionnaire:
 - Expert 1, case2_psma_pet_upfront (rated report_option): "If this patient's total PSA were very high — for example above 100 ng/mL — lymph-node or bone metastasis would already be likely, and PSMA PET-CT should then be considered to replace contrast-enhanced MRI as the pre-biopsy imaging test, because once prostate cancer is confirmed on biopsy in such patients it is essential to establish whether local or distant metastases are present."
 - Expert 2, case1_unifocal_scheme (rated conditional): "Whether to add systematic biopsy depends on the patient's planned treatment."
 
-## S3. Benchmark statistics: paired seed-level tests, aggregated and per-domain confusion matrices
+## S4. Benchmark statistics: paired seed-level tests, aggregated and per-domain confusion matrices
 
-**Table S3a. Paired seed-level t-tests (two-sided, n = 5 seed pairs), Benjamini–Hochberg FDR over all six comparisons.**
+**Table S4a. Paired seed-level t-tests (two-sided, n = 5 seed pairs), Benjamini–Hochberg FDR over all six comparisons.**
 
 | comparison | metric | t(4) | p (raw) | p (BH-FDR) |
 |---|---|---|---|---|
@@ -135,7 +160,7 @@ agreement statistics interpreted as preliminary. Full questionnaire:
 | probiopsy-rag vs pure_llm | exact5 | 25.286 | 1.45e-05 | 4.00e-05 |
 | probiopsy-rag vs pure_llm | kappa | 23.72 | 1.87e-05 | 4.00e-05 |
 
-**Table S3b. Aggregated confusion matrix, QianLieAnHui (rows = gold, columns = predicted).**
+**Table S4b. Aggregated confusion matrix, QianLieAnHui (rows = gold, columns = predicted).**
 
 | gold \ predicted | endorse | endorse_option | conditional | report_option | against |
 |---|---|---|---|---|---|
@@ -147,7 +172,7 @@ agreement statistics interpreted as preliminary. Full questionnaire:
 
 Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →report_option 10, →against 6.
 
-**Table S3c. Per-domain confusion matrices, QianLieAnHui (n per domain in header).**
+**Table S4c. Per-domain confusion matrices, QianLieAnHui (n per domain in header).**
 
 *Domain: indication (n = 115 runs)*
 
@@ -179,7 +204,7 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 | **report_option** | 0 | 0 | 0 | 0 | 0 |
 | **against** | 15 | 0 | 0 | 0 | 75 |
 
-**Table S3d. Exact-5 accuracy by method and domain (all five seeds pooled; n = statements × 5).**
+**Table S4d. Exact-5 accuracy by method and domain (all five seeds pooled; n = statements × 5).**
 
 | Method | Indication (n = 115) | Procedure (n = 170) | Treatment planning (n = 275) |
 |---|---|---|---|
@@ -190,7 +215,7 @@ Conditional recall = 95/185 = 0.513; gold-conditional errors: →endorse 74, →
 
 The against-class density of each domain is given in main-text Table 4 (indication 8.7%, procedure 14.7%, treatment planning 32.7%). The full agent's advantage persists in the against-densest treatment-planning domain: +11.3 points over the strongest retrieval baseline (GraphRAG-only 0.607), with the largest margins in the indication (+25.2) and procedure (+26.5) domains.
 
-## S4. Generator-robustness supplement (flagship GLM-5.3 tier, 1,120 runs)
+## S5. Generator-robustness supplement (flagship GLM-5.3 tier, 1,120 runs)
 
 | method | generator tier | exact-5 (mean ± SD) | Cohen's κ | macro-F1 |
 |---|---|---|---|---|
@@ -199,7 +224,7 @@ The against-class density of each domain is given in main-text Table 4 (indicati
 
 Flash-tier reference values: naive_rag exact-5 0.605 ± 0.033 (κ 0.512), pure_llm exact-5 0.304 ± 0.039 (κ 0.079). The flagship tier did not rescue either baseline architecture (naive_rag 0.538, κ 0.450; pure_llm 0.288, κ 0.132).
 
-## S5. Demonstration case reports
+## S6. Demonstration case reports
 
 *Report headers and verdict labels appear in Chinese in the deployment interface; they are given here in English translation, and the verbatim Chinese system outputs are preserved in the repository (`outputs/demo_cases/`). All substantive content — scenarios, triggered rules, evidence grounding, and citations — is shown exactly as generated.*
 
@@ -415,7 +440,7 @@ Q58, Q62, Q63, EV0013, EV0083, EV0084
 ---
 *Decision support only — not a substitute for clinical judgement. Verdicts trace to ProBIOPSY consensus statements (Eur Urol 2026).*
 
-## S6. Patient-education mode: consultations
+## S7. Patient-education mode: consultations
 
 **Design.** The education mode reuses the frozen 357-chunk benchmark corpus
 and knowledge-graph retrieval (context-only), keyword-matches the patient's
@@ -510,9 +535,9 @@ Everyone's situation is different. We suggest you bring your test results and yo
 
 **Timings:** graph 15.4s · lexical 0.00s · generation 27.4s
 
-## S7. Runtime per demonstration case
+## S8. Runtime per demonstration case
 
-**Table S7. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure5_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
+**Table S8. End-to-end pipeline steps per demonstration case (source: `outputs/figures/source_data/figure5_reasoning_trace.csv`; plotted in Figure 4A). The rule-engine layer is deterministic (0 ms); latency is dominated by the arbitration pass (retrieval + GLM arbitration).**
 
 | case | step | layer | duration (ms) | input | output |
 |---|---|---|---|---|---|

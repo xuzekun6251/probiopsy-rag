@@ -45,6 +45,7 @@ def new_doc():
     style.font.name = ASCII
     style.font.size = Pt(12)
     style.element.rPr.rFonts.set(qn("w:eastAsia"), EA)
+    style.paragraph_format.line_spacing = 2.0
     return d
 
 
@@ -119,7 +120,7 @@ def build_doc(md_text, out_path):
     def add_heading_md(txt, level):
         p = doc.add_paragraph()
         pf = p.paragraph_format
-        pf.line_spacing = 1.5
+        pf.line_spacing = 2.0
         pf.space_before = Pt(12)
         pf.space_after = Pt(6)
         size = {1: 15, 2: 14, 3: 12}[level]
@@ -170,7 +171,7 @@ def build_doc(md_text, out_path):
                 cell = t.cell(i, j)
                 cell.text = ""
                 p = cell.paragraphs[0]
-                p.paragraph_format.line_spacing = 1.15
+                p.paragraph_format.line_spacing = 2.0
                 add_inline(doc, p, val, size=10.5, base_bold=(i == 0))
         doc.add_paragraph()
 
@@ -178,7 +179,7 @@ def build_doc(md_text, out_path):
         for line in code.splitlines() or [""]:
             p = doc.add_paragraph()
             pf = p.paragraph_format
-            pf.line_spacing = 1.0
+            pf.line_spacing = 2.0
             pf.space_before = Pt(0)
             pf.space_after = Pt(0)
             pf.left_indent = Pt(18)
