@@ -4,7 +4,7 @@
 
 | 文件 | ScholarOne 上传位置 | 说明 |
 |---|---|---|
-| manuscript_JAMIA.docx | Main Document | 正文（第一页为 title page：标题、作者与单位、通讯方式；摘要 233 词（五段式）、正文 3,596 词、3 张三线表、图注、58 条参考文献） |
+| manuscript_JAMIA.docx | Main Document | 正文（第一页为 title page：标题、作者与单位、通讯方式；摘要 239 词（五段式）、正文 3,596 词、3 张三线表、图注、58 条参考文献） |
 | title_page_JAMIA.docx | 备用（如系统单独要求） | 独立 title page；正文首页已含同样内容 |
 | cover_letter_JAMIA.docx | Cover Letter | 投稿信；系统若只收文本，可从 cover_letter_JAMIA.md 复制粘贴 |
 | supplementary_material_S1-S8.docx | Supplementary Material (File 1) | 8 个小节：S1 规则库 / S2 仲裁提示词 / S3 专家盲评 / S4 统计与混淆矩阵 / S5 旗舰档 / S6 病例报告 / S7 患者教育 / S8 运行耗时；或按分册上传 |
